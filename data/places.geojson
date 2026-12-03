@@ -2943,7 +2943,7 @@
       "coordinates": null,
       "coordinate_status": "구봉산 정상부 확인, 조형물·출입구 정확한 좌표 미확인",
       "attraction": "약 365m 나선형 철제 경사로를 걸으며 광양만을 조망하는 체험형 전망시설",
-      "operation_status": "2026-10-09~2026-11-08 시범운영 예정",
+      "operation_status": "2026-10-08 제막, 10-09 개장(시범운영 후 정식 운영 전환 보도). 운영 10:00~18:00·매주 월요일 휴장, MY광양 앱 사전예약(1시간 단위·시간당 200명), 강풍·비·눈·기상특보 시 운영 중지. 시범운영 기간 무료 — 정식 운영 후 요금은 미확인",
       "opening_hours": "10:00~18:00, 매주 월요일 휴무",
       "reservation": "MY광양 앱 사전예약, 1시간 단위·시간당 200명, 예약 시간 내 관람",
       "weather_control": "강풍·비·눈 등 기상에 따라 통제. 당일 운영 확인",
@@ -3002,6 +3002,11 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
+    ],
+    "additional_source_urls": [
+     "https://www.instagram.com/reel/DelJg7ST1UC/?dmpr=cWNtbGw1aHd4YWVr",
+     "https://m.go.seoul.co.kr/news/publicnews/2026/10/12/20261012500214",
+     "https://news.tf.co.kr/read/ogmeta/2374667.htm"
     ]
    }
   },
@@ -3329,6 +3334,159 @@
       "src": "photos/KR-DG-Gunwi-Sayuwon-045/0ea02fb053.jpg",
       "thumb": "photos/KR-DG-Gunwi-Sayuwon-045/0ea02fb053_t.jpg",
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Junggu-StarbucksJangchungLoungeR-046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0079738,
+     37.5607014
+    ]
+   },
+   "properties": {
+    "name": "스타벅스 장충라운지R점",
+    "short_name": "장충라운지R",
+    "aliases": [
+     "스타벅스 장충라운지",
+     "장충라운지R",
+     "Starbucks Jangchung Lounge R"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "중구",
+    "locality": "장충동",
+    "address": "서울특별시 중구 장충단로4길 25",
+    "coordinate_status": "OSM 장충단로4길 도로 기준 근사 좌표 — 매장 건물 정확 위치 재확인 필요",
+    "category": [
+     "카페",
+     "근대 건축",
+     "역사문화",
+     "도심 정차점"
+    ],
+    "main_attraction": "1966년에 지어진 제분회사 창업가 4대의 2층 저택을 고쳐 만든 스타벅스 스페셜 스토어(2024년 9월 개점). 서재·음악·벽난로 등 성격이 다른 방과 정원·분수를 골라 머물 수 있다",
+    "best_season": [
+     "4월 중순~5월",
+     "10월 중순~11월 중순"
+    ],
+    "season_detail": "실내 중심 카페라 연중 방문 가능. 봄·가을은 정원·테라스 이용을 위한 일반적 계절 제안(공식 근거 아님). 테라스 이용 시간 제한 안내(1층 20시 이후 불가, 2층 10~19시)는 비공식 후기 기준이라 미확인",
+    "other_seasons": "겨울에는 벽난로 방, 비 오는 날 실내 분위기가 좋다는 방문 후기가 있음",
+    "terrain_context": "남산 동쪽 장충동 주택가 골목 오르막. 장충단공원·남산 자락과 가깝다",
+    "nearby_relationship": "DDP(동대문디자인플라자)에서 도보 약 15분, 동대입구역 3번 출구 도보 약 10분, 장충단공원·남산 북측순환로·국립극장 권역과 연계",
+    "cycling_use": "남산·장충단공원·청계천·DDP를 잇는 서울 도심 라이딩의 커피 정차점 후보. 전용 주차장이 없는 주택가 매장이라 자전거 거치 가능 여부·장소는 미확인",
+    "visual_value": "높음—1960년대 저택 실내와 정원·분수, 방마다 다른 분위기",
+    "story_value": "중간—제분회사 창업가 가문 저택이라는 근대 주거사 이야기",
+    "route_checks_required": [
+     "자전거 거치 가능 여부(미확인)",
+     "정확한 영업시간(미확인)",
+     "주말 혼잡·대기",
+     "골목 오르막 경사"
+    ],
+    "access_info": {
+     "hours": "미확인(스타벅스 앱에서 확인)",
+     "parking": "전용 주차장 없음. 2만원 이상 구매 시 인근 장충민영주차장 1시간 무료(기사·후기 기준)",
+     "bicycle_access": "미확인"
+    },
+    "source_url": "https://www.instagram.com/reel/Dga_D5wSxwY/?evlk=Y2NjZWprMzd3OHR5",
+    "source_summary": "DDP에서 걸어갈 수 있는 1966년 저택 스타벅스 장충라운지R을 일본어로 소개한 릴스(lia_choi)",
+    "official_source_urls": [
+     "https://www.hankyung.com/amp/202409113222g",
+     "https://heypop.kr/place/113334"
+    ],
+    "user_note": "",
+    "added_on": "2026-12-03",
+    "review_state": "unverified",
+    "verification_status": "Claude 자동 조사 — 사용자 검증 전",
+    "queue_issue": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6593739,
+     35.1625653
+    ]
+   },
+   "properties": {
+    "name": "진해내수면환경생태공원",
+    "short_name": "진해 내수면",
+    "aliases": [
+     "내수면생태공원",
+     "내수면환경생태공원",
+     "진해 내수면"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "창원시",
+    "locality": "진해구 여좌동",
+    "address": "경상남도 창원시 진해구 여명로25번길 55 (여좌동)",
+    "coordinate_status": "OSM 공원 좌표 — 출입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍 명소",
+     "벚꽃 명소",
+     "물가",
+     "생태공원",
+     "산책"
+    ],
+    "main_attraction": "저수지를 둘러싼 산책로 수면에 봄 벚꽃과 늦가을 단풍이 비치는 생태공원",
+    "best_season": [
+     "3월 하순~4월 초",
+     "11월 중순~12월 초"
+    ],
+    "season_detail": "출처 게시물이 2026년 12월 1일 '단풍 한창'을 기록함(남해안이라 단풍이 늦음). 봄은 진해 군항제 시기 벚꽃 반영 명소로 알려짐. 해마다 변동",
+    "other_seasons": "여름 습지식물·신록",
+    "terrain_context": "진해 시가지 북쪽 장복산 아래 평지 저수지 공원. 공원 내부는 흙·데크 산책로",
+    "nearby_relationship": "여좌천 벚꽃길, 경화역, 장복산·안민고개(업힐), 진해 시가지와 연계",
+    "cycling_use": "진해 시가지·여좌천·안민고개 라이딩의 사진 정차점. 공원 내 자전거 통행 허용 여부는 미확인 — 입구에 세워두고 걸어서 도는 것을 전제로 계획",
+    "visual_value": "높음—저수지 수면 반영의 벚꽃·단풍",
+    "story_value": "중간—남해안 12월 늦단풍, 봄 군항제 벚꽃과 같은 장소의 계절 대비",
+    "route_checks_required": [
+     "공원 내 자전거 통행 가능 여부(미확인)",
+     "개방 시간(자료 상충: 상시 개방 vs 계절별 06~19시)",
+     "벚꽃 시즌 혼잡·교통 통제",
+     "단풍 상황"
+    ],
+    "access_info": {
+     "hours": "자료 상충 — 국문 관광정보 '상시 개방', 영문 안내 여름 06~19시/겨울 07~17시. 문의 055-548-2766",
+     "fee": "무료",
+     "bicycle_access": "미확인"
+    },
+    "source_url": "https://www.threads.com/share/BAV1vYIcsK",
+    "source_summary": "2026년 12월 1일 진해 내수면환경생태공원 단풍이 한창이라는 스레드 실시간 사진(4rest_film)",
+    "official_source_urls": [
+     "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=83229",
+     "https://www.ktriptips.com/kor/tourspot/1260799"
+    ],
+    "user_note": "",
+    "added_on": "2026-12-03",
+    "review_state": "unverified",
+    "verification_status": "Claude 자동 조사 — 사용자 검증 전",
+    "queue_issue": 2,
+    "photos": [
+     {
+      "src": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/daa9426c26.jpg",
+      "thumb": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/daa9426c26_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/67f2c0907d.jpg",
+      "thumb": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/67f2c0907d_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/af999c4192.jpg",
+      "thumb": "photos/KR-GN-Changwon-JinhaeNaesumyeonEcoPark-047/af999c4192_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
     ]
