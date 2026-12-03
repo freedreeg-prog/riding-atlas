@@ -64,6 +64,77 @@ function monthsFrom(list) {
   return [...set].filter((m) => m >= 1 && m <= 12).sort((a, b) => a - b);
 }
 
+// ---------- 계절 → 10일 단위(초·중순·하순, 0~35) ----------
+const PART = { '초': 0, '중순': 1, '하순': 2, '말': 2 };
+const PART_RE = '(중순|하순|초|말)';
+function dekadsFrom(list) {
+  const set = new Set();
+  const addRange = (a, b) => { for (let i = 0; i < 36; i++) { set.add(a); if (a === b) break; a = (a + 1) % 36; } };
+  for (const raw of arr(list)) {
+    const s = String(raw);
+    const r = s.match(new RegExp(`(\\d{1,2})월\\s*${PART_RE}?\\s*[~～]\\s*(?:(\\d{1,2})월\\s*)?${PART_RE}?`));
+    if (r) {
+      const m1 = +r[1], m2 = r[3] ? +r[3] : m1;
+      addRange((m1 - 1) * 3 + (r[2] ? PART[r[2]] : 0), (m2 - 1) * 3 + (r[4] ? PART[r[4]] : 2));
+      continue;
+    }
+    let hit = false;
+    for (const m of s.matchAll(new RegExp(`(\\d{1,2})월\\s*${PART_RE}?`, 'g'))) {
+      const b = (+m[1] - 1) * 3; hit = true;
+      if (m[2]) set.add(b + PART[m[2]]); else [0, 1, 2].forEach((k) => set.add(b + k));
+    }
+    if (!hit) {
+      for (const [re, ms] of SEASON_WORDS) if (re.test(s)) { ms.forEach((m) => [0, 1, 2].forEach((k) => set.add((m - 1) * 3 + k))); break; }
+    }
+  }
+  return [...set].filter((d) => d >= 0 && d < 36).sort((a, b) => a - b);
+}
+const TODAY = new Date();
+const TODAY_DK = TODAY.getMonth() * 3 + Math.min(2, Math.floor((TODAY.getDate() - 1) / 10));
+const dkLabel = (d) => `${Math.floor(d / 3) + 1}월 ${['초', '중순', '하순'][d % 3]}`;
+function daysUntilDekad(d) {
+  const t = new Date(TODAY.getFullYear(), TODAY.getMonth(), TODAY.getDate());
+  let start = new Date(t.getFullYear(), Math.floor(d / 3), [1, 11, 21][d % 3]);
+  if (start < t) start = new Date(t.getFullYear() + 1, Math.floor(d / 3), [1, 11, 21][d % 3]);
+  return Math.round((start - t) / 86400000);
+}
+const fwd = (from, to) => (to - from + 36) % 36;
+
+// 오늘 날짜 기준 추천: 한창 → 곧 시작 → 다음 시즌 → 사계절 (td는 테스트용으로 바꿀 수 있다)
+function recommendations(max = 6, td = TODAY_DK) {
+  const now = [], soon = [], always = [], next = [];
+  for (const pl of state.places) {
+    const ds = new Set(pl.dekads);
+    if (!ds.size) continue;
+    if (ds.size >= 30) { always.push({ pl, kind: 'always', tag: '사계절' }); continue; }
+    if (ds.has(td)) {
+      let end = td; while (ds.has((end + 1) % 36) && fwd(td, end + 1) < 35) end = (end + 1) % 36;
+      const left = fwd(td, end);
+      now.push({ pl, kind: 'now', left, tag: left === 0 ? '지금이 막바지' : `${dkLabel(end)}까지` });
+      continue;
+    }
+    const dist = Math.min(...pl.dekads.map((d) => fwd(td, d)));
+    const start = (td + dist) % 36;
+    const days = td === TODAY_DK ? daysUntilDekad(start) : dist * 10;
+    if (dist <= 6) soon.push({ pl, kind: 'soon', dist, tag: days <= 13 ? `${days}일 후 시작` : `약 ${Math.round(days / 7)}주 후` });
+    else next.push({ pl, kind: 'next', dist, start, tag: `${dkLabel(start)}부터` });
+  }
+  const hasPhoto = (x) => (x.pl.photos.length ? 0 : 1);
+  now.sort((a, b) => a.left - b.left || hasPhoto(a) - hasPhoto(b));
+  soon.sort((a, b) => a.dist - b.dist || hasPhoto(a) - hasPhoto(b));
+  always.sort((a, b) => hasPhoto(a) - hasPhoto(b));
+  next.sort((a, b) => a.dist - b.dist || hasPhoto(a) - hasPhoto(b));
+  const out = [...now.slice(0, 4), ...soon.slice(0, 3)];
+  // 다음 시즌은 같은 시작 시기에서 2곳까지만 골라 여러 시즌이 보이게 한다
+  const perStart = {};
+  for (const x of next) {
+    if (out.length >= max - (out.length ? 0 : 2)) break;
+    if ((perStart[x.start] = (perStart[x.start] || 0) + 1) <= 2) out.push(x);
+  }
+  if (out.length < max) out.push(...always.slice(0, max - out.length));
+  return { list: out.slice(0, max), nowCount: now.length, soonCount: soon.length };
+}
+
 // 카테고리 목록 순서(앞쪽 = 대표)대로 해당 테마를 모두 모은다. 이름에서도 보조로 찾는다.
 function themesOf(p) {
   const items = [...arr(p.category), p.name];
@@ -115,6 +186,7 @@ async function loadData() {
       lat: f.geometry.coordinates[1],
       p,
       months: monthsFrom(p.best_season),
+      dekads: dekadsFrom(p.best_season),
       themes,
       color: '#5f6b73',
       photos: arr(p.photos),
@@ -323,7 +395,7 @@ function render() {
   }
   const title = state.month ? `${state.month}월에 가기 좋은 곳` : '전체 여행지';
   $('#listTitle').innerHTML = `${esc(title)}<small>${rows.length}곳</small>`;
-  $('#list').innerHTML = rows.length
+  $('#list').innerHTML = (state.q.trim() ? '' : todayHTML()) + (rows.length
     ? rows.map(({ pl, near }) => `
       <li class="item${pl.id === state.selected ? ' sel' : ''}" data-id="${esc(pl.id)}">
         ${thumbHTML(pl)}
@@ -333,7 +405,36 @@ function render() {
           ${monthsBar(pl)}
         </div>
       </li>`).join('')
-    : `<li class="empty">조건에 맞는 여행지가 없습니다.<br>${state.month ? '다른 달이나 "전체 시기"를 골라보세요.' : ''}</li>`;
+    : `<li class="empty">조건에 맞는 여행지가 없습니다.<br>${state.month ? '다른 달이나 "전체 시기"를 골라보세요.' : ''}</li>`);
+}
+
+// ---------- 오늘의 추천 카드 ----------
+const TODAY_KEY = 'atlas.todayFolded';
+function todayFolded() { try { return localStorage.getItem(TODAY_KEY) === '1'; } catch { return false; } }
+function todayHTML() {
+  const { list, nowCount, soonCount } = recommendations();
+  if (!list.length) return '';
+  const date = TODAY.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', weekday: 'short' });
+  const summary = nowCount
+    ? `지금 한창 ${nowCount}곳${soonCount ? ` · 곧 시작 ${soonCount}곳` : ''}`
+    : soonCount ? `곧 시즌 시작 ${soonCount}곳`
+    : '비수기예요 · 다음 시즌을 미리 보세요';
+  const folded = todayFolded();
+  return `<li class="today${folded ? ' folded' : ''}">
+    <button class="today-head" data-today-toggle aria-expanded="${!folded}">
+      <span class="today-date">${esc(date)} · ${esc(dkLabel(TODAY_DK))}</span>
+      <span class="today-sum">${esc(summary)}</span>
+      <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    ${folded ? '' : `<div class="today-row">${list.map(({ pl, kind, tag }) => {
+      const ph = pl.photos[0]; const src = ph && (ph.thumb || ph.src);
+      return `<button class="rec" data-rec="${esc(pl.id)}">
+        <span class="rec-img">${tileSVG(pl.themes)}${src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</span>
+        <span class="rec-name">${esc(pl.p.short_name || pl.p.name)}</span>
+        <span class="rec-tag ${kind}">${esc(tag)}</span>
+      </button>`;
+    }).join('')}</div>`}
+  </li>`;
 }
 
 // ---------- 상세 ----------
@@ -440,7 +541,7 @@ function fitVisible(animate = true) {
   map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
   const b = pts.reduce((bb, p) => bb.extend(p), new maplibregl.LngLatBounds(pts[0], pts[0]));
   map.fitBounds(b, {
-    padding: innerWidth >= 900 ? { top: 90, bottom: 60, left: 430, right: 70 } : { top: 140, bottom: 180, left: 40, right: 40 },
+    padding: innerWidth >= 900 ? { top: 90, bottom: 60, left: 430, right: 70 } : { top: 140, bottom: 290, left: 40, right: 40 },
     maxZoom: 10, animate,
   });
 }
@@ -464,7 +565,14 @@ function bindUI() {
   });
   let qt;
   $('#q').addEventListener('input', (e) => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
-  $('#list').addEventListener('click', (e) => { const li = e.target.closest('.item'); if (li) select(li.dataset.id); });
+  $('#list').addEventListener('click', (e) => {
+    if (e.target.closest('[data-today-toggle]')) {
+      try { localStorage.setItem(TODAY_KEY, todayFolded() ? '0' : '1'); } catch {}
+      render(); return;
+    }
+    const rec = e.target.closest('[data-rec]'); if (rec) { select(rec.dataset.rec); return; }
+    const li = e.target.closest('.item'); if (li) select(li.dataset.id);
+  });
   document.addEventListener('click', (e) => {
     const c = e.target.closest('[data-close]');
     if (c) { if (c.dataset.close === 'detail') closeDetail(); else $('#' + c.dataset.close).hidden = true; }
