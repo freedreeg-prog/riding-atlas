@@ -1,0 +1,3338 @@
+{
+ "type": "FeatureCollection",
+ "name": "자전거 여행지 후보 지도",
+ "schema_version": "1.0",
+ "description": "사용자가 공유한 방문 후보 장소를 좌표 중심으로 누적한 자전거 코스 기획 자료",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "KR-GB-Uiseong-Jomunguk-001",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6769,
+     36.2739
+    ]
+   },
+   "properties": {
+    "name": "의성 조문국사적지",
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "의성군",
+    "locality": "금성면",
+    "address": "경상북도 의성군 금성면 대리리 344 일대 (사적지·박물관 도로명: 초전1길 83)",
+    "coordinate_status": "경덕왕릉·조문국사적지 중심 좌표(36.2739, 128.6769)로 보정 완료 (카카오맵 기준)",
+    "category": [
+     "역사유적",
+     "꽃 명소",
+     "계절 촬영지"
+    ],
+    "main_attraction": "고분군의 초록 능선과 진한 작약 군락이 만드는 색 대비",
+    "best_season": [
+     "5월 중순",
+     "5월 하순"
+    ],
+    "season_detail": "작약은 해마다 차이가 있으나 보통 5월 중순 전후 개화해 약 2주간 관람 적기. 출발 전 실시간 개화 상황 재확인 필요",
+    "other_seasons": "4월~5월 초 모란·유채, 여름 백일홍, 가을 국화 가능",
+    "terrain_context": "금성산 자락의 완만한 고분 능선과 금성면 평지",
+    "nearby_relationship": "의성읍 남쪽, 탑리역과 금성면 생활권에 인접",
+    "cycling_use": "의성 남부·금성면 계절 라이딩의 핵심 목적지 또는 촬영 정차점 후보",
+    "visual_value": "높음—붉고 분홍빛 작약, 초록 고분 능선, 고대 유적의 조합",
+    "story_value": "높음—삼한시대 조문국의 역사와 계절 꽃을 함께 묶을 수 있음",
+    "route_checks_required": [
+     "실제 도로망",
+     "누적 상승고도",
+     "차량 통행",
+     "터널",
+     "노면",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "주차 혼잡"
+    ],
+    "source_url": "https://www.instagram.com/reel/DYmPkmkxwpo/",
+    "source_summary": "진한 색감의 작약과 초록 배경을 강조한 5월 여행지 추천 릴스",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·계절·경덕왕릉 좌표 및 카카오맵 링크 보강 완료, 세부 코스 미검증",
+    "aliases": [
+     "경덕왕릉",
+     "경덕왕릉 의성조문국사적지",
+     "조문국사적지"
+    ],
+    "coordinate_source_url": "https://place.map.kakao.com/27561727",
+    "additional_source_urls": [
+     "https://place.map.kakao.com/27561727"
+    ],
+    "verified_on": "2026-11-26",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Uiseong-Jomunguk-001/74d7428211.jpg",
+      "thumb": "photos/KR-GB-Uiseong-Jomunguk-001/74d7428211_t.jpg",
+      "credit": "Seong Gyu Eok Men · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Peony_2_(109018645).jpeg"
+     },
+     {
+      "src": "photos/KR-GB-Uiseong-Jomunguk-001/e3504de36c.jpg",
+      "thumb": "photos/KR-GB-Uiseong-Jomunguk-001/e3504de36c_t.jpg",
+      "credit": "Seong Gyu Eok Men · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Peony_3_(109138335).jpeg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Yesan-Agroland-002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.7044918,
+     36.7919114
+    ]
+   },
+   "properties": {
+    "name": "아그로랜드 태신목장",
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "예산군",
+    "locality": "고덕면",
+    "address": "충청남도 예산군 고덕면 상몽2길 231",
+    "coordinate_status": "주소 기반 좌표—코스 설계 전 출입구 위치 재확인",
+    "category": [
+     "목장",
+     "수레국화 명소",
+     "청보리",
+     "계절 촬영지"
+    ],
+    "main_attraction": "넓은 초원을 파란 바다처럼 채우는 수레국화 물결과 청보리·나홀로나무·메타세쿼이아길",
+    "best_season": [
+     "5월 하순",
+     "6월 초",
+     "6월 중순"
+    ],
+    "season_detail": "수레국화와 청보리가 아름다운 시기는 대체로 5월 중순~6월 중순이며, 특히 5월 말~6월 초가 핵심 후보. 개화 기간이 짧아 출발 전 실시간 상태 확인 필요",
+    "other_seasons": "봄 벚꽃·겹벚꽃, 가을 코스모스 등 계절별 풍경 가능",
+    "terrain_context": "예산 고덕면과 당진 면천·순성 생활권 사이의 넓고 완만한 농촌·목장 지대",
+    "nearby_relationship": "행정구역은 예산군이지만 당진과 가까우며, 면천·합덕·순성 일대 장소와 묶기 좋음",
+    "cycling_use": "예산·당진 경계 농촌 라이딩의 핵심 목적지 또는 유료 관람형 장시간 촬영 정차점 후보",
+    "visual_value": "매우 높음—파란 수레국화 물결, 초록 초원, 고립목과 목장 풍경",
+    "story_value": "높음—'바다가 아닌 파란 꽃밭'이라는 시각적 반전과 초여름 계절 여행 소재",
+    "route_checks_required": [
+     "실제 도로망",
+     "누적 상승고도",
+     "차량 통행",
+     "노면",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "운영시간",
+     "입장료",
+     "자전거 보관",
+     "주말 혼잡"
+    ],
+    "source_url": "https://www.instagram.com/reel/DXtmDn4kTdu/",
+    "source_summary": "바다처럼 보이는 대규모 수레국화 풍경을 강조한 예산 아그로랜드 태신목장 추천 릴스",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·계절 개요 확인, 세부 코스 및 자전거 출입·보관 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-CN-Yesan-Agroland-002/ebe917596e.jpg",
+      "thumb": "photos/KR-CN-Yesan-Agroland-002/ebe917596e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Yesan-Agroland-002/7ecb2ea0ad.jpg",
+      "thumb": "photos/KR-CN-Yesan-Agroland-002/7ecb2ea0ad_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Yesan-Agroland-002/9f56469718.jpg",
+      "thumb": "photos/KR-CN-Yesan-Agroland-002/9f56469718_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Imsil-Bungeoseom-003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.1333,
+     35.6167
+    ]
+   },
+   "properties": {
+    "name": "옥정호 붕어섬 생태공원",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "임실군",
+    "locality": "운암면",
+    "address": "전북특별자치도 임실군 운암면 용운리 259-3 일원",
+    "coordinate_status": "붕어섬 일대 대략적 중심 좌표—코스 설계 전 출렁다리 입구 좌표 재확인",
+    "category": [
+     "호수",
+     "섬 생태공원",
+     "작약 명소",
+     "꽃양귀비",
+     "출렁다리"
+    ],
+    "main_attraction": "옥정호 수면과 420m 출렁다리, 섬 정원에 함께 피는 작약과 꽃양귀비의 서로 다른 풍경",
+    "best_season": [
+     "5월 중순",
+     "5월 하순"
+    ],
+    "season_detail": "작약과 꽃양귀비를 함께 보기 좋은 5월 핵심 후보. 개화 시기는 해마다 달라 출발 전 실시간 상태 확인 필요",
+    "other_seasons": "봄 철쭉·꽃잔디, 6월 수국, 가을 국화·구절초·억새 등 계절별 정원 풍경 가능",
+    "terrain_context": "옥정호를 둘러싼 산지와 굴곡진 호반도로, 호수 안 섬 형태의 생태공원",
+    "nearby_relationship": "임실 운암면 옥정호 권역에 있으며 국사봉 전망대·요산공원·옥정호 호반도로와 연계 가능",
+    "cycling_use": "옥정호 호반 라이딩의 핵심 관람·촬영 목적지. 공원 내부는 보행 관람지이므로 자전거 보관 후 출렁다리를 건너는 동선 검토 필요",
+    "visual_value": "매우 높음—호수 윤슬, 출렁다리, 작약과 꽃양귀비, 섬 정원의 중첩",
+    "story_value": "매우 높음—호반 라이딩 뒤 출렁다리를 건너 섬 정원에 들어가는 단계적 도착 구조",
+    "route_checks_required": [
+     "실제 호반도로망",
+     "누적 상승고도",
+     "급경사",
+     "차량 통행",
+     "터널",
+     "노면",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "수위·안개",
+     "운영시간",
+     "휴무일",
+     "입장료",
+     "자전거 보관",
+     "출렁다리 자전거 반입 여부"
+    ],
+    "source_url": "https://www.instagram.com/reel/DYjqw_Wxoat/",
+    "source_summary": "임실 붕어섬 생태공원에서 작약과 꽃양귀비를 동시에 볼 수 있는 5월 여행지 추천 릴스",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·계절 개요 확인, 좌표·세부 코스·자전거 보관 및 반입 조건 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Imsil-Bungeoseom-003/6267b388eb.jpg",
+      "thumb": "photos/KR-JB-Imsil-Bungeoseom-003/6267b388eb_t.jpg",
+      "credit": "Contax3 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EA%B5%AD%EC%82%AC%EB%B4%89-1.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Imsil-Bungeoseom-003/1cf1c31412.jpg",
+      "thumb": "photos/KR-JB-Imsil-Bungeoseom-003/1cf1c31412_t.jpg",
+      "credit": "Republic of  Korea from Seoul, Republic of Korea · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Imsilgun_County_61_(16665110929).jpg"
+     },
+     {
+      "src": "photos/KR-JB-Imsil-Bungeoseom-003/7e3196d240.jpg",
+      "thumb": "photos/KR-JB-Imsil-Bungeoseom-003/7e3196d240_t.jpg",
+      "credit": "Republic of  Korea from Seoul, Republic of Korea · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Imsilgun_County_60_(16850097752).jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Changnyeong-Namji-004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.477,
+     35.388
+    ]
+   },
+   "properties": {
+    "name": "창녕 남지 낙동강 유채단지",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "창녕군",
+    "locality": "남지읍",
+    "address": "경상남도 창녕군 남지읍 남지강변길 177 일대",
+    "coordinate_status": "유채단지·남지체육공원 일대 대략적 중심 좌표—코스 설계 전 주요 진입점 재확인",
+    "category": [
+     "유채꽃 명소",
+     "낙동강",
+     "강변공원",
+     "자전거길",
+     "봄 축제"
+    ],
+    "main_attraction": "낙동강 둔치 약 110만㎡를 채우는 거대한 유채꽃밭과 남지철교·강변이 함께 보이는 노란 풍경",
+    "best_season": [
+     "4월 초",
+     "4월 중순",
+     "4월 하순"
+    ],
+    "season_detail": "유채꽃 절정은 대체로 4월이며 해마다 기온과 파종 상태에 따라 달라짐. 축제 일정과 실시간 개화 상태를 출발 전 확인",
+    "other_seasons": "봄 벚꽃·튤립, 강변의 여름 녹음과 가을 억새·노을 풍경 가능",
+    "terrain_context": "낙동강과 남강 합류부 인근의 넓고 평탄한 강변 둔치와 제방 자전거길",
+    "nearby_relationship": "창녕 남지읍과 함안 칠서면의 경계이며 남지철교를 통해 양쪽 강변을 연결할 수 있음",
+    "cycling_use": "낙동강 자전거길 위에 있어 꽃밭을 단독 목적지로 삼거나 남지철교·남지수변공원·강나루생태공원을 묶는 평지 라이딩의 핵심 포인트",
+    "visual_value": "매우 높음—광대한 노란 꽃밭, 낙동강 수평선, 트러스형 남지철교의 조합",
+    "story_value": "높음—'축구장 150개 규모의 노란 바다'를 실제 자전거로 가로지르며 검증하는 계절형 코스 소재",
+    "route_checks_required": [
+     "축제기간 자전거 통행 제한",
+     "실제 자전거길 동선",
+     "차량 통행",
+     "노면",
+     "바람",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "축제 일정",
+     "혼잡 시간",
+     "강변 증수",
+     "남지철교 통행 상태"
+    ],
+    "source_url": "https://www.instagram.com/reel/DWYnYSwERBw/",
+    "source_summary": "축구장 약 150개 규모의 창녕 남지 유채단지를 '노란 바다'로 소개한 봄 여행지 추천 릴스",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·계절·자전거길 연계 개요 확인, 좌표·축제기간 통행·세부 코스 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Changnyeong-Namji-004/0224c40d44.jpg",
+      "thumb": "photos/KR-GN-Changnyeong-Namji-004/0224c40d44_t.jpg",
+      "credit": "Dittwjfsdgkvkdjg · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NamjiB.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Namwon-Bamtijae-005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.383,
+     35.455
+    ]
+   },
+   "properties": {
+    "name": "남원 뒷밤재길 배롱나무길",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "남원시",
+    "locality": "광치동",
+    "address": "전북특별자치도 남원시 광치동 산181-2 일대",
+    "coordinate_status": "광치동 뒷밤재길 구간 대략 좌표—핵심 배롱나무 구간 약 2km의 정확한 시작·종점은 코스 설계 전 재확인",
+    "category": [
+     "배롱나무길",
+     "옛 고갯길",
+     "여름 꽃길",
+     "드라이브·라이딩 촬영지"
+    ],
+    "main_attraction": "남원과 전주를 잇던 구도로의 핵심 구간 약 2km를 따라 이어지는 약 250그루의 진홍빛 배롱나무와 숲길 터널 풍경",
+    "best_season": [
+     "7월 하순",
+     "8월 초",
+     "8월 중순"
+    ],
+    "season_detail": "배롱나무는 한여름에 피며 2026년에는 8월 초순 만개 사례가 확인됨. 해마다 폭염·강우에 따라 절정이 짧아 실시간 개화 상태 확인 필요",
+    "other_seasons": "봄의 신록과 벚꽃, 가을 숲길 풍경도 가능하지만 핵심 가치는 여름 배롱나무",
+    "terrain_context": "남원 도심 북쪽 산지 사이를 넘는 옛 고갯길로, 배롱나무 핵심 구간은 약 2km이며 평지 코스가 아닌 짧은 업힐·다운힐 구간",
+    "nearby_relationship": "남원 도심과 사매면 사이이며 요천 자전거길·광한루원 등 남원 시내 코스와 연결 가능",
+    "cycling_use": "남원 도심 또는 요천 자전거길에 짧은 고갯길을 추가하는 여름 계절 촬영 구간. 차량이 비교적 적은 구도로라는 장점이 있으나 경사와 노폭 확인 필요",
+    "visual_value": "매우 높음—짙은 숲과 붉은 배롱나무가 굽은 도로를 덮는 장면",
+    "story_value": "높음—무더운 여름에만 완성되는 옛 고갯길을 찾아가는 계절형 라이딩 소재",
+    "route_checks_required": [
+     "핵심 2km 구간의 정확한 시작·종점",
+     "전체 구도로 길이",
+     "누적 상승고도",
+     "최대 경사",
+     "노폭",
+     "차량 통행",
+     "노면",
+     "블라인드 코너",
+     "갓길 촬영 안전",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "폭염",
+     "낙화 상태"
+    ],
+    "source_url": "https://www.instagram.com/reel/DbpgKBeS3h_/",
+    "additional_source_urls": [
+     "https://www.instagram.com/reel/DbonFtlyTGQ/"
+    ],
+    "source_summary": "2026년 8월 초 남원 광치동 뒷밤재길의 만개한 배롱나무 터널과 핵심 꽃길 약 2km·약 250그루 정보를 소개한 릴스들",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·계절·핵심 꽃길 약 2km·약 250그루 개요 확인, 정확한 구간·전체 구도로 길이·좌표·고도·노폭·세부 자전거 안전 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Taean-Hakampo-CrapeMyrtle-006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.225,
+     36.928
+    ]
+   },
+   "properties": {
+    "name": "태안 학암포·민어도 방면 배롱나무 가로수길",
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "태안군",
+    "locality": "원북면 방갈리",
+    "address": "충청남도 태안군 원북면 방갈리, 학암포·민어도 방면 도로 일대",
+    "coordinate_status": "약 2km 가로수 구간의 대략적 중심 좌표—정확한 시작·종점은 코스 설계 전 재확인",
+    "category": [
+     "배롱나무 가로수길",
+     "해안 접근로",
+     "여름 꽃길",
+     "계절 촬영지"
+    ],
+    "main_attraction": "학암포와 민어도 방면 도로 약 2km 양옆으로 길게 이어지는 붉은 배롱나무 가로수",
+    "best_season": [
+     "8월 초",
+     "8월 중순",
+     "8월 하순",
+     "9월 초"
+    ],
+    "season_detail": "배롱나무는 8월부터 9월까지 피며 핵심 촬영 시기는 보통 8월 초~하순. 개화와 낙화 상태를 출발 전 확인",
+    "other_seasons": "꽃이 없는 계절에는 학암포·민어도·이원방조제로 향하는 해안 연결 도로의 역할이 중심",
+    "terrain_context": "태안반도 북서쪽의 비교적 완만한 농촌·해안 접근로로 서해 해변과 방조제 지형에 연결됨",
+    "nearby_relationship": "학암포해수욕장·민어도선착장·이원방조제와 가까우며 신두리 해안사구도 인근 권역에 있음",
+    "cycling_use": "태안 북부 해안 라이딩에서 약 2km의 계절 하이라이트 구간. 배롱나무길만 목적지로 삼기보다 학암포·민어도·이원방조제와 묶는 편이 적합",
+    "visual_value": "높음—붉은 배롱나무 가로수와 굽은 해안 접근 도로의 조합",
+    "story_value": "높음—여름 꽃길을 통과한 뒤 서해의 작은 해변이나 방조제로 도착하는 진행형 코스 소재",
+    "route_checks_required": [
+     "정확한 2km 시작·종점",
+     "도로 번호",
+     "노폭",
+     "갓길",
+     "차량·화물차 통행",
+     "태안화력 주변 통행",
+     "노면",
+     "바람",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "폭염",
+     "해안 조석",
+     "촬영 정차 안전"
+    ],
+    "source_url": "https://www.instagram.com/p/DbDSaQ2lPsl/",
+    "source_summary": "태안에서 학암포·민어도 방면으로 이어지는 약 2km 배롱나무 가로수길을 소개한 게시물",
+    "added_on": "2026-08-22",
+    "verification_status": "장소 권역·계절·길이 개요 확인, 정확한 좌표·도로 구간·자전거 안전 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/ae824369e4.jpg",
+      "thumb": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/ae824369e4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/e56596dbe1.jpg",
+      "thumb": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/e56596dbe1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/650fa222f1.jpg",
+      "thumb": "photos/KR-CN-Taean-Hakampo-CrapeMyrtle-006/650fa222f1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.267,
+     35.235
+    ]
+   },
+   "properties": {
+    "name": "진주 지수승산부자마을",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "진주시",
+    "locality": "지수면 승산리",
+    "address": "경상남도 진주시 지수면 지수로 482",
+    "coordinate_status": "진주관광 공식 주소 기준 마을 대표 좌표—정밀 진입점은 방문 전 재확인",
+    "category": [
+     "배롱나무",
+     "한옥마을",
+     "돌담길",
+     "K-기업가정신",
+     "여름 촬영지",
+     "공개 관광지"
+    ],
+    "main_attraction": "승산마을의 옛 한옥과 돌담길 사이로 피는 분홍빛 배롱나무, LG·GS 등 한국 기업가들의 발자취를 함께 보는 마을 풍경",
+    "best_season": [
+     "7월 중순",
+     "7월 하순",
+     "8월 초"
+    ],
+    "season_detail": "2026년 7월에 배롱나무 만개 촬영 사례가 확인됨. 폭염과 강우에 따라 꽃 상태가 빠르게 변하므로 7월 초부터 실시간 개화 상태 확인 필요",
+    "other_seasons": "가을에는 은행나무와 한옥마을, 사계절은 K-기업가정신센터와 산책로를 중심으로 이용 가능하지만 꽃 촬영 가치는 여름이 가장 높음",
+    "terrain_context": "지수면 농촌 평야의 포장도로와 마을길을 이어 접근하는 구조. 마을 내부는 좁은 길과 보행자가 있어 저속 주행과 자전거 주차 후 도보 관람이 적합",
+    "nearby_relationship": "지수 IC와 가깝고 K-기업가정신센터·승산에부자한옥과 함께 마을 산책 동선으로 묶을 수 있음. 진주 도심보다 함안·의령 방향 농촌 코스와의 연결성이 더 좋음",
+    "cycling_use": "지수면 농촌도로를 짧게 타고 승산부자마을을 종착 촬영지로 삼는 여름 라이딩에 적합. 마을 내부는 자전거를 세우고 한옥·돌담·배롱나무를 걸어서 보는 구성이 현실적",
+    "visual_value": "매우 높음—분홍빛 배롱나무와 한옥 처마, 돌담길, 농촌 풍경을 한 프레임에 구성 가능",
+    "story_value": "매우 높음—단순한 꽃 명소를 넘어 LG·GS 등 한국 기업가들의 발자취와 마을의 기업가정신 이야기를 함께 풀 수 있음",
+    "route_checks_required": [
+     "2027년 배롱나무 개화 상태",
+     "관광안내소·센터 운영시간",
+     "자전거 거치대",
+     "실제 진입점과 주차장",
+     "지수면 기점 실제 거리",
+     "누적 상승고도",
+     "농촌도로 교통량",
+     "도로폭과 갓길",
+     "주민 불편",
+     "보행자 혼잡",
+     "폭염·그늘",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://blog.naver.com/summerrb/224354875744",
+    "official_source_urls": [
+     "https://www.jinju.go.kr/02232/02818/06920.web?tord=hit"
+    ],
+    "source_summary": "공개 방문이 가능한 진주 지수승산부자마을의 한옥·돌담길·배롱나무 풍경을 소개한 블로그 자료",
+    "added_on": "2026-08-22",
+    "verification_status": "진주관광 공식 장소명·주소·관리기관·전화번호 확인, 2026년 7월 배롱나무 만개 촬영 사례 확인, 실제 자전거 코스 수치·교통량·거치 조건 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/675fb29e98.jpg",
+      "thumb": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/675fb29e98_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/c5b8e3d45d.jpg",
+      "thumb": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/c5b8e3d45d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/36769b3b29.jpg",
+      "thumb": "photos/KR-GN-Jinju-Jisu-Seungsan-CrapeMyrtle-007/36769b3b29_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Geochang-Gamaksan-Byeolbaram-008",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.924,
+     35.596
+    ]
+   },
+   "properties": {
+    "name": "거창 감악산 별바람언덕",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "거창군",
+    "locality": "신원면",
+    "address": "경상남도 거창군 신원면 연수사길 452 일원",
+    "coordinate_status": "감악산 정상부 별바람언덕 대략 좌표—코스 설계 전 행사장 진입점 재확인",
+    "category": [
+     "아스타국화 명소",
+     "고원 꽃밭",
+     "풍력발전단지",
+     "가을 축제",
+     "전망 촬영지"
+    ],
+    "main_attraction": "해발 약 900m 고원에 펼쳐지는 보랏빛 아스타국화와 풍력발전기·산 능선의 조합",
+    "best_season": [
+     "9월 하순",
+     "10월 초"
+    ],
+    "season_detail": "아스타국화는 보통 9월 하순~10월 초가 핵심 후보. 2026년 감악산 꽃별여행은 9월 18일~10월 11일 예정이며 실제 만개 상태는 출발 직전 재확인 필요",
+    "other_seasons": "여름 고원 풍경과 둘레길, 가을 구절초·억새·별 관측 소재도 연계 가능",
+    "terrain_context": "감악산 정상부 해발 약 900m의 고원·풍력단지로, 접근로는 급경사와 연속 커브가 있는 산악도로",
+    "nearby_relationship": "거창군 남부 신원면에 있으며 합천호·산청 생초 권역과 산악 코스로 연결 가능하지만 고도 부담이 큼",
+    "cycling_use": "가을 산악 라이딩의 강한 목적지 후보. 꽃밭과 풍력발전기라는 보상은 크지만 정상 접근 급경사·축제 차량 혼잡 때문에 일반 코스보다 챌린지형 또는 차량 접근 후 주변 라이딩이 현실적",
+    "visual_value": "매우 높음—보랏빛 꽃밭, 거대한 풍력발전기, 고원 능선과 운해 가능성",
+    "story_value": "매우 높음—급경사를 올라 해발 900m의 보라색 고원에 도착하는 명확한 고생과 보상 구조",
+    "route_checks_required": [
+     "정확한 진입로",
+     "누적 상승고도",
+     "최대 경사",
+     "연속 급커브",
+     "노폭",
+     "차량 통행",
+     "축제 교통통제",
+     "2026 사전예약 차량 운영",
+     "자전거 출입 제한",
+     "노면",
+     "강풍",
+     "기온",
+     "안개",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "행사 일정",
+     "혼잡 시간"
+    ],
+    "source_url": "https://www.instagram.com/reel/Db42dJ8MLO4/",
+    "source_summary": "거창 감악산 별바람언덕의 해발 900m 보랏빛 아스타국화와 2026년 꽃별여행 방문 정보를 소개한 릴스",
+    "added_on": "2026-08-22",
+    "verification_status": "장소·주소·계절·2026 행사 일정 개요 확인, 좌표·고도·교통통제·자전거 접근 조건 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/35f43a3805.jpg",
+      "thumb": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/35f43a3805_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/4e8c75ab61.jpg",
+      "thumb": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/4e8c75ab61_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/6e8fd81ace.jpg",
+      "thumb": "photos/KR-GN-Geochang-Gamaksan-Byeolbaram-008/6e8fd81ace_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gwangyang-Seomjingang-Flowerfield-009",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.758,
+     34.99
+    ]
+   },
+   "properties": {
+    "name": "광양 섬진강 유채꽃단지",
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "광양시",
+    "locality": "진월면",
+    "address": "전라남도 광양시 진월면 월길리 8-11 일원",
+    "coordinate_status": "월길리 섬진강 둔치 대략 좌표—코스 설계 전 주차장·자전거길 진입점 재확인",
+    "category": [
+     "황화코스모스 명소",
+     "유채꽃 명소",
+     "섬진강",
+     "강변 둔치",
+     "계절 촬영지"
+    ],
+    "main_attraction": "섬진강과 섬진강대교를 배경으로 약 4만평 규모 둔치에 펼쳐지는 주황·황금빛 황화코스모스",
+    "best_season": [
+     "8월 하순",
+     "9월 초",
+     "3월 하순",
+     "4월 초"
+    ],
+    "season_detail": "2026년 8월 23일 약 80% 이상 개화, 8월 24일 만개 촬영 사례가 연이어 확인됨. 여름 꽃은 8월 하순~9월 초를 우선 후보로 보고 출발 전 상태 재확인. 봄에는 유채꽃과 벚꽃을 함께 볼 수 있음",
+    "other_seasons": "봄에는 노란 유채꽃과 벚꽃, 늦여름에는 황화코스모스와 배롱나무가 핵심이라 한 장소를 서로 다른 계절 영상에 재활용 가능",
+    "terrain_context": "광양과 하동 경계의 평탄한 섬진강 둔치·제방 지형. 진입 강둑길 일부는 폭이 좁음",
+    "nearby_relationship": "섬진강대교 서쪽 광양 진월면에 있으며 하동포구·하동읍·망덕포구 및 섬진강 자전거길과 연결하기 좋음",
+    "cycling_use": "섬진강 자전거길 또는 광양–하동 강변 라이딩에 바로 넣기 쉬운 계절 촬영 정차점. 평지 중심이라 접근성이 높고 꽃밭–섬진강–대교를 한 구간에서 회수할 수 있음",
+    "visual_value": "매우 높음—주황빛 꽃물결, 푸른 섬진강, 섬진강대교와 하동 방향 원경의 조합",
+    "story_value": "높음—봄 유채꽃밭이 늦여름에는 황화코스모스로 바뀌는 계절 변화와 강을 건너 광양·하동을 연결하는 여행 소재",
+    "route_checks_required": [
+     "정확한 꽃밭 범위",
+     "주차장·자전거길 진입점",
+     "제방길 노폭",
+     "차량 통행",
+     "침수·강변 증수",
+     "노면",
+     "그늘 부족",
+     "폭염",
+     "보급",
+     "화장실",
+     "개화 상황",
+     "예초·정비 일정",
+     "꽃밭 내 자전거 출입 제한",
+     "섬진강대교 자전거 통행 안전"
+    ],
+    "source_url": "https://www.instagram.com/reel/DcSVrgZyOo9/",
+    "additional_source_urls": [
+     "https://www.instagram.com/reel/DcbRgThyxWl/"
+    ],
+    "source_summary": "2026년 8월 하순 광양 섬진강 유채꽃단지에 만개한 대규모 황화코스모스와 방문 정보를 소개한 릴스",
+    "added_on": "2026-08-25",
+    "verification_status": "장소·주소·계절·2026년 8월 개화 개요 확인, 좌표·제방 진입·자전거 통행 조건 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Muju-Namdaecheon-Firefly-NightRide-010",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6651935,
+     36.0032403
+    ]
+   },
+   "properties": {
+    "name": "무주 남대천 반딧불이 연계 야간 라이딩",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "무주군",
+    "locality": "무주읍 당산리",
+    "address": "전북특별자치도 무주군 무주읍 최북로 15 지남공원 P2·남대천 일원",
+    "coordinate_status": "2026년 신비탐사 집결지 P2 주소 기반 좌표—실제 반딧불이 서식지 좌표가 아니며 서식지는 비공개",
+    "category": [
+     "야간 라이딩",
+     "반딧불이 연계",
+     "남대천 자전거길",
+     "생태관찰",
+     "축제",
+     "짧은 코스 후보"
+    ],
+    "main_attraction": "남대천 강변의 야경을 짧게 달린 뒤 전용 탐사버스로 비공개 반딧불이 서식지에 이동해 자연광을 관찰하는 이원화된 야간 체험",
+    "best_season": [
+     "6월",
+     "9월 초",
+     "9월 중순"
+    ],
+    "season_detail": "무주 반딧불이 신비탐사는 통상 6월과 9월에 운영. 2026년 늦반딧불이 탐사는 9월 4~20일 18:40~21:00에 15회 운영하며 9월 14~15일은 미운영. 축제는 9월 4~12일 예정. 예약·기상·출현 상태를 방문 직전 재확인",
+    "other_seasons": "반딧불이 관찰 기간 외에는 남대천 강변과 무주읍 야경을 보는 짧은 야간 라이딩으로만 활용",
+    "terrain_context": "지남공원과 무주읍을 지나는 남대천 둔치 중심의 평탄한 자전거길. 일부 연결부와 시내 구간은 도로 또는 자전거우선도로이며 하천 횡단부 상태에 따라 우회가 필요",
+    "nearby_relationship": "지남공원 P2는 2026년 반딧불이 신비탐사 집결지이며 남대천 둔치 자전거길과 바로 연결. 무주읍·소이나루공원 방향으로 연장 가능",
+    "cycling_use": "권장 초안은 지남공원 P2에서 출발해 남대천 둔치 자전거길을 왕복하는 약 6~10km·30~50분의 짧은 야간 라이딩. 탐사 탑승수속 전에 복귀하는 구조이며, 정확한 반환점·야간 조명·축제 통제구간 확인 후 확정. 공개 자료의 무주읍 순환 15km 코스는 업힐과 도로 구간이 있어 야간에는 축소안이 더 적합",
+    "night_route_draft": {
+     "start_finish": "지남공원 P2(반디 탐사존·최북로 15 일대)",
+     "course": "지남공원 → 남대천 둔치 자전거길 → 안전한 반환점에서 회차 → 지남공원",
+     "estimated_distance": "왕복 약 6~10km 후보—지도와 현장 통제 확인 전 추정",
+     "estimated_duration": "약 30~50분",
+     "difficulty": "쉬움 후보—둔치 평지 중심",
+     "operation_rule": "반딧불이 서식지에는 자전거로 접근하지 않고 공식 탐사버스 이용. 라이딩은 집결지 인근 남대천 구간에서만 종료"
+    },
+    "ecology_rules": [
+     "서식지 내부 자전거 진입 금지 전제",
+     "관찰 구간 전조등·후미등·휴대전화 플래시·LED 사용 금지",
+     "큰 소리와 풀숲 진입 금지",
+     "공식 안내자와 탐사 동선 준수"
+    ],
+    "visual_value": "매우 높음—남대천 야경과 실제 반딧불이 자연광을 한 영상에 담을 수 있으나 두 장면의 촬영 규칙을 분리해야 함",
+    "story_value": "매우 높음—인공조명으로 달리는 야간 라이딩에서 빛을 끄고 자연의 빛을 기다리는 명확한 전환과 보상 구조",
+    "route_checks_required": [
+     "남대천 둔치 자전거길의 2026 야간 통행 가능 여부",
+     "축제기간 자전거 통제구간",
+     "야간 조명과 어두운 구간",
+     "정확한 6~10km 반환점",
+     "노면",
+     "보행자 혼잡",
+     "침수·징검다리 통제",
+     "도로 횡단",
+     "주차와 자전거 보관",
+     "탐사버스 자전거 적재 불가 여부",
+     "탑승수속 전 복귀시간",
+     "사전예약",
+     "기상 취소",
+     "반딧불이 출현 상태",
+     "촬영 허용 범위"
+    ],
+    "source_url": "https://www.instagram.com/p/Db-NMsloG96/",
+    "official_source_urls": [
+     "https://www.firefly.or.kr/",
+     "https://www.firefly.or.kr/content/index.sgk?dname=F02&gubun=f0202",
+     "https://tour.muju.go.kr/tour/contents.do?key=139"
+    ],
+    "source_summary": "2026년 제30회 무주반딧불축제와 반딧불이 신비탐사를 소개한 게시물. 비공개 서식지 직접 라이딩이 아니라 지남공원·남대천의 짧은 야간 라이딩 후 공식 탐사버스로 전환하는 코스로 저장",
+    "added_on": "2026-08-27",
+    "verification_status": "2026 축제·탐사 일정, 집결지, 전용버스 이동 및 남대천 자전거길 존재 확인. 짧은 왕복 거리·반환점·야간 조명·축제기간 자전거 통제는 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/563066338f.jpg",
+      "thumb": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/563066338f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/6317146871.jpg",
+      "thumb": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/6317146871_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/c0fae25d58.jpg",
+      "thumb": "photos/KR-JB-Muju-Namdaecheon-Firefly-NightRide-010/c0fae25d58_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Gochang-Seonunsa-Lycoris-011",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5777,
+     35.4966
+    ]
+   },
+   "properties": {
+    "name": "고창 선운산·선운사 꽃무릇",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "고창군",
+    "locality": "아산면 삼인리",
+    "address": "전북특별자치도 고창군 아산면 선운사로 250",
+    "coordinate_status": "선운사 일대 대략 좌표—꽃무릇 군락과 자전거 보관 지점은 코스 설계 전 재확인",
+    "category": [
+     "꽃무릇 명소",
+     "사찰",
+     "생태숲",
+     "계곡",
+     "가을 촬영지"
+    ],
+    "main_attraction": "선운산 생태숲부터 선운사·도솔천을 따라 이어지는 붉은 꽃무릇과 짙은 숲·사찰의 대비",
+    "best_season": [
+     "9월 중순",
+     "9월 하순",
+     "10월 초"
+    ],
+    "season_detail": "꽃무릇은 대체로 9월 중순부터 피며 9월 하순 전후가 핵심 후보. 개화 기간이 짧아 출발 직전 실시간 상태 확인 필요",
+    "other_seasons": "봄 동백과 벚꽃, 늦가을 도솔천 단풍도 별도 계절 소재로 활용 가능",
+    "terrain_context": "선운산 북쪽 계곡을 따라 들어가는 관광도로와 보행 중심의 사찰·생태숲 구간",
+    "nearby_relationship": "고창 북서부 선운산도립공원에 있으며 선운산IC·인천강·구시포·동호해변 권역과 연계 가능",
+    "cycling_use": "선운산 진입도로를 목적지 업힐로 활용하고 주차장 또는 허용 지점에 자전거를 보관한 뒤 생태숲·도솔천 꽃무릇 구간은 걷는 방식이 현실적",
+    "visual_value": "매우 높음—초록 숲, 계곡 반영, 붉은 꽃무릇과 고찰의 조합",
+    "story_value": "매우 높음—자전거로 산사 입구에 도착한 뒤 붉은 숲길로 전환되는 계절 보상 구조",
+    "route_checks_required": [
+     "선운사 진입도로 교통량",
+     "경사와 노폭",
+     "주말 관광차량",
+     "자전거 보관",
+     "경내·생태숲 자전거 반입",
+     "운영시간",
+     "주차요금",
+     "개화 상황",
+     "보행자 혼잡",
+     "촬영 허용 범위",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DcNbNy1CTK1/",
+    "source_summary": "전북 9월 꽃무릇 명소 네 곳 중 고창 선운산·선운사를 소개한 다중 이미지 게시물",
+    "added_on": "2026-08-27",
+    "verification_status": "장소·주소·꽃무릇 시기 개요 확인, 좌표·자전거 접근 및 보관·세부 코스 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/ea3da4bd61.jpg",
+      "thumb": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/ea3da4bd61_t.jpg",
+      "credit": "(c)한국불교문화사업단, culturalcorpsofkoreanbuddhism · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%84%A0%EC%9A%B4%EC%82%AC1.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/26976c504f.jpg",
+      "thumb": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/26976c504f_t.jpg",
+      "credit": "Dalgial · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EA%B3%A0%EC%B0%BD_%EC%84%A0%EC%9A%B4%EC%82%AC_%EB%A7%8C%EC%84%B8%EB%A3%A8.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/a0adf0de3a.jpg",
+      "thumb": "photos/KR-JB-Gochang-Seonunsa-Lycoris-011/a0adf0de3a_t.jpg",
+      "credit": "Lance Vanlewen · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Seonunsa_Temple,_South_Korea.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Gimje-Geumsansa-Lycoris-012",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0533,
+     35.7223
+    ]
+   },
+   "properties": {
+    "name": "김제 모악산 금산사 꽃무릇",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "김제시",
+    "locality": "금산면 금산리",
+    "address": "전북특별자치도 김제시 금산면 모악15길 1",
+    "coordinate_status": "금산사 일대 대략 좌표—꽃무릇 군락과 자전거 보관 지점은 코스 설계 전 재확인",
+    "category": [
+     "꽃무릇 명소",
+     "사찰",
+     "모악산",
+     "가을 촬영지",
+     "업힐 목적지"
+    ],
+    "main_attraction": "모악산 자락의 고찰 진입길과 경내 주변에 피는 붉은 꽃무릇",
+    "best_season": [
+     "9월 중순",
+     "9월 하순"
+    ],
+    "season_detail": "꽃무릇 핵심 시기는 보통 9월 중·하순 후보. 사찰 공지와 실시간 개화 사진을 출발 전 확인",
+    "other_seasons": "봄 벚꽃·신록과 가을 단풍, 모악산 사찰 풍경으로 확장 가능",
+    "terrain_context": "호남평야에서 모악산 서쪽 자락으로 들어가는 완만한 접근로 뒤 사찰 가까이에서 경사가 높아지는 산지 지형",
+    "nearby_relationship": "금산사IC에서 약 4km이며 김제평야·금평저수지·전주 모악산 권역과 연결 가능",
+    "cycling_use": "김제평야 라이딩의 산지 보상 지점이나 금산사 접근 업힐의 종점 후보. 경내 꽃무릇은 자전거 보관 후 도보 관람 전제",
+    "visual_value": "높음—평야에서 산사로 바뀌는 지형과 붉은 꽃무릇·전통 건축의 조합",
+    "story_value": "높음—넓은 평야를 달려 모악산 자락의 붉은 사찰길에 도착하는 대비",
+    "route_checks_required": [
+     "금산사 접근도로 경사",
+     "차량 통행",
+     "노폭",
+     "주차장 이후 자전거 반입",
+     "자전거 보관",
+     "운영시간",
+     "주차요금",
+     "개화 상황",
+     "보행자 혼잡",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DcNbNy1CTK1/",
+    "source_summary": "전북 9월 꽃무릇 명소 네 곳 중 김제 금산사를 소개한 다중 이미지 게시물",
+    "added_on": "2026-08-27",
+    "verification_status": "장소·주소·계절 개요 확인, 좌표·개화 군락·경사·자전거 접근 및 보관 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/e86801f023.jpg",
+      "thumb": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/e86801f023_t.jpg",
+      "credit": "Steve46814 (talk) · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Korea-Gimje-Geumsansa-05.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/52fafaf9d8.jpg",
+      "thumb": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/52fafaf9d8_t.jpg",
+      "credit": "Steve46814 (talk) · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Korea-Gimje-Geumsansa-01.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/b47d334e8b.jpg",
+      "thumb": "photos/KR-JB-Gimje-Geumsansa-Lycoris-012/b47d334e8b_t.jpg",
+      "credit": "(c)한국불교문화사업단, culturalcorpsofkoreanbuddhism · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EA%B8%88%EC%82%B0%EC%82%AC_%EA%B2%A8%EC%9A%B8.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Buan-Seokbulsan-Lycoris-013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.654,
+     35.692
+    ]
+   },
+   "properties": {
+    "name": "부안 하서면 석불산 꽃무릇",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "부안군",
+    "locality": "하서면 청호리 일대",
+    "address": "전북특별자치도 부안군 하서면 청호마을·석불산 일대",
+    "coordinate_status": "하서면 청호리 석불산의 임시 대략 좌표—꽃무릇 산책길 입구와 정확한 접근 주소 미확인",
+    "category": [
+     "꽃무릇 군락",
+     "소나무길",
+     "산책로",
+     "가을 촬영지",
+     "위치 추가확인"
+    ],
+    "main_attraction": "석불산 소나무길과 산책로를 따라 조성된 대규모 붉은 꽃무릇 군락",
+    "best_season": [
+     "9월 중순",
+     "9월 하순"
+    ],
+    "season_detail": "지역 축제와 만개 사례는 주로 9월 중·하순에 확인됨. 연도별 행사와 개화 상태를 재확인",
+    "other_seasons": "꽃이 없는 계절에는 석불산 산책과 청호저수지·새만금 방면 조망 소재가 중심",
+    "terrain_context": "청호마을 뒤 해발 약 290m 석불산 자락의 소나무 숲길·임도·산책로. 산 정상 접근은 자전거 코스가 아닌 등산 성격",
+    "nearby_relationship": "변산반도 진입 길목과 청호저수지 인근으로 새만금·변산 해안 코스의 내륙 촬영 지점 후보",
+    "cycling_use": "청호마을 또는 확인된 산책길 입구까지 농촌도로로 접근하고 자전거를 보관한 뒤 꽃무릇 구간은 도보 관람하는 후보. 정확한 입구 확인 전 코스 확정 보류",
+    "visual_value": "매우 높음—곧게 선 소나무와 지면을 덮는 붉은 꽃무릇의 강한 수직·수평 대비",
+    "story_value": "높음—해안으로 향하는 길목에서 산속 붉은 숲을 발견하는 비주류 장소 프레임에 적합",
+    "route_checks_required": [
+     "정확한 꽃무릇 산책길 입구",
+     "좌표와 주소",
+     "공개 출입 여부",
+     "축제 일정",
+     "자전거 보관",
+     "임도 자전거 통행",
+     "경사",
+     "노면",
+     "농촌도로 차량 통행",
+     "개화 상황",
+     "주민 불편",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DcNbNy1CTK1/",
+    "source_summary": "전북 9월 꽃무릇 명소 네 곳 중 부안 하서면 석불산을 소개한 다중 이미지 게시물",
+    "added_on": "2026-08-27",
+    "verification_status": "부안 하서면 석불산 꽃무릇 군락과 계절 개요 확인, 정확한 입구·좌표·접근 허용·자전거 동선 미확인—코스 추천 보류"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.883,
+     35.508
+    ]
+   },
+   "properties": {
+    "name": "정읍 내장산수목원 꽃무릇",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "정읍시",
+    "locality": "쌍암동",
+    "address": "전북특별자치도 정읍시 내장호반로 194-28",
+    "coordinate_status": "내장산수목원 주소 기반 대략 좌표—꽃무릇 군락과 출입구는 코스 설계 전 재확인",
+    "category": [
+     "꽃무릇 명소",
+     "수목원",
+     "내장호",
+     "산책로",
+     "가을 촬영지"
+    ],
+    "main_attraction": "내장호를 지나 조각공원 인근 숲 아래 형성된 붉은 꽃무릇 군락과 수목원 산책길",
+    "best_season": [
+     "9월 중순",
+     "9월 하순"
+    ],
+    "season_detail": "9월부터 개화해 약 보름간 붉은 군락을 볼 수 있는 것으로 안내됨. 출발 전 실시간 개화 상태 확인",
+    "other_seasons": "내장호 신록과 늦가을 내장산 단풍은 별도 시기의 강한 촬영 소재",
+    "terrain_context": "정읍 시내에서 내장산으로 진입하는 내장호반도로와 호수·수목원·산지의 전환 구간",
+    "nearby_relationship": "내장호·내장산조각공원·내장산국립공원 진입부와 가까워 정읍–내장산 라이딩의 중간 또는 종점 후보",
+    "cycling_use": "정읍 시내에서 내장호반도로를 따라 접근하는 가을 목적지 후보. 수목원 내부는 자전거를 보관하고 도보 관람하는 방식 검토",
+    "visual_value": "매우 높음—호수 진입 풍경 뒤 숲 아래 붉은 꽃무릇 군락이 등장하는 구성",
+    "story_value": "높음—단풍으로 유명한 내장산에서 단풍보다 먼저 오는 붉은 계절을 확인하는 질문형 소재",
+    "route_checks_required": [
+     "내장호반도로 차량 통행",
+     "경사",
+     "노폭과 갓길",
+     "터널 여부",
+     "수목원 자전거 반입",
+     "자전거 보관",
+     "운영시간",
+     "개화 상황",
+     "보행자 혼잡",
+     "국립공원 통제",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DcNbNy1CTK1/",
+    "source_summary": "전북 9월 꽃무릇 명소 네 곳 중 정읍 내장산수목원 군락을 소개한 다중 이미지 게시물",
+    "added_on": "2026-08-27",
+    "verification_status": "장소·주소·꽃무릇 계절 개요 확인, 좌표·호반도로·자전거 반입 및 보관·세부 코스 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/e42c16d1e4.jpg",
+      "thumb": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/e42c16d1e4_t.jpg",
+      "credit": "SHUNSHAN PIAO · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%8B%A8%ED%92%8D.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/749416fae1.jpg",
+      "thumb": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/749416fae1_t.jpg",
+      "credit": "Marcella Astrid · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%82%B4%EC%9E%A5%EC%82%B0_(Naejangsan).jpg"
+     },
+     {
+      "src": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/4544694289.jpg",
+      "thumb": "photos/KR-JB-Jeongeup-Naejangsan-Arboretum-Lycoris-014/4544694289_t.jpg",
+      "credit": "Lance Vanlewen · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Naejangsan,_South_Korea_(2).jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Geochang-Gajo-HotSpring-FlowerField-015",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.01,
+     35.713
+    ]
+   },
+   "properties": {
+    "name": "거창 가조온천 꽃단지",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "거창군",
+    "locality": "가조면 석강리",
+    "address": "경상남도 거창군 가조면 석강리 1378-53 일대",
+    "coordinate_status": "석강리 꽃단지 일대 대략 좌표—지번 중심점과 자전거 진입점은 코스 설계 전 재확인",
+    "category": [
+     "코스모스 명소",
+     "황화코스모스",
+     "강변 꽃단지",
+     "온천",
+     "가을 촬영지"
+    ],
+    "main_attraction": "지산천변 약 420m·1만7천㎡ 규모 꽃단지를 빽빽하게 채우는 분홍 코스모스와 황화코스모스, 미녀봉·박유산을 포함한 가조분지 산세",
+    "best_season": [
+     "9월 하순",
+     "10월 초",
+     "10월 중순"
+    ],
+    "season_detail": "주요 개화 시기는 대체로 9월 말~10월 중순. 파종 꽃종과 절정 시점이 해마다 바뀌며, 2026년 게시물은 일반 코스모스와 황화코스모스를 함께 소개하므로 출발 전 실제 품종과 개화율 확인 필요",
+    "other_seasons": "봄~가을에는 가조온천 족욕체험과 지산천 수변 산책로를 활용할 수 있으나 꽃밭의 핵심 가치는 가을",
+    "terrain_context": "천 미터급 산으로 둘러싸인 가조분지의 평탄한 지산천변 꽃단지와 농촌도로. 꽃밭 내부는 화강암 파쇄석 산책로",
+    "nearby_relationship": "가조온천·족욕체험장과 가깝고 지산천 수변 산책로 약 1.44km 및 가조면 농촌도로와 연결 가능. 감악산 별바람언덕과는 같은 거창군이지만 성격과 권역이 다른 별도 목적지",
+    "cycling_use": "가조면의 평탄한 농촌도로와 지산천변을 묶는 쉬운 계절 라이딩의 핵심 촬영 정차점. 꽃밭 내부는 자전거를 끌거나 외부에 세우고 지정 산책로로 관람하는 방식이 적합",
+    "visual_value": "매우 높음—밀집된 분홍·노랑 꽃물결 뒤로 미녀봉과 박유산 능선이 겹치는 넓은 풍경",
+    "story_value": "높음—유명 산악 관광지가 많은 거창에서 힘든 업힐 없이 만나는 가조분지의 조용한 가을 보상이라는 비주류 코스 소재",
+    "route_checks_required": [
+     "정확한 지번 좌표",
+     "자전거 진입점",
+     "꽃밭 내부 자전거 통행 제한",
+     "지산천 수변길의 자전거 통행 가능 여부",
+     "징검다리 우회",
+     "농촌도로 차량 통행",
+     "노면",
+     "주차·정차 안전",
+     "화장실",
+     "보급",
+     "족욕체험장 운영일",
+     "파종 품종",
+     "개화 상황",
+     "강풍",
+     "그늘 부족"
+    ],
+    "source_url": "https://www.instagram.com/reel/DcLaV8Sx-FD/",
+    "source_summary": "거창 가조온천단지의 밀집도 높은 일반 코스모스와 황화코스모스 꽃밭을 소개한 2026년 8월 릴스",
+    "added_on": "2026-08-27",
+    "verification_status": "장소·지번·꽃단지 규모·계절·주변 지형 개요 확인, 정확한 좌표·2026 개화 시점·자전거 진입 및 수변길 통행 조건 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Hampyeong-Jupo-Hanok-Village-016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.487,
+     35.092
+    ]
+   },
+   "properties": {
+    "name": "함평 주포한옥마을",
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "함평군",
+    "locality": "함평읍 석성리",
+    "address": "전라남도 함평군 함평읍 주포한옥길 16~67 일대",
+    "coordinate_status": "주포한옥마을 일대 대략 좌표—마을 입구와 선택 숙소 위치는 코스 설계·예약 전 재확인",
+    "category": [
+     "해안 한옥마을",
+     "숙박 거점",
+     "함평만",
+     "낙조",
+     "해안 라이딩"
+    ],
+    "main_attraction": "함평만 바다와 갯벌을 마주 보는 약 50동 규모 한옥마을, 돌담 골목과 서해 낙조를 함께 담는 풍경",
+    "best_season": [
+     "봄",
+     "여름",
+     "가을",
+     "겨울 낙조"
+    ],
+    "season_detail": "사계절 방문 가능한 숙박·해안 거점. 라이딩은 폭염과 강풍을 피한 봄·가을이 유리하며, 낙조 시각과 조석은 방문 직전 확인",
+    "other_seasons": "여름 돌머리해수욕장·해수풀, 겨울 조용한 한옥 숙박과 함평만 낙조로 서로 다른 계절 활용 가능",
+    "terrain_context": "함평만의 낮고 평탄한 해안·방조제·간척지와 바다를 내려다보는 완만한 마을 언덕",
+    "nearby_relationship": "주포항과 돌머리해수욕장 사이에 있으며 돌머리해수찜치유센터·405m 갯벌탐방로·안악해변·함평엑스포공원과 연계 가능",
+    "cycling_use": "함평만 해안 라이딩의 숙박 또는 낙조 거점. 짧게는 해수찜마을–주포한옥마을–돌머리해수욕장을 잇는 약 7.6km 해안 구간, 길게는 영광 칠산타워–안악해변–돌머리해수욕장 편도 약 19km 코스의 중간 지점으로 활용 가능",
+    "visual_value": "매우 높음—기와지붕과 돌담 너머로 갯벌·서해·낙조가 겹치는 희소한 해안 한옥 풍경",
+    "story_value": "매우 높음—바닷길을 달려 바다를 앞마당으로 둔 한옥에서 하루를 마치는 명확한 여행 보상 구조",
+    "route_checks_required": [
+     "함평만 해안도로 2026 공사 완료 상태",
+     "월천방조제 노면",
+     "약 100m 비포장 잔존 여부",
+     "차량 통행",
+     "바람",
+     "조석과 낙조 시각",
+     "야간 조명",
+     "마을 언덕 경사",
+     "자전거 보관 가능한 숙소",
+     "민박 영업·예약",
+     "숙박요금",
+     "갯벌탐방로 자전거 반입 금지 여부",
+     "해수욕장 운영기간",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DcfThjVAfFk/",
+    "source_summary": "함평만 바로 앞에 조성된 약 50동 규모 주포한옥마을과 30여 동의 한옥 민박·바다 전망을 소개한 다중 이미지 게시물",
+    "added_on": "2026-08-27",
+    "verification_status": "장소·마을 규모·숙박 운영·주변 해안 코스 개요 확인, 정확한 좌표·2026 도로 공사 상태·숙소별 자전거 보관·세부 노면 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/30f16d6ad7.jpg",
+      "thumb": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/30f16d6ad7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/1332fcbe18.jpg",
+      "thumb": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/1332fcbe18_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/b28f1e5e5c.jpg",
+      "thumb": "photos/KR-JN-Hampyeong-Jupo-Hanok-Village-016/b28f1e5e5c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Boseong-Juwolsan-Paragliding-017",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.173,
+     34.807
+    ]
+   },
+   "properties": {
+    "name": "보성 주월산 패러글라이딩 활공장",
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "보성군",
+    "locality": "겸백면 수남리",
+    "address": "전라남도 보성군 겸백면 수남리 주월산 정상부 일대",
+    "coordinate_status": "주월산 정상부 임시 대략 좌표—활공장 주차장·정확한 진입로 좌표는 코스 설계 전 재확인",
+    "category": [
+     "패러글라이딩 활공장",
+     "산 정상 전망지",
+     "일출·일몰",
+     "업힐 후보",
+     "초원 촬영지"
+    ],
+    "main_attraction": "해발 약 557m 정상의 넓은 초원과 활공장에서 예당평야·득량만·존제산·제암산·초암산까지 한눈에 내려다보는 360도 산해 전망",
+    "best_season": [
+     "봄",
+     "여름 녹음",
+     "가을",
+     "일출·일몰"
+    ],
+    "season_detail": "사계절 조망이 가능하나 맑고 시정이 좋은 날이 핵심. 여름 녹음과 가을 평야, 일출·일몰이 특히 유리하며 강풍·안개·패러글라이딩 운영 여부를 방문 직전 확인",
+    "other_seasons": "5~6월에는 초암산 철쭉과 윤제림 수국·숲을 연계할 수 있고, 가을에는 예당평야 색 변화가 촬영 소재가 됨",
+    "terrain_context": "호남정맥의 해발 약 557m 주월산 정상부. 수남리·윤제림 방향에서 콘크리트·포장 산길이 이어지지만 구불구불한 오르막과 사유림 도로가 포함될 수 있음",
+    "nearby_relationship": "윤제림 바로 위쪽에 있으며 초암산·무남이재·방장산과 연결. 보성읍보다 겸백면·조성면·득량만 권역과 묶기 적합",
+    "cycling_use": "전망 보상이 강한 산악 챌린지 목적지 후보. 차량이 정상까지 오를 수 있다는 사실만으로 자전거 난이도를 낮게 판단하면 안 되며, 윤제림 또는 수남리에서 정상까지 실제 거리·평균/최대 경사·노면·사유림 통행을 확인한 뒤 채택. 부담이 크면 차량으로 활공장을 촬영하고 보성 평지 라이딩과 분리하는 대안 가능",
+    "visual_value": "매우 높음—넓은 초원 가장자리에서 산·평야·바다가 층층이 겹치고 자전거 실루엣을 크게 분리할 수 있음",
+    "story_value": "매우 높음—좁고 굽은 산길의 부담 뒤 정상 활공장에서 시야가 한꺼번에 열리는 명확한 고생과 보상 구조",
+    "route_checks_required": [
+     "정확한 활공장 좌표",
+     "수남리·윤제림 방향 진입로",
+     "반대편 보성CC 방향 진입로",
+     "자전거 통행 허용",
+     "사유림 출입 조건",
+     "평균 경사",
+     "최대 경사",
+     "업힐 거리",
+     "콘크리트·포장 상태",
+     "차량 교행",
+     "낙석·배수로",
+     "강풍",
+     "안개와 시정",
+     "패러글라이딩 운영",
+     "정상 주차 혼잡",
+     "화장실",
+     "보급",
+     "윤제림 운영시간·입장료"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dck_wSTTQi2/",
+    "official_source_urls": [
+     "https://www.yunjerim.com/coding/sub3/sub2.asp"
+    ],
+    "source_summary": "등산 없이 차량으로 정상까지 올라 예당평야와 득량만을 조망할 수 있고 윤제림과 연계 가능한 보성 주월산 활공장을 소개한 릴스",
+    "added_on": "2026-08-30",
+    "verification_status": "장소·해발·차량 정상 접근·조망·윤제림 연계 개요 확인, 정확한 좌표·자전거 통행·업힐 거리와 경사·2026 도로 상태 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Namhae-Paradarangce-018",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.012,
+     34.762
+    ]
+   },
+   "properties": {
+    "name": "남해 두모마을 파라다랑스",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "남해군",
+    "locality": "상주면 양아리 두모마을",
+    "address": "경상남도 남해군 상주면 양아로540번길 37-16 일대",
+    "coordinate_status": "두모마을 파라다랑스 권역 임시 대략 좌표—정확한 정원 입구·자전거 주차 지점은 코스 설계 전 재확인",
+    "category": [
+     "다랑논 자연정원",
+     "황화코스모스",
+     "유채꽃",
+     "남해 바다 전망",
+     "계절 촬영지"
+    ],
+    "main_attraction": "약 3만 평 규모의 전통 다랑논을 층층이 채우는 황화코스모스와 남해 바다·금산 능선이 한 화면에 겹치는 대규모 계절 경관",
+    "best_season": [
+     "9월 황화코스모스",
+     "3월 하순~4월 유채꽃"
+    ],
+    "season_detail": "황화코스모스는 통상 9월 초~중순이 핵심이지만 파종·태풍·폭우에 따라 편차가 큼. 이 릴스는 2026년 실시간 만개 확인 자료가 아니라 개화 소식을 기다리라는 추천 성격이므로 방문 직전 공식 계정과 최근 방문 사진 확인 필수",
+    "other_seasons": "봄에는 유채꽃, 초여름에는 수국·코끼리마늘꽃 등 계절별 다른 꽃 경관을 활용할 수 있음",
+    "terrain_context": "금산 자락에서 두모마을 바다 방향으로 내려가는 계단식 다랑논 지형. 정원 내부는 도보 관람 중심이고 주변 해안도로는 짧은 오르내림과 굽은 구간이 반복될 수 있음",
+    "nearby_relationship": "두모마을·상주은모래비치·금산 보리암 권역과 가깝고, 남해 동부 해안 라이딩의 계절 촬영 목적지로 연결 가능",
+    "cycling_use": "남해 동부 해안 코스의 핵심 정차점 후보. 상주은모래비치–두모마을–송정솔바람해변 방향으로 묶을 수 있으나 남해 특유의 반복 업다운을 감안해야 하며, 꽃밭 내부 주행보다 입구에 자전거를 세우고 도보 촬영하는 구성이 적합",
+    "visual_value": "매우 높음—다랑논의 반복선, 주황·노란 꽃층, 남해 바다와 금산 능선을 동시에 담을 수 있어 드론·부감·망원 압축 모두 유리",
+    "story_value": "높음—평범한 꽃밭이 아니라 버려졌던 다랑논이 계절 정원으로 바뀐 공간이며, 남해의 농촌 지형과 관광 재생을 함께 다룰 수 있음",
+    "route_checks_required": [
+     "정확한 입구 좌표",
+     "자전거 거치 장소",
+     "2026년 황화코스모스 개화율",
+     "태풍·폭우 후 쓰러짐",
+     "정원 운영시간",
+     "카페 휴무",
+     "주말 혼잡",
+     "주변 도로 교통량",
+     "상주·두모 구간 경사",
+     "송정 방향 연결도로 노면",
+     "드론 비행 가능 여부"
+    ],
+    "source_url": "https://www.instagram.com/reel/DcuogeOhIsj/",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=524ea028-1989-4eab-bf24-a0fe9ad4a521",
+     "https://www.instagram.com/paradarangce/"
+    ],
+    "source_summary": "9월 전통 다랑논을 층층이 채우는 대규모 황화코스모스와 남해 바다 전망을 소개하며, 실제 개화 소식 확인 후 방문을 권하는 릴스",
+    "added_on": "2026-09-03",
+    "verification_status": "장소·주소·규모·계절 경관·주변 관광권역 확인, 좌표·자전거 동선·2026년 황화코스모스 실제 개화 상태 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Yeongwol-Donggang-RedBuckwheat-019",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.532,
+     37.221
+    ]
+   },
+   "properties": {
+    "name": "영월 동강 붉은메밀꽃밭",
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "영월군",
+    "locality": "영월읍 삼옥2리 먹골마을",
+    "address": "강원특별자치도 영월군 영월읍 삼옥리 323·동강로 596-1 일대",
+    "coordinate_status": "삼옥2리 먹골마을 꽃밭 권역 임시 대략 좌표—해마다 달라질 수 있는 꽃밭 구역·행사장 입구는 방문 전 재확인",
+    "category": [
+     "홍메밀꽃밭",
+     "황화코스모스",
+     "동강",
+     "가을 축제",
+     "강변 촬영지"
+    ],
+    "main_attraction": "넓은 홍메밀밭과 황화코스모스 뒤로 에메랄드빛 동강과 병풍 같은 석회암 절벽이 겹치는 강원도형 가을 풍경",
+    "best_season": [
+     "9월 하순~10월 중순"
+    ],
+    "season_detail": "대체로 10월 초 전후가 핵심이며 파종과 날씨에 따라 개화 편차가 큼. 2026년 축제 일정과 실제 개화율은 아직 별도 확인 필요",
+    "other_seasons": "봄에는 같은 강변 부지에 양귀비·청보리 등 다른 작물이 조성된 사례가 있으나 해마다 식재 여부 확인 필요",
+    "terrain_context": "동강의 굽이진 강변 평지와 높은 암벽 사이에 조성된 꽃밭. 꽃밭 내부 산책로는 흙·방수포와 고르지 않은 구간이 있어 자전거 주행보다 도보 촬영에 적합",
+    "nearby_relationship": "영월읍 동강둔치·동강시스타·삼옥리 먹골마을·동글바위 권역과 연결되며, 영월 시내에서 동강 상류 방향으로 진입하는 라이딩의 계절 목적지로 활용 가능",
+    "cycling_use": "영월 시내 또는 동강둔치를 출발해 삼옥리 먹골마을까지 왕복하는 동강 강변 라이딩의 촬영 정차점 후보. 꽃밭 내부는 자전거를 세우고 도보 관람하며, 국도 위주 자동 경로는 피하고 실제 교통량·갓길·터널·옛길 연결을 확인한 뒤 코스를 확정",
+    "visual_value": "매우 높음—분홍·붉은 메밀과 노란 코스모스, 청록빛 강, 회색 절벽이 뚜렷한 색층을 만들고 늦은 오후 역광에도 유리",
+    "story_value": "높음—단종 중심으로 소비되는 영월 여행에서 벗어나 주민이 가꾼 강변 꽃밭과 동강 라이딩을 보여주는 비주류 영월 이야기로 전개 가능",
+    "route_checks_required": [
+     "정확한 꽃밭·행사장 좌표",
+     "2026년 파종·개화율",
+     "2026년 축제 일정",
+     "입장·주차 운영",
+     "자전거 거치",
+     "영월 시내~삼옥리 실제 거리",
+     "동강로 교통량",
+     "갓길 폭",
+     "터널·낙석 구간",
+     "우회 가능한 옛길",
+     "강변 침수",
+     "비 온 뒤 진흙",
+     "축제 기간 혼잡",
+     "화장실·보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DcyJQ1YGCBv/",
+    "official_source_urls": [
+     "https://www.ywfestival.com/"
+    ],
+    "source_summary": "10월 영월 여행지로 넓은 홍메밀밭과 황화코스모스, 동강과 절벽 전망을 함께 소개한 다중 이미지 게시물",
+    "added_on": "2026-09-03",
+    "verification_status": "장소·계절·주요 풍경·과거 축제 운영과 주변 동강 권역 확인, 정확한 좌표·2026년 개화·축제 일정·자전거 진입 동선 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Yeongwol-Donggang-RedBuckwheat-019/9294f7bf45.jpg",
+      "thumb": "photos/KR-GW-Yeongwol-Donggang-RedBuckwheat-019/9294f7bf45_t.jpg",
+      "credit": "Jjw · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dong-gang(river)_flows_near_by_Yeongwol_01.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Changwon-Giunsangja-Cafe-020",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.582,
+     35.102
+    ]
+   },
+   "properties": {
+    "name": "창원 구산면 기운상자",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "창원시 마산합포구",
+    "locality": "구산면 내포리",
+    "address": "경상남도 창원시 마산합포구 구산면 해양관광로 1000",
+    "coordinate_status": "구산면 내포리 해안 권역 임시 대략 좌표—카페 입구·자전거 진입 지점은 코스 설계 전 재확인",
+    "category": [
+     "오션뷰 베이커리 카페",
+     "현대 건축",
+     "해안 라이딩 보급",
+     "일몰",
+     "실내 촬영지"
+    ],
+    "main_attraction": "건축가 조병수가 설계한 기울어진 상자 형태의 대형 건축물, 통창과 중정·잔디마당 너머로 열리는 구산면 바다 전망",
+    "best_season": [
+     "사계절",
+     "일몰 전후"
+    ],
+    "season_detail": "날씨 영향을 덜 받는 사계절 보급·촬영 거점. 바다와 건축 외관은 맑은 날 늦은 오후가 유리하며, 한적한 촬영은 주말보다 평일·오픈 직후 권장",
+    "other_seasons": "비 오는 날에는 통창·콘크리트 건축과 흐린 바다의 차분한 분위기를 실내 중심으로 활용 가능",
+    "terrain_context": "창원 구산면의 굽은 해안도로변. 주변은 평탄한 해안마을 구간과 짧고 긴 언덕이 섞이며 일부 구간은 갓길이 좁거나 없음",
+    "nearby_relationship": "마산해양드라마세트장–광암해수욕장–구복예술촌–저도연육교–마산로봇랜드로 이어지는 구산 해양관광로 축의 중간 휴식지 후보",
+    "cycling_use": "구산면 해안 라이딩의 보급·휴식·엔딩 카페로 활용 가치가 높음. 저도연육교와 로봇랜드를 잇는 코스 또는 해양드라마세트장 방향 코스에 넣을 수 있으나 자전거 전용도로가 아니고 주말 차량·좁은 갓길·반복 언덕이 있어 안전 검증 필요",
+    "visual_value": "매우 높음—기울어진 콘크리트 외관, 긴 수평 통창, 중정과 잔디, 바다를 한 장소에서 서로 다른 질감으로 촬영 가능",
+    "story_value": "높음—평범한 카페 보급이 아니라 해안도로 끝에서 독특한 건축물을 만나는 명확한 목적지와 시각적 보상이 있음",
+    "route_checks_required": [
+     "정확한 입구 좌표",
+     "자전거 거치대·보관 허용",
+     "영업시간과 휴무",
+     "음료·베이커리 가격",
+     "주말 대기와 혼잡",
+     "해양관광로 교통량",
+     "갓길 폭",
+     "구간별 경사",
+     "급커브",
+     "공사 차량",
+     "저도연육교·로봇랜드 연결도로",
+     "일몰 방향",
+     "건물·실내 촬영 허용"
+    ],
+    "source_url": "https://www.instagram.com/p/Dcvo5Sqmg7a/",
+    "official_source_urls": [
+     "https://www.instagram.com/giunsangja/"
+    ],
+    "source_summary": "창원 구산면 바다 앞에 자리한 기울어진 상자 형태의 대형 베이커리 카페와 오션뷰·운영시간을 소개한 게시물",
+    "added_on": "2026-09-03",
+    "verification_status": "장소·주소·건축 특징·오션뷰·구산 해안도로 연계 확인, 정확한 좌표·자전거 보관·최신 영업시간·도로 안전 상태 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Hadong-Hwagae-Supsok-Cafe-021",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.649,
+     35.231
+    ]
+   },
+   "properties": {
+    "name": "하동 화개면 카페 숲속",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "하동군",
+    "locality": "화개면 정금리",
+    "address": "경상남도 하동군 화개면 정금대비길 33, 2층",
+    "coordinate_status": "정금차밭 권역 임시 대략 좌표—카페 입구와 자전거 접근 지점은 코스 설계 전 재확인",
+    "category": [
+     "녹차밭 전망 카페",
+     "베이커리",
+     "차밭 업힐",
+     "실내 촬영지",
+     "하동 특산물"
+    ],
+    "main_attraction": "통창과 테라스 너머로 펼쳐지는 정금차밭·지리산 녹음, 하동 밤·곶감·녹차 등 지역 재료를 활용한 깜빠뉴와 차 메뉴",
+    "best_season": [
+     "4월~10월 녹차밭",
+     "사계절 카페"
+    ],
+    "season_detail": "차밭의 초록이 선명한 봄부터 초가을까지가 핵심. 장마·비 오는 날은 통창 풍경을 활용할 수 있으나 안개가 짙으면 조망이 제한될 수 있음",
+    "other_seasons": "겨울에도 카페 이용은 가능하지만 차밭 색감과 야외 테라스의 촬영 가치는 봄~가을보다 낮을 수 있음",
+    "terrain_context": "화개천 주도로에서 정금마을 산비탈로 올라가는 좁고 가파른 포장도로. 일부 외길과 급커브가 있어 차량 교행 시 자전거 안전에 주의 필요",
+    "nearby_relationship": "화개장터–십리벚꽃길–정금차밭–하동야생차박물관–쌍계사로 이어지는 화개골 관광축에 위치하며 천년차밭길과 가까움",
+    "cycling_use": "화개장터 또는 섬진강 자전거길에서 쌍계사 방향으로 진입해 정금차밭 짧은 업힐을 추가하는 카페 목적지 후보. 평지 보급점은 아니며 실제 평균·최대 경사와 좁은 도로 차량 통행을 확인한 뒤 채택. 업힐 부담이 크면 화개장터에 자전거를 두고 차량·도보 접근하는 대안 고려",
+    "visual_value": "높음—창틀을 프레임처럼 활용해 차밭의 반복선과 지리산 능선을 압축하고, 빵·차 디테일을 풍경과 교차편집하기 좋음",
+    "story_value": "높음—화개천의 평탄한 라이딩에서 좁은 차밭 업힐로 전환한 뒤 하동 재료로 만든 빵과 녹차밭 전망을 보상으로 회수 가능",
+    "route_checks_required": [
+     "정확한 카페 좌표",
+     "영업시간",
+     "수·목 휴무 여부",
+     "빵 품절 시간",
+     "자전거 거치·보관",
+     "정금대비길 평균 경사",
+     "최대 경사",
+     "업힐 거리",
+     "도로 폭",
+     "차량 교행",
+     "노면과 배수",
+     "주말 좌석 혼잡",
+     "촬영 허용",
+     "쌍계사 방향 연결 동선"
+    ],
+    "source_url": "https://www.instagram.com/reel/Db8We3MphNm/",
+    "source_summary": "하동 화개면 정금차밭을 바라보는 통창 카페에서 깜빠뉴 세트와 차밭 풍경을 즐기는 휴식 경험을 소개한 릴스",
+    "added_on": "2026-09-06",
+    "verification_status": "장소·주소·차밭 전망·메뉴 성격·화개골 연계 확인, 정확한 좌표·최신 휴무·자전거 보관·실제 업힐 경사와 교행 위험 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Gyeongju-Gangdong-WildflowerDiary-022",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.245,
+     35.994
+    ]
+   },
+   "properties": {
+    "name": "경주 강동면 야생화일기",
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "경주시",
+    "locality": "강동면 왕신리",
+    "address": "경상북도 경주시 강동면 오금큰길 332-6",
+    "coordinate_status": "왕신리 1270-3 일대 임시 대략 좌표—정확한 출입구와 형산강 자전거길 연결 지점은 코스 설계 전 재확인",
+    "category": [
+     "민간정원",
+     "정원 카페",
+     "화덕피자",
+     "숲 촬영지",
+     "농촌 라이딩 보급"
+    ],
+    "main_attraction": "약 4,480㎡ 부지에 213종의 식물을 가꾼 경주 제1호·경북 제8호 민간정원과 숲속 정원, 카페·화덕피자",
+    "best_season": [
+     "4월~10월",
+     "초록이 짙은 늦봄~초가을"
+    ],
+    "season_detail": "계절별 꽃과 녹음이 핵심이라 늦봄부터 초가을이 유리하며, 특정 꽃을 목표로 할 경우 방문 직전 정원 상태를 다시 확인",
+    "other_seasons": "실내 카페와 식당은 사계절 이용 가능하지만 낙엽 이후에는 정원 촬영 가치가 낮아질 수 있음",
+    "terrain_context": "강동면 왕신리 농촌도로 안쪽의 정원. 형산강변의 평탄한 자전거길과 달리 마지막 접근은 일반도로·마을길이며 노폭과 차량 통행을 별도로 확인해야 함",
+    "nearby_relationship": "형산강 자전거길 강동면 구간에서 왕신리 방향으로 왕복 지선을 붙이는 후보. 양동마을과 같은 강동면 권역이지만 양동마을 내부는 자전거 출입 금지이므로 입구 거치 후 도보 관람 필요",
+    "cycling_use": "형산강 자전거길을 본선으로 삼고 야생화일기를 식사·휴식 목적지로 추가하는 반일 농촌 라이딩 후보. 카페가 자전거길에 바로 붙어 있지는 않으므로 실제 연결도로의 거리·경사·대형차 통행을 확인한 뒤 확정",
+    "visual_value": "높음—숲길 같은 입구, 야생화와 수목이 겹치는 정원, 유리창과 화덕피자 디테일을 한 장소에서 구성 가능",
+    "story_value": "높음—100년 가까이 이어진 과수원 터를 정원으로 가꿔 경주 최초 민간정원이 된 배경과 자전거 여행의 식사·휴식을 함께 엮기 좋음",
+    "route_checks_required": [
+     "정확한 출입구 좌표",
+     "형산강 자전거길 이탈 지점",
+     "지선 거리",
+     "평균·최대 경사",
+     "도로 폭",
+     "대형차·농기계 통행",
+     "자전거 거치·보관",
+     "최신 영업시간",
+     "월요일 휴무",
+     "라스트오더",
+     "정원 개화 상태",
+     "노키즈존 적용 범위",
+     "주말 혼잡",
+     "양동마을 자전거 출입 금지"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dcib_b2ztU8/",
+    "official_source_urls": [
+     "https://gyeongju.go.kr/tour/page.do?cmd=2&con_uid=1703&listType=day&mnu_uid=2501&pageNo=25&sortKwd=&srchKwd="
+    ],
+    "source_summary": "부모님이 몰래 다니던 곳이라는 도입으로 숲과 야생화 정원, 카페·식당을 갖춘 경주 강동면 민간정원 야생화일기를 소개한 릴스",
+    "added_on": "2026-09-06",
+    "verification_status": "장소·주소·민간정원 등록·규모·식물 종수·영업시간·형산강 자전거길 및 양동마을 규정 확인, 정확한 좌표·자전거 보관·연결도로 안전 상태 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Namhae-Nammyeon-Gru370-023",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8473106,
+     34.785043
+    ]
+   },
+   "properties": {
+    "name": "남해 남면 구미마을 그루370",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "남해군",
+    "locality": "남면 덕월리·구미마을",
+    "address": "경상남도 남해군 남면 남서대로1249번길 43, 1층",
+    "coordinate_status": "주소 기반 좌표 확인—카페 출입구와 자전거 거치 위치는 방문 전 재확인",
+    "category": [
+     "바닷가 카페",
+     "방풍림",
+     "로컬푸드",
+     "일몰",
+     "해안 라이딩 보급"
+    ],
+    "main_attraction": "해안 약 500m를 따라 조성된 구미마을 방풍림과 잔잔한 남해 바다, 나무 그늘 아래 야외 좌석, 남해 시금치·마늘·유자를 활용한 피자와 디저트",
+    "best_season": [
+     "4월~6월",
+     "9월~11월",
+     "일몰 전"
+    ],
+    "season_detail": "야외 좌석과 방풍림을 활용하기 좋은 봄·가을이 가장 편하며, 서쪽 바다의 일몰 촬영 가치가 높음. 한여름은 그늘이 있어도 습도와 폭염 부담이 큼",
+    "other_seasons": "겨울에도 맑은 날 바다 촬영과 실내 이용은 가능하지만 강풍과 단축 운영·임시휴무를 확인할 필요가 있음",
+    "terrain_context": "남면 서쪽 해안의 구미마을 안쪽. 카페 주변 해안은 비교적 낮지만 남면 해안 전체를 연결하면 짧은 언덕이 반복되는 남해 특유의 낙타등 지형이 됨",
+    "nearby_relationship": "평산항–구미마을–사촌해수욕장–선구몽돌해변–가천다랭이마을로 이어지는 남면 서남해안 축에 넣을 수 있으며 아난티 남해 권역과도 가까움",
+    "cycling_use": "짧게는 평산항 또는 사촌해수욕장을 기점으로 구미마을 왕복·편도 해안 라이딩의 식사 종착점, 길게는 다랭이마을까지 이어지는 남면 해안 코스의 중간 보급점. 남해 일주에 포함하면 반복 업힐과 총 상승고도가 커지므로 가벼운 브이로그는 남면 구간만 잘라 쓰는 편이 적합",
+    "visual_value": "매우 높음—방풍림의 깊은 그늘, 야외 평상, 윤슬과 서쪽 일몰, 피자·에그타르트 디테일을 한 장소에서 촬영 가능",
+    "story_value": "매우 높음—마을을 지키기 위해 심은 약 370그루의 나무에서 이름을 가져온 공간과 남해 로컬 식재료를 묶어 장소의 이유가 분명한 커피라이딩으로 구성 가능",
+    "route_checks_required": [
+     "자전거 거치·보관",
+     "최신 영업시간",
+     "화요일 휴무",
+     "재료 소진 조기마감",
+     "평산항~구미마을 거리와 경사",
+     "사촌해수욕장 연결도로 노폭",
+     "남서대로 교통량",
+     "반복 업힐",
+     "주말 관광차량",
+     "해안 강풍",
+     "일몰 방향과 시각",
+     "야외 촬영 허용"
+    ],
+    "source_url": "https://www.instagram.com/p/DcS7G1EE0Jn/",
+    "official_source_urls": [
+     "https://www.instagram.com/gru__370/",
+     "https://namhaeon.com/namhaeroOn/main/detailb?board_num=422&board_type1=S&board_type2=L"
+    ],
+    "source_summary": "구미마을의 약 370그루 방풍림에서 이름을 딴 그루370을 바다와 숲 사이 쉬어가기 좋은 남해 로컬푸드 카페로 소개한 다중 이미지 게시물",
+    "added_on": "2026-09-06",
+    "verification_status": "장소·주소·좌표·방풍림 유래·주요 메뉴·현재 영업시간·남면 해안 연계 확인, 자전거 거치·구간별 실제 경사·노폭·교통량 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/5c261da22c.jpg",
+      "thumb": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/5c261da22c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/b9e04e05ec.jpg",
+      "thumb": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/b9e04e05ec_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/97ea65f150.jpg",
+      "thumb": "photos/KR-GN-Namhae-Nammyeon-Gru370-023/97ea65f150_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Goryeong-Daegaya-Eobuksil-024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.267,
+     35.729
+    ]
+   },
+   "properties": {
+    "name": "고령 대가야 어북실",
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "고령군",
+    "locality": "대가야읍 헌문리",
+    "address": "경상북도 고령군 대가야읍 헌문리 334-1 일원",
+    "coordinate_status": "헌문리 어북실·회천교 권역 임시 대략 좌표—해마다 달라지는 꽃밭 구역과 진입 지점은 방문 전 재확인",
+    "category": [
+     "계절 꽃밭",
+     "수레국화",
+     "코스모스",
+     "핑크뮬리",
+     "회천 자전거길"
+    ],
+    "main_attraction": "약 10ha 규모 들판에 봄 수레국화, 가을 코스모스·황화코스모스·백일홍·댑싸리·핑크뮬리가 펼쳐지는 한적한 계절 꽃밭",
+    "best_season": [
+     "5월 중순~하순",
+     "9월 하순~10월 중순"
+    ],
+    "season_detail": "봄은 수레국화가 핵심이며 2026년 5월 19일 개화 보도가 확인됨. 가을꽃은 대체로 9월 말부터 10월 중순이 핵심으로 9월 초에는 절정 전일 가능성이 큼",
+    "other_seasons": "식재 종류와 파종 시기가 해마다 달라 꽃이 없는 기간에는 넓은 들판 이상의 촬영 소재가 약할 수 있음",
+    "terrain_context": "회천교 옆 넓은 평지 꽃밭과 강변. 꽃밭 내부는 흙길·농로라 비 온 뒤 진흙이 생길 수 있으며, 자전거는 강변길 위주로 타고 내부는 도보 관람이 안전",
+    "nearby_relationship": "대가야수목원과 길 하나를 사이에 두고 붙어 있고, 회천변 모듬내길·대가야생활촌·대가야박물관·지산동 고분군 권역으로 연결 가능",
+    "cycling_use": "가볍게는 회천교를 중심으로 약 4.4km 모듬내 자전거길과 어북실을 묶는 짧은 왕복 코스. 확장하면 대가야박물관–대가야생활촌–회천교–어북실로 10km 안팎의 평지 관광 라이딩 후보가 되며, 낙동강 국토종주길과는 거리가 있어 별도 연결 검증 필요",
+    "visual_value": "매우 높음—봄의 파란 수레국화와 가을의 분홍·노랑 꽃층, 넓은 하늘, 회천과 노을을 한 프레임에 구성 가능",
+    "story_value": "높음—유명 관광지보다 방문객이 적은 꽃밭을 회천의 짧은 자전거길로 발견하는 비주류 코스의 ‘WHY HERE? → BUT’ 구조에 적합",
+    "route_checks_required": [
+     "2026년 가을 실제 개화율",
+     "정확한 꽃밭 구역",
+     "모듬내길 통행 상태",
+     "비포장 구간",
+     "비 온 뒤 진흙",
+     "자전거 거치",
+     "수목원 내부 자전거 금지",
+     "대가야박물관 연결도로",
+     "낙동강 자전거길 연결 거리",
+     "그늘 부족",
+     "화장실·보급",
+     "주말 주차 혼잡"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dc5wftYxqkz/",
+    "official_source_urls": [
+     "https://www.facebook.com/goryeong/posts/1242972921204946/",
+     "https://www.goryeong.go.kr/budget/contents.do?IDX=85&mIDX=37"
+    ],
+    "source_summary": "봄과 가을에 서로 다른 꽃 풍경을 보여주면서도 방문객이 비교적 적어 여유롭게 즐길 수 있는 고령 어북실을 소개한 릴스",
+    "added_on": "2026-09-06",
+    "verification_status": "장소·지번·계절별 꽃·과거 개화 시점·약 10ha 규모·회천 모듬내길 연계 확인, 2026년 가을 현재 개화율·정확한 좌표·연결도로 상태 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.81917,
+     34.72028
+    ]
+   },
+   "properties": {
+    "name": "강진 병영면 성동리 은행나무",
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "강진군",
+    "locality": "병영면 성동리",
+    "address": "전라남도 강진군 병영면 성동리 70",
+    "coordinate_status": "국가유산 소재지와 공개 좌표 확인",
+    "category": [
+     "천연기념물",
+     "은행나무",
+     "가을 단풍",
+     "역사 마을",
+     "하멜 이야기"
+    ],
+    "main_attraction": "마을 한가운데 서 있는 수령 약 800년·높이 약 26.5m의 거대한 은행나무와 노란 낙엽 융단, 전라병영성과 하멜 체류 역사가 겹치는 풍경",
+    "best_season": [
+     "11월 초~중순"
+    ],
+    "season_detail": "남부 내륙이라 일반적인 은행 명소보다 단풍이 늦은 편이며 과거 11월 14일 무렵 노랗게 물든 사례가 확인됨. 매년 기온과 강풍에 따라 절정·낙엽 시기가 달라 방문 직전 확인 필요",
+    "other_seasons": "사계절 고목의 수형과 역사성은 남지만 노란 잎과 낙엽을 목표로 한다면 11월 이외의 촬영 가치는 크게 낮아짐",
+    "terrain_context": "병영면 소재지의 비교적 평탄한 마을길 안에 있으며 전라병영성·하멜기념관과 수백 미터 거리. 은행나무 바로 주변은 주민 생활공간이라 장시간 자전거 점유와 촬영에 주의",
+    "nearby_relationship": "성동리 은행나무–한골목 옛 담장–전라병영성–하멜기념관을 짧게 묶을 수 있고, 확장 시 병영면 농촌도로와 수인산·성전면 방면을 검토할 수 있음",
+    "cycling_use": "병영면 안에서 은행나무·옛 담장·병영성·하멜기념관을 연결하는 짧은 역사마을 라이딩에 적합. 단일 나무만 보고 돌아오기보다 하멜과 전라병영성 이야기를 묶어야 코스 목적성이 생기며, 강진읍에서 연결할 경우 약 15km 거리의 일반도로 교통량·갓길을 검증해야 함",
+    "visual_value": "높음—거대한 노란 수관, 낮은 마을 지붕과 돌담, 낙엽 바닥을 함께 담으면 규모 대비가 선명함",
+    "story_value": "매우 높음—약 800년 된 고목, 마을 제사 전통, 하멜이 병영에서 지낸 7년과 전라병영성을 하나의 역사 에피소드로 연결 가능",
+    "route_checks_required": [
+     "2026년 단풍·낙엽 상태",
+     "절정 예상일",
+     "주민 생활공간 촬영 배려",
+     "자전거 거치",
+     "전라병영성 운영시간",
+     "하멜기념관 휴관일",
+     "강진읍~병영면 도로 교통량",
+     "갓길 폭",
+     "농촌도로 우회",
+     "주차 차량 혼잡",
+     "역광 방향"
+    ],
+    "source_url": "https://www.instagram.com/p/Dc7dVFqmU50/",
+    "official_source_urls": [
+     "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaAsno=0003850000000&ccbaCtcd=36&ccbaKdcd=16",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=81808287-5d11-480b-82ee-5b0ea6bedf18"
+    ],
+    "source_summary": "아직 널리 알려지지 않은 가을 은행나무 명소로 강진 병영면 성동리의 거대한 고목과 노란 마을 풍경을 소개한 다중 이미지 게시물",
+    "added_on": "2026-09-06",
+    "verification_status": "원 게시물 장소·국가유산 소재지·좌표·수령·규모·병영성 및 하멜 연계·과거 단풍 시점 확인, 2026년 단풍 상태와 실제 라이딩 연결도로 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/4609247201.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/4609247201_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/4c4c210580.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/4c4c210580_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/731e27e35c.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Byeongyeong-Seongdong-Ginkgo-025/731e27e35c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Muju-Jeoksangsan-Observatory-026",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6984863,
+     35.9563546
+    ]
+   },
+   "properties": {
+    "name": "무주 적상산 전망대",
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "무주군",
+    "locality": "적상면 북창리",
+    "address": "전북특별자치도 무주군 적상면 북창리 산119-8 일대",
+    "coordinate_status": "전망대와 주차장 공개 좌표 확인",
+    "category": [
+     "산악 전망대",
+     "고원 호수",
+     "단풍",
+     "드라이브 코스",
+     "챌린지 업힐"
+    ],
+    "main_attraction": "해발 약 850m의 양수발전소 조압수조 전망대에서 내려다보는 무주 산군과 적상호, 숲을 가르는 굽은 산성로",
+    "best_season": [
+     "5월~6월 녹음",
+     "10월 중순~하순 단풍"
+    ],
+    "season_detail": "녹음이 짙은 늦봄~여름과 적상산 이름에 걸맞은 붉은 단풍철이 핵심. 단풍 절정은 해마다 기온에 따라 달라 방문 직전 확인 필요",
+    "other_seasons": "겨울에는 결빙·낙석 위험으로 진입도로가 통제된다. 직전 사례는 2025년 11월 17일부터 2026년 3월 31일까지였으며 매년 별도 공지 확인 필요",
+    "terrain_context": "머루와인동굴 상단에서 전망대·안국사까지 약 7.3km의 연속 산악도로. 고도차가 크고 급커브·낙석·차량 교행이 있어 일반 관광 라이딩보다 강한 업힐 코스에 해당",
+    "nearby_relationship": "무주머루와인동굴–천일폭포–적상호–적상산사고–안국사–적상산 전망대를 산성로 하나로 연결할 수 있음",
+    "cycling_use": "전망대만 목표로 오르는 산악 챌린지형 업힐. 사용자의 평소 긴 업힐 회피 조건에는 맞지 않으므로 일반 코스 추천에서는 제외하고, 서늘한 계절의 업힐 도전 또는 차량 답사·촬영 후보로 분리. 자전거로 간다면 전망대 외 다른 고강도 업힐을 같은 날 중복하지 않는 편이 적절",
+    "visual_value": "매우 높음—굽은 숲길, 원형 전망대, 적상호와 겹겹의 산 능선을 드론 없이도 높은 시점에서 담을 수 있음",
+    "story_value": "높음—차로 정상부까지 갈 수 있다는 쉬운 관광지 이미지와 자전거로는 결코 쉽지 않은 7km 산악도로의 대비가 명확함",
+    "route_checks_required": [
+     "2026년 자전거 통행 허용",
+     "전체 업힐 시작점",
+     "업힐 거리",
+     "평균·최대 경사",
+     "누적 상승고도",
+     "급커브",
+     "차량 교통량",
+     "낙석",
+     "노면 상태",
+     "단풍철 혼잡",
+     "겨울 통제 시작일",
+     "전망대 개방",
+     "적상호 촬영 제한",
+     "보급과 화장실",
+     "다운힐 제동 안전"
+    ],
+    "source_url": "https://www.instagram.com/reel/DcI_h5Yz7B4/",
+    "official_source_urls": [
+     "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?ctgryNo=8&key=129&tourNo=131",
+     "https://www.mujutour.co.kr/board/view.muju?boardId=BBS_0000021&dataSid=18882&menuCd=DOM_000000104004001000"
+    ],
+    "source_summary": "등산 없이 차량으로 정상부까지 올라 울창한 숲길과 적상산 전망대의 탁 트인 조망을 즐길 수 있는 무주 드라이브 명소로 소개한 릴스",
+    "added_on": "2026-09-07",
+    "verification_status": "장소·좌표·해발·전망대 기능·포장도로·약 7.3km 통제구간·겨울철 통제 사례 확인, 자전거 실제 경사·통행 조건·2026년 단풍 및 도로 상태 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JB-Muju-Jeoksangsan-Observatory-026/51f6204c92.jpg",
+      "thumb": "photos/KR-JB-Muju-Jeoksangsan-Observatory-026/51f6204c92_t.jpg",
+      "credit": "Dittwjfsdgkvkdjg · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MJ-Jeoksang.jpg"
+     },
+     {
+      "src": "photos/KR-JB-Muju-Jeoksangsan-Observatory-026/5b5b7fa4b0.jpg",
+      "thumb": "photos/KR-JB-Muju-Jeoksangsan-Observatory-026/5b5b7fa4b0_t.jpg",
+      "credit": "Dittwjfsdgkvkdjg · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Muju-Jeoksangsan-Fortress.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.974,
+     35.493
+    ]
+   },
+   "properties": {
+    "name": "합천 황매산 억새평원",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "합천군",
+    "locality": "가회면 둔내리",
+    "address": "경상남도 합천군 가회면 황매산공원길 331",
+    "coordinate_status": "황매산 정상주차장·오토캠핑장 권역 임시 대략 좌표—억새군락지 촬영 지점은 도보 탐방로 기준 재확인",
+    "category": [
+     "고원 억새",
+     "철쭉",
+     "운해",
+     "일출·일몰",
+     "챌린지 업힐"
+    ],
+    "main_attraction": "해발 약 800~900m 고원에 펼쳐진 광대한 억새평원과 황매산 능선, 가을 역광에서 은빛·금빛으로 변하는 억새 물결",
+    "best_season": [
+     "10월 억새",
+     "4월 말~5월 중순 철쭉"
+    ],
+    "season_detail": "2026년 8월 31일 공식 개화현황이 게시됐으며 9월 초 현재는 초록 억새가 가을빛을 준비하는 단계. 은빛 억새의 핵심 시기는 대체로 10월이며 공식 개화현황을 방문 직전 확인",
+    "other_seasons": "여름에는 청량한 초록 평원, 봄에는 대규모 철쭉군락을 활용할 수 있으나 축제기에는 차량과 탐방객이 매우 많음",
+    "terrain_context": "합천 가회면 저지대에서 정상주차장 해발 약 850m까지 굽은 산악 포장도로가 이어진다. 주차장 이후 억새평원은 보행 탐방 구역 중심이라 자전거 주행보다 거치 후 도보 촬영이 적합",
+    "nearby_relationship": "황매산 정상주차장–오토캠핑장–억새군락지–황매평원–철쭉제단–황매산성으로 이어지며, 산청 차황면 진입로와 합천호 방면은 별도 코스로 검토 가능",
+    "cycling_use": "정상주차장까지 오르는 산악 챌린지형 업힐 후보. 긴 업힐을 피하는 일반 라이딩 조건에는 맞지 않아 보통 추천에서는 제외하고, 차량으로 정상부까지 이동한 뒤 자전거 없이 짧게 촬영하거나 서늘한 날 단독 업힐 도전으로 분리. 억새 탐방로 내부 자전거 진입은 전제로 삼지 않음",
+    "visual_value": "최상—낮은 시점의 억새 역광, 고원 평원의 수평선, 굽은 진입도로와 라이더 실루엣을 결합하기 좋음",
+    "story_value": "높음—차로는 정상부까지 편하게 접근할 수 있지만 자전거로는 고도 850m를 올라야 하는 극단적 대비와, 초록 억새가 은빛으로 변하는 계절 변화를 소재로 활용 가능",
+    "route_checks_required": [
+     "2026년 억새 실시간 상태",
+     "2026년 억새축제 일정",
+     "축제기 차량 통제",
+     "자전거 통행 허용",
+     "업힐 시작점",
+     "거리",
+     "평균·최대 경사",
+     "누적 상승고도",
+     "도로 폭",
+     "급커브",
+     "관광차량",
+     "다운힐 제동",
+     "정상부 자전거 거치",
+     "탐방로 자전거 금지 여부",
+     "주차요금",
+     "강풍·안개"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dc-I-xaJAWT/",
+    "official_source_urls": [
+     "https://www.hc.go.kr/09418/09428/09430.web",
+     "https://www.hc.go.kr/09412/09414.web"
+    ],
+    "source_summary": "2026년 9월 초 황매산이 무더운 여름을 지나 가을 억새철을 준비하는 현재 풍경과 방문 분위기를 전한 실시간 릴스",
+    "added_on": "2026-09-08",
+    "verification_status": "장소·주소·해발·정상주차장 차량 접근·2026년 8월 31일 공식 개화현황·가을 성수기 주차 운영 확인, 자전거 업힐 수치·통행 조건·2026년 억새 절정 및 축제 통제 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/341654d5ec.jpg",
+      "thumb": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/341654d5ec_t.jpg",
+      "credit": "Choi2451 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hwangmaesan_Mountain_in_autumn.jpg"
+     },
+     {
+      "src": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/bc27e18151.jpg",
+      "thumb": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/bc27e18151_t.jpg",
+      "credit": "Choi2451 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hwangmaesanseong_in_autumn.jpg"
+     },
+     {
+      "src": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/50f45eec58.jpg",
+      "thumb": "photos/KR-GN-Hapcheon-Hwangmaesan-SilverGrass-027/50f45eec58_t.jpg",
+      "credit": "마우진 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%ED%99%A9%EB%A7%A4%EC%82%B0.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Andong-Yonggyeri-Ginkgo-028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.92333,
+     36.49083
+    ]
+   },
+   "properties": {
+    "name": "안동 용계리 은행나무",
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "안동시",
+    "locality": "길안면 용계리",
+    "address": "경상북도 안동시 길안면 용계리 744-1 일대",
+    "coordinate_status": "국가유산 소재지와 공개 좌표 확인",
+    "category": [
+     "천연기념물",
+     "은행나무",
+     "가을 단풍",
+     "임하호",
+     "역사 이야기"
+    ],
+    "main_attraction": "임하호 물가와 굽은 도로 옆에 서 있는 수령 약 700년·높이 약 31m의 거대한 은행나무와 노란 가을 풍경",
+    "best_season": [
+     "11월 초",
+     "11월 중순"
+    ],
+    "season_detail": "남부 내륙의 늦은 은행 단풍 명소로 2025년 11월 11일 전후 절정 사례가 확인됨. 해마다 기온과 강풍에 따라 시기가 달라 10월 말부터 실시간 상태 확인 필요",
+    "other_seasons": "여름에는 거대한 녹음과 임하호 풍경을 볼 수 있지만 핵심 촬영 가치는 노랗게 물드는 늦가을에 가장 높음",
+    "terrain_context": "길안면에서 지방도 914호선을 따라 접근하는 임하호 상류의 포장도로 구간. 호반과 산지가 맞닿아 완전한 평지는 아니며 굽은 도로와 차량 시야를 확인해야 함",
+    "nearby_relationship": "길안면사무소·묵계서원과 함께 안동 동남부권으로 묶을 수 있으며, 용계리 은행나무는 길안면 소재지에서 지방도 914호선을 따라 접근하는 종착 촬영지 후보",
+    "cycling_use": "길안면사무소 또는 묵계서원 권역을 기점으로 용계리 은행나무까지 왕복하는 늦가을 라이딩 후보. 긴 코스보다 은행나무와 호반도로를 핵심 보상으로 삼는 짧은 촬영형 구성이 적합하며 실제 거리·상승고도·교통량을 확인한 뒤 확정",
+    "visual_value": "매우 높음—임하호, 굽은 도로, 노란 은행나무와 주변 단풍을 높은 시점과 지상 시점으로 함께 구성 가능",
+    "story_value": "최상—임하댐 건설로 수몰될 위기에서 약 4년에 걸쳐 주변에 높이 약 15m의 흙을 쌓아 나무를 들어 올려 보존한 과정이 명확한 중심 이야기",
+    "route_checks_required": [
+     "2026년 단풍 상태",
+     "절정 예상일",
+     "길안면 기점 실제 거리",
+     "누적 상승고도",
+     "지방도 914호선 교통량",
+     "도로 폭과 갓길",
+     "굽은 구간 시야",
+     "자전거 거치",
+     "촬영 정차 안전",
+     "화장실",
+     "보급",
+     "강풍과 낙엽",
+     "주말 방문객"
+    ],
+    "source_url": "https://www.instagram.com/reel/DdLNDmHJF31/",
+    "official_source_urls": [
+     "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701750000",
+     "https://www.tourandong.com/public/sub1/sub4.cshtml?seq=12"
+    ],
+    "source_summary": "기네스북에 소개된 노거수이자 임하댐 수몰 위기에서 약 4년간의 상식 공사로 보존된 안동 용계리 은행나무를 소개한 릴스",
+    "added_on": "2026-09-14",
+    "verification_status": "장소·주소·좌표·천연기념물·수령·규모·15m 상식 보존·지방도 914호선 접근·과거 단풍 절정 사례 확인, 2026년 단풍 상태와 실제 자전거 코스 수치·교통량 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Andong-Yonggyeri-Ginkgo-028/20650cef2d.jpg",
+      "thumb": "photos/KR-GB-Andong-Yonggyeri-Ginkgo-028/20650cef2d_t.jpg",
+      "credit": "Korea Heritage Service · KOGL Type 1",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%95%88%EB%8F%99_%EC%9A%A9%EA%B3%84%EB%A6%AC_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_%EC%9E%8E_(%EC%B4%AC%EC%98%81%EB%85%84%EB%8F%84_2015%EB%85%84).jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Cheongju-Cheongnamdae-Autumn-029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4905,
+     36.4595
+    ]
+   },
+   "properties": {
+    "name": "청주 청남대 단풍길",
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "청주시",
+    "locality": "상당구 문의면",
+    "address": "충청북도 청주시 상당구 문의면 청남대길 646",
+    "coordinate_status": "공개 주소 기준 청남대 관람구역 대표 좌표",
+    "category": [
+     "단풍",
+     "호수",
+     "수목",
+     "산책",
+     "역사관광지"
+    ],
+    "main_attraction": "대청호의 잔잔한 호수 풍경과 곱게 물든 단풍이 어우러지는 옛 대통령 별장의 가을 산책로",
+    "best_season": [
+     "10월 하순",
+     "11월 초"
+    ],
+    "season_detail": "이 게시물은 청남대를 충청권 가을 단풍 명소로 소개함. 정확한 절정 시기는 해마다 달라 방문 직전 실시간 단풍 상태 확인 필요",
+    "other_seasons": "봄부터 초가을까지는 대청호와 수목을 보는 산책지로 활용 가능하지만, 촬영 가치는 단풍철이 가장 높음",
+    "terrain_context": "문의면에서 대청호를 따라 접근하는 굴곡진 포장도로와 관람지 내부 도보 산책로로 구성. 도로는 평지 자전거길이 아니므로 경사·커브·관광차량을 확인해야 함",
+    "nearby_relationship": "문의문화재단지나 대청호 호반도로와 묶어 청주 남부권 가을 드라이브·라이딩 목적지로 구성 가능",
+    "cycling_use": "청남대 내부를 자전거 코스로 간주하기보다, 문의면–대청호 호반도로를 짧게 탄 뒤 청남대에서 도보로 단풍을 관람하는 복합형이 현실적. 자전거 진입·반입·거치 규정을 확인한 후 코스 확정",
+    "visual_value": "높음—대청호 수면, 단풍 터널, 옛 별장과 정원을 함께 담을 수 있어 가을 여행 영상의 보상 장면으로 적합",
+    "story_value": "높음—자전거로 대청호 호반을 접근한 뒤 역사적 공간을 걸어보는 구조로, 라이딩과 가을 산책의 리듬을 분리해 구성하기 좋음",
+    "route_checks_required": [
+     "2026년 단풍 실시간 상태",
+     "입장료와 운영시간",
+     "휴관일",
+     "자전거 진입·반입 규정",
+     "자전거 거치대",
+     "문의면 기점 실제 거리",
+     "누적 상승고도",
+     "청남대길 교통량",
+     "도로 폭과 갓길",
+     "커브 시야",
+     "주말·단풍철 혼잡",
+     "음식물·화장실 보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DdTZYn5k08t/",
+    "official_source_urls": [
+     "https://chnam.chungbuk.go.kr/"
+    ],
+    "source_summary": "충청권 당일치기 가을 명소 7곳 중 5번째로, 대청호 호수 뷰와 단풍이 어우러진 청남대를 소개한 게시물",
+    "added_on": "2026-09-17",
+    "verification_status": "게시물 캡처로 장소·주소·가을 풍경 확인, 2026년 단풍 상태·운영정보·자전거 규정·실제 코스 수치 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/3927273744.jpg",
+      "thumb": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/3927273744_t.jpg",
+      "credit": "travel oriented · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Cheongnamdae_Observatory.jpg"
+     },
+     {
+      "src": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/1321813f16.jpg",
+      "thumb": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/1321813f16_t.jpg",
+      "credit": "Jocelyndurrey · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%93%A4%EC%96%B4%EA%B0%80%EB%8A%94_%EA%B8%B8.JPG"
+     },
+     {
+      "src": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/f604e2bb8d.jpg",
+      "thumb": "photos/KR-CB-Cheongju-Cheongnamdae-Autumn-029/f604e2bb8d_t.jpg",
+      "credit": "Jocelyndurrey · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_(6).JPG"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Ehime-Ishizuchi-Mountain-030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.1142954,
+     33.7682517
+    ]
+   },
+   "properties": {
+    "name": "에히메 이시즈치산",
+    "country": "일본",
+    "region_1": "에히메현",
+    "region_2": "구마코겐초",
+    "locality": "와카야마",
+    "address": "〒791-1710 愛媛県上浮穴郡久万高原町若山 石鎚山",
+    "coordinate_status": "구글지도 산봉 좌표",
+    "category": [
+     "산악 도전",
+     "서일본 최고봉",
+     "단풍",
+     "전망"
+    ],
+    "main_attraction": "암봉과 쇠사슬 구간, 시코쿠 산맥의 거친 능선 풍경",
+    "best_season": [
+     "5월",
+     "6월",
+     "10월"
+    ],
+    "season_detail": "산악 증상을 피하기 좋은 늦봄과 가을 단풍철이 우선. 잔설·비·강풍과 로프웨이 운행 확인 필요",
+    "terrain_context": "산봉 자체는 등산 목적지로 자전거 주행지가 아님. 접근로는 긴 업힐과 산악도로",
+    "nearby_relationship": "나가오네 전망대와 같은 이시즈치 권역으로 묶음",
+    "cycling_use": "산봉을 자전거로 오르는 코스보다 산악도로 라이딩과 등산을 분리한 복합형 여행에 적합",
+    "visual_value": "최상—암봉·운해·산맥 능선",
+    "story_value": "높음—서일본 최고봉 도전",
+    "route_checks_required": [
+     "산악도로 경사",
+     "누적상승",
+     "로프웨이 운행",
+     "등산로 통제",
+     "날씨",
+     "자전거 보관",
+     "보급"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "google_maps_url": "https://www.google.com/maps/place/%EC%9D%B4%EC%8B%9C%EC%A6%88%EC%B9%98+%EC%82%B0/",
+    "source_summary": "구글지도 '사이클링 장소' 해외 공유 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 라이딩 코스 수치 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Ehime-Ishizuchi-Mountain-030/a8833f5eb3.jpg",
+      "thumb": "photos/JP-Ehime-Ishizuchi-Mountain-030/a8833f5eb3_t.jpg",
+      "credit": "HendrixEesti · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Ishizuchi.jpg"
+     },
+     {
+      "src": "photos/JP-Ehime-Ishizuchi-Mountain-030/b7c915d979.jpg",
+      "thumb": "photos/JP-Ehime-Ishizuchi-Mountain-030/b7c915d979_t.jpg",
+      "credit": "yanase1179 · Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Ishizuchi_from_Mount_Kamegamori_2007-04-29.jpg"
+     },
+     {
+      "src": "photos/JP-Ehime-Ishizuchi-Mountain-030/d2c47d066e.jpg",
+      "thumb": "photos/JP-Ehime-Ishizuchi-Mountain-030/d2c47d066e_t.jpg",
+      "credit": "Dokudami · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yoakasitouge.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Oita-Yufuin-Sagiridai-031",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3825262,
+     33.2600229
+    ]
+   },
+   "properties": {
+    "name": "유후인 사기리다이 전망대",
+    "country": "일본",
+    "region_1": "오이타현",
+    "region_2": "유후시",
+    "locality": "유후인초 카와카미",
+    "address": "1946-14 Yufuincho Kawakami, Yufu, Oita 879-5102, Japan",
+    "coordinate_status": "구글지도 확인 좌표",
+    "category": [
+     "전망대",
+     "분지 전망",
+     "운해",
+     "업힐"
+    ],
+    "main_attraction": "유후인 분지와 유후다케를 한번에 보는 도로변 전망대",
+    "best_season": [
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "시야가 좋은 봄·가을이 우선이며 새벽 안개와 운해 여부는 당일 확인",
+    "terrain_context": "유후인 분지에서 야마나미 하이웨이 방면으로 오르는 지속 업힐·커브 도로",
+    "nearby_relationship": "유후인 온천마을과 야마나미 하이웨이 사이의 관문",
+    "cycling_use": "유후인을 기점으로 전망대까지 오르는 짧고 강한 업힐 챌린지 후보",
+    "visual_value": "매우 높음—분지·산·커브 도로",
+    "story_value": "높음—온천마을 밖으로 오르며 뷰가 열리는 구조",
+    "route_checks_required": [
+     "평균·최대경사",
+     "건너편 통행량",
+     "갓길",
+     "안개",
+     "강풍",
+     "정차 안전"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 경사·교통량 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Oita-Yufuin-Sagiridai-031/a8622fad2c.jpg",
+      "thumb": "photos/JP-Oita-Yufuin-Sagiridai-031/a8622fad2c_t.jpg",
+      "credit": "STA3816 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yufuin_panorama.jpg"
+     },
+     {
+      "src": "photos/JP-Oita-Yufuin-Sagiridai-031/43f5130996.jpg",
+      "thumb": "photos/JP-Oita-Yufuin-Sagiridai-031/43f5130996_t.jpg",
+      "credit": "Koda6029 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8B%AD%E9%9C%A7%E5%8F%B0%E3%81%8B%E3%82%89%E3%81%AE%E6%B9%AF%E5%B8%83%E9%99%A2.jpg"
+     },
+     {
+      "src": "photos/JP-Oita-Yufuin-Sagiridai-031/413dce5386.jpg",
+      "thumb": "photos/JP-Oita-Yufuin-Sagiridai-031/413dce5386_t.jpg",
+      "credit": "Koda6029 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8B%AD%E9%9C%A7%E5%8F%B0%E3%81%8B%E3%82%89%E3%81%AE%E7%94%B1%E5%B8%83%E5%B2%B3.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Fukuoka-Kitakyushu-Mojiko-Retro-032",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.9630099,
+     33.9462036
+    ]
+   },
+   "properties": {
+    "name": "키타큐슈 모지코 레트로",
+    "country": "일본",
+    "region_1": "후쿠오카현",
+    "region_2": "키타큐슈시",
+    "locality": "모지구 미나토마치",
+    "address": "9 Minatomachi, Moji Ward, Kitakyushu, Fukuoka 801-0852, Japan",
+    "coordinate_status": "구글지도 확인 좌표",
+    "category": [
+     "항구",
+     "역사건축",
+     "야경",
+     "관문해협"
+    ],
+    "main_attraction": "레트로 건축물과 항구, 관문해협 풍경",
+    "best_season": [
+     "3월",
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "폭염과 겨울 해풍을 피한 봄·가을이 라이딩에 유리",
+    "terrain_context": "항구 주변은 평탄하지만 관광객과 보행자가 많음",
+    "nearby_relationship": "메카리 제2전망대·관문보행자터널과 한 코스로 연결",
+    "cycling_use": "시모노세키항 현지무박 라이딩의 핵심 경유지로 적합",
+    "visual_value": "매우 높음—항구·레트로 건축·야경",
+    "story_value": "매우 높음—한국에서 배로 와서 관문해협을 타는 여행 서사",
+    "route_checks_required": [
+     "보행자 혼잡",
+     "자전거 주차",
+     "항구 주행구역",
+     "야간 조명",
+     "해풍"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 현장 통행규정 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/6979d66582.jpg",
+      "thumb": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/6979d66582_t.jpg",
+      "credit": "663highland · CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:140721_Mojiko_Retro_Kitakyushu_Japan01s3.jpg"
+     },
+     {
+      "src": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/2aa8a2b8eb.jpg",
+      "thumb": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/2aa8a2b8eb_t.jpg",
+      "credit": "そらみみ (Soramimi) · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mojiko_Retro_Highmart,_Former_Moji_Customs_and_Kammonkyo_Bridge_from_south_side.JPG"
+     },
+     {
+      "src": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/1347692d83.jpg",
+      "thumb": "photos/JP-Fukuoka-Kitakyushu-Mojiko-Retro-032/1347692d83_t.jpg",
+      "credit": "そらみみ · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mojiko_Retro_Highmart_at_night.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Fukuoka-Kitakyushu-Mekari-Deck-033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.9662,
+     33.9667
+    ]
+   },
+   "properties": {
+    "name": "메카리 제2전망대",
+    "country": "일본",
+    "region_1": "후쿠오카현",
+    "region_2": "키타큐슈시",
+    "locality": "모지구 메카리공원",
+    "address": "Mekari Park, Moji Ward, Kitakyushu, Fukuoka, Japan",
+    "coordinate_status": "구글지도 목록 기준 대략 좌표—진입점 재확인",
+    "category": [
+     "전망대",
+     "관문교",
+     "야경",
+     "업힐"
+    ],
+    "main_attraction": "관문교와 시모노세키를 건너다보는 고대 전망",
+    "best_season": [
+     "3월",
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "봄·가을 일모나 야경 시간대가 핵심",
+    "terrain_context": "모지코 항구에서 메카리공원으로 오르는 짧은 업힐",
+    "nearby_relationship": "모지코 레트로·관문보행자터널과 인접",
+    "cycling_use": "관문해협 코스의 고도 변화와 전망 보상을 만드는 짧은 업힐 옵션",
+    "visual_value": "최상—관문교·해협·도시 야경",
+    "story_value": "높음—평지 항구에서 짧게 올라 해협 전체를 보는 보상",
+    "route_checks_required": [
+     "진입로 좌표",
+     "경사",
+     "커브",
+     "야간 조명",
+     "자전거 거치",
+     "공원 이용시간"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록 항목 확인, 정밀 주소·진입점·코스 수치 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Fukuoka-Kitakyushu-Mekari-Deck-033/6eeb5de10a.jpg",
+      "thumb": "photos/JP-Fukuoka-Kitakyushu-Mekari-Deck-033/6eeb5de10a_t.jpg",
+      "credit": "STA3816 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shimonoseki_panorama_from_Mekari_Park.jpg"
+     },
+     {
+      "src": "photos/JP-Fukuoka-Kitakyushu-Mekari-Deck-033/23200b5549.jpg",
+      "thumb": "photos/JP-Fukuoka-Kitakyushu-Mekari-Deck-033/23200b5549_t.jpg",
+      "credit": "STA3816 · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanmonkyo_Bridge_from_Mekari_Park.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.9561989,
+     33.9654141
+    ]
+   },
+   "properties": {
+    "name": "시모노세키 관문보행자터널 입구",
+    "country": "일본",
+    "region_1": "야마구치현",
+    "region_2": "시모노세키시",
+    "locality": "미모스소가와초",
+    "address": "22 Mimosusogawacho, Shimonoseki, Yamaguchi 751-0813, Japan",
+    "coordinate_status": "구글지도 확인 좌표",
+    "category": [
+     "해저터널",
+     "관문해협",
+     "자전거 보행",
+     "경계 표식"
+    ],
+    "main_attraction": "자전거를 끌고 관문해협 해저를 건너는 독특한 체험과 후쿠오카·야마구치 현경 표식",
+    "best_season": [
+     "3월",
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "터널은 사계절 가능하지만 전후 야외 라이딩은 봄·가을이 적합",
+    "terrain_context": "엘리베이터 접근 후 터널 내부는 자전거 하차·보행 구간",
+    "nearby_relationship": "모지코 레트로·메카리 전망대를 시모노세키와 연결하는 핵심 노드",
+    "cycling_use": "관문해협 현지무박 라이딩의 상징적 구간",
+    "visual_value": "높음—해저터널·현경표식·관문교",
+    "story_value": "최상—자전거로 해저 현경을 넘는 선명한 체험",
+    "route_checks_required": [
+     "터널 운영시간",
+     "자전거 통행료",
+     "보행 규정",
+     "엘리베이터 점검",
+     "혼잡",
+     "자전거 거치"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 최신 통행료·운영시간 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/d625baa53b.jpg",
+      "thumb": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/d625baa53b_t.jpg",
+      "credit": "そらみみ · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Kammon_Pedestrian_Tunnel_in_Shimonoseki,_Yamaguchi.jpg"
+     },
+     {
+      "src": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/43304af2ac.jpg",
+      "thumb": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/43304af2ac_t.jpg",
+      "credit": "そらみみ (Soramimi) · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kammon_Roadway_Tunnel_for_pedestrians_and_bicycles_2.jpg"
+     },
+     {
+      "src": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/f4e6934114.jpg",
+      "thumb": "photos/JP-Yamaguchi-Shimonoseki-Kanmon-Tunnel-034/f4e6934114_t.jpg",
+      "credit": "そらみみ (Soramimi) · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Kammon_Tunnel_in_Shimonoseki,_Yamaguchi.JPG"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.3114778,
+     34.2505818
+    ]
+   },
+   "properties": {
+    "name": "야마구치 아키요시다이 카르스트 도로",
+    "country": "일본",
+    "region_1": "야마구치현",
+    "region_2": "미네시",
+    "locality": "미토초 나가노보리",
+    "address": "Mitocho Naganobori, Mine, Yamaguchi 754-0211, Japan",
+    "coordinate_status": "구글지도 확인 좌표",
+    "category": [
+     "카르스트 고원",
+     "스카이라인 도로",
+     "업힐",
+     "초원"
+    ],
+    "main_attraction": "하얀 석회암과 초원 사이를 굽이치는 아키요시다이 카르스트 도로",
+    "best_season": [
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "푸른 초원의 봄과 억새빛 가을이 핵심. 소방식 일정과 강풍 확인",
+    "terrain_context": "노출된 고원을 오르내리는 포장도로로 업다운과 관광차량이 있음",
+    "nearby_relationship": "아키요시동굴·아키요시다이 전망대와 연계 가능",
+    "cycling_use": "자전거 주행 풍경 자체가 핵심인 일본 도로 미학형 코스 후보",
+    "visual_value": "최상—초원·석회암·굴곡도로",
+    "story_value": "매우 높음—차로 보던 일본 절경도로를 자전거로 검증",
+    "route_checks_required": [
+     "전체 거리",
+     "누적상승",
+     "관광차량",
+     "갓길",
+     "강풍",
+     "소방식 일정",
+     "보급"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 자전거 코스 수치·통제 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/fd22bff1d9.jpg",
+      "thumb": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/fd22bff1d9_t.jpg",
+      "credit": "Hiroaki Kaneko · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A7%8B%E8%89%B2%E3%81%AE%E7%A7%8B%E5%90%89%E5%8F%B0_(Autumn_Colored_Akiyoshidai)_23_Nov,_2012_-_panoramio.jpg"
+     },
+     {
+      "src": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/0816564d51.jpg",
+      "thumb": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/0816564d51_t.jpg",
+      "credit": "Flickr user: uesakakohei  https://www.flickr.com/people/uesakakohei/ · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akiyoshidai_Yamaguchi_Japan.jpg"
+     },
+     {
+      "src": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/6387680991.jpg",
+      "thumb": "photos/JP-Yamaguchi-Mine-Akiyoshidai-Karst-Road-035/6387680991_t.jpg",
+      "credit": "そらみみ (Soramimi) · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akiyoshi_Plateau_20160522.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Ehime-Kumakogen-Nagaone-Observatory-036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.1272478,
+     33.7428383
+    ]
+   },
+   "properties": {
+    "name": "이시즈치 나가오네 전망대",
+    "country": "일본",
+    "region_1": "에히메현",
+    "region_2": "구마코겐초",
+    "locality": "와카야마",
+    "address": "Wakayama, Kumakogen, Kamiukena District, Ehime 791-1710, Japan",
+    "coordinate_status": "구글지도 확인 좌표",
+    "category": [
+     "전망대",
+     "산악도로",
+     "석양",
+     "이시즈치산"
+    ],
+    "main_attraction": "이시즈치산과 주변 산맥을 조망하는 산악도로 전망점",
+    "best_season": [
+     "5월",
+     "6월",
+     "10월"
+    ],
+    "season_detail": "녹음의 늦봄과 단풍의 가을이 핵심",
+    "terrain_context": "고도가 높고 커브가 연속되는 산악도로",
+    "nearby_relationship": "이시즈치산 등산 일정과 같은 권역으로 묶을 수 있음",
+    "cycling_use": "이시즈치산 권역의 산악 업힐 목적지. 승차감과 내리막 안전을 우선 검증",
+    "visual_value": "매우 높음—고산 능선·커브·석양",
+    "story_value": "높음—이시즈치산을 바라보며 오르는 업힐",
+    "route_checks_required": [
+     "평균·최대경사",
+     "누적상승",
+     "도로통제",
+     "노면",
+     "연료·음수 보급",
+     "강풍",
+     "다운힐 제동"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·주소·좌표 확인, 도로 경사·통제·보급 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Ehime-Kumakogen-Nagaone-Observatory-036/cbbbb68e14.jpg",
+      "thumb": "photos/JP-Ehime-Kumakogen-Nagaone-Observatory-036/cbbbb68e14_t.jpg",
+      "credit": "Koda6029 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E9%8E%9A%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%81%AE%E7%9F%B3%E9%8E%9A%E5%B1%B1.jpg"
+     },
+     {
+      "src": "photos/JP-Ehime-Kumakogen-Nagaone-Observatory-036/8e4b758019.jpg",
+      "thumb": "photos/JP-Ehime-Kumakogen-Nagaone-Observatory-036/8e4b758019_t.jpg",
+      "credit": "Koda6029 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E9%8E%9A%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%81%AE%E7%9F%B3%E9%8E%9A%E5%B1%B1%EF%BC%93.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Gunma-Takasaki-Harunako-037",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8749635,
+     36.4727806
+    ]
+   },
+   "properties": {
+    "name": "군마 하루나호",
+    "country": "일본",
+    "region_1": "군마현",
+    "region_2": "다카사키시",
+    "locality": "하루나코마치",
+    "address": "Harunakomachi, Takasaki, Gunma 370-3348, Japan",
+    "coordinate_status": "구글지도 목록의 하루나코마치 대표 좌표—호수 일주 진입점 재확인",
+    "category": [
+     "칼데라 호수",
+     "호반 라이딩",
+     "이니셜D",
+     "단풍"
+    ],
+    "main_attraction": "해발 약 1,084m의 하루나호 호반과 하루나산, 이니셜 D의 아키나 모티브",
+    "best_season": [
+     "5월",
+     "6월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "녹음의 늦봄·초여름과 단풍철이 적합. 겨울은 결빙·노면 상태 주의",
+    "terrain_context": "고원 호수 주변 일주는 비교적 완만하지만 다카사키·이카호에서 접근할 때는 긴 산악 업힐",
+    "nearby_relationship": "하루나신사·이카호온천과 연계 가능",
+    "cycling_use": "호수 일주는 짧은 회복형, 접근 업힐을 포함하면 고난도 산악 코스로 전환",
+    "visual_value": "매우 높음—고원호·산·단풍",
+    "story_value": "최상—이니셜 D의 아키나를 실제 자전거로 검증",
+    "route_checks_required": [
+     "호수 일주 거리",
+     "접근 업힐 경사",
+     "시즌 도로통제",
+     "결빙",
+     "관광차량",
+     "자전거 대여·보관",
+     "보급"
+    ],
+    "source_url": "https://maps.app.goo.gl/VdZqmWj2ijjhJ4Kk6",
+    "source_summary": "구글지도 해외 사이클링 목록",
+    "added_on": "2026-09-19",
+    "verification_status": "목록·지역·대표 좌표 확인, 호수 일주 진입점·코스 수치 미검증",
+    "photos": [
+     {
+      "src": "photos/JP-Gunma-Takasaki-Harunako-037/4ff389746c.jpg",
+      "thumb": "photos/JP-Gunma-Takasaki-Harunako-037/4ff389746c_t.jpg",
+      "credit": "shinohal · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%80%86%E3%81%95%E6%A6%9B%E5%90%8D%E5%AF%8C%E5%A3%AB_-_panoramio.jpg"
+     },
+     {
+      "src": "photos/JP-Gunma-Takasaki-Harunako-037/4d8831ee70.jpg",
+      "thumb": "photos/JP-Gunma-Takasaki-Harunako-037/4d8831ee70_t.jpg",
+      "credit": "きゅうすけ · CC BY 2.1 jp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Haruna_01.jpg"
+     },
+     {
+      "src": "photos/JP-Gunma-Takasaki-Harunako-037/1a323ee7cb.jpg",
+      "thumb": "photos/JP-Gunma-Takasaki-Harunako-037/1a323ee7cb_t.jpg",
+      "credit": "shinohal · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%80%86%E3%81%95%E6%A6%9B%E5%90%8D%E5%AF%8C%E5%A3%AB2_-_panoramio.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-Chungnam-Hongseong-Baegwolsan-038",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6249238,
+     36.607006
+    ]
+   },
+   "properties": {
+    "name": "홍성 백월산",
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "홍성군",
+    "locality": "홍성읍 월산리",
+    "address": "충청남도 홍성군 홍성읍 월산리 산71-6",
+    "coordinate_status": "게시물 주소와 구글지도 지번 좌표 확인",
+    "category": [
+     "산정상 전망",
+     "짧은 업힐",
+     "일출",
+     "일몰",
+     "MTB"
+    ],
+    "main_attraction": "차량 접근이 가능한 백월산 정상부에서 보는 홍성·내포 평야 조망과 일출·일몰",
+    "best_season": [
+     "4월",
+     "5월",
+     "9월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "시야가 맑고 기온이 선선한 봄·가을이 적합하며, 일출·일몰 시간대의 촬영 가치가 높음",
+    "other_seasons": "겨울에는 정상부 결빙·적설·강풍, 여름에는 노출된 오르막의 더위에 주의",
+    "terrain_context": "정상 바로 아래까지 포장 진입로가 이어지는 산악 지형. 차량 기준 짧은 접근이지만 자전거에는 급경사·좁은 폭·맞은편 차량이 변수",
+    "nearby_relationship": "홍성읍·홍주성·용봉산·내포신도시와 연계 가능",
+    "cycling_use": "홍성읍에서 출발해 정상 전망을 보상으로 삼는 짧은 고강도 업힐. 임도·싱글은 MTB 자료가 있으나 별도 경로 검증 필요",
+    "visual_value": "높음—산정상 도로·평야 파노라마·일출·일몰",
+    "story_value": "높음—차로 5분이라는 장소를 자전거로 오르면 얼마나 다른가를 검증하는 짧은 챌린지 소재",
+    "route_checks_required": [
+     "정상 진입로 실제 경사와 거리",
+     "노폭과 교행 가능 구간",
+     "자동차 통행량",
+     "포장·낙엽·자갈 상태",
+     "일출·일몰 시간대 시야",
+     "정상 주차 차량 혼잡",
+     "화장실 상태",
+     "보급과 야간 조명"
+    ],
+    "source_url": "https://www.instagram.com/reel/DdYxXAmJ_nz/",
+    "source_summary": "차량으로 정상 아래까지 접근 가능한 홍성 백월산 전망·피크닉 소개",
+    "added_on": "2026-09-20",
+    "verification_status": "장소·주소·지번 좌표 확인, 자전거 진입 경사·노면·교통량 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-Chungnam-Hongseong-Baegwolsan-038/9dc025f2dc.jpg",
+      "thumb": "photos/KR-Chungnam-Hongseong-Baegwolsan-038/9dc025f2dc_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-Chungnam-Hongseong-Baegwolsan-038/d18eaa2191.jpg",
+      "thumb": "photos/KR-Chungnam-Hongseong-Baegwolsan-038/d18eaa2191_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-Jeonnam-Gokseong-FairyGarden-039",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2994661,
+     35.2745849
+    ]
+   },
+   "properties": {
+    "name": "곡성 동화정원",
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "곡성군",
+    "locality": "오곡면 승법리",
+    "address": "전라남도 곡성군 오곡면 승법리 53-2",
+    "coordinate_status": "게시물 장소명과 구글지도 좌표 확인",
+    "category": [
+     "황화코스모스",
+     "가을꽃",
+     "정원",
+     "섬진강",
+     "평지 라이딩"
+    ],
+    "main_attraction": "넓게 펼쳐진 황화코스모스 꽃밭과 섬진강기차마을 주변의 가을 풍경",
+    "best_season": [
+     "10월"
+    ],
+    "season_detail": "게시물 사진은 2025년 10월 16일 촬영. 통상 10월 중순 전후를 우선 후보로 두되 해마다 개화 상태 재확인",
+    "other_seasons": "섬진강기차마을 장미공원은 늦봄에 별도 활용 가능하지만 이번 항목은 가을 황화코스모스 중심",
+    "terrain_context": "곡성읍·기차마을 인근의 비교적 평탄한 섬진강변 지형",
+    "nearby_relationship": "섬진강기차마을·장미공원·곡성역·침곡역 레일바이크 방면과 연계 가능",
+    "cycling_use": "곡성읍 또는 기차마을을 기점으로 섬진강변을 왕복하는 평지 중심 가을 꽃 라이딩의 촬영 목적지",
+    "visual_value": "매우 높음—황화코스모스 군락·기차마을·섬진강 풍경",
+    "story_value": "높음—기차마을 옆에서 만나는 가을 꽃밭을 섬진강 라이딩의 계절 보상으로 구성",
+    "route_checks_required": [
+     "당해 연도 개화 상태",
+     "정원 출입 가능 시간",
+     "입장료와 주차",
+     "자전거 보관·반입 조건",
+     "섬진강변 연결도로",
+     "차량 통행량",
+     "침수·공사 구간",
+     "화장실과 보급"
+    ],
+    "source_url": "https://www.instagram.com/p/Dddbh5KiSQ_/",
+    "source_summary": "곡성 섬진강기차마을 동화정원의 황화코스모스 가을 풍경",
+    "added_on": "2026-09-20",
+    "verification_status": "장소·주소·좌표·2025년 촬영 시점 확인, 2026년 개화·운영·자전거 접근 조건 미검증"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Kagawa-Teshima-Cycling-040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.077,
+     34.481
+    ]
+   },
+   "properties": {
+    "name": "가가와 테시마",
+    "country": "일본",
+    "region_1": "가가와현",
+    "region_2": "쇼즈군 도노쇼초",
+    "locality": "테시마",
+    "address": "Teshima, Tonosho, Shozu District, Kagawa, Japan",
+    "coordinate_status": "섬 중심 대표 좌표—사진 속 내리막 도로의 정확한 촬영 지점은 미확인",
+    "category": [
+     "세토내해 섬",
+     "섬 라이딩",
+     "바다 내리막",
+     "현대미술",
+     "전기자전거"
+    ],
+    "main_attraction": "푸른 세토내해로 떨어지는 듯한 굽은 도로와 테시마미술관·계단식 논이 어우러진 예술 섬 풍경",
+    "best_season": [
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "맑고 선선한 봄·가을이 적합. 여름은 바다 색감이 좋지만 강한 햇빛과 더위에 주의",
+    "other_seasons": "겨울은 강풍·배편 변동과 일부 시설 휴관 여부 확인",
+    "terrain_context": "면적 약 14.5㎢의 섬으로 해안과 중앙 구릉 사이 업다운이 반복됨. 평지 일주보다는 짧은 오르막과 내리막이 이어지는 형태",
+    "nearby_relationship": "이에우라항·카라토항·테시마미술관·테시마 요코오관을 연결하며, 나오시마·쇼도시마와 섬 여행으로 확장 가능",
+    "cycling_use": "항구에서 자전거를 대여해 주요 예술시설과 바다 전망도로를 잇는 반일~하루 섬 라이딩. 일반 자전거보다 전기자전거가 현실적",
+    "visual_value": "최상—바다를 향한 내리막·세토내해 섬·논과 현대미술",
+    "story_value": "최상—예술의 섬을 자전거로 이동하며 풍경과 작품을 연결하는 일본 코스 미학형 영상",
+    "route_checks_required": [
+     "페리 시간표와 자전거 선적 규정",
+     "이에우라항·카라토항 렌털 영업과 예약",
+     "전기자전거 배터리",
+     "반납 항구 조건",
+     "누적상승과 급경사",
+     "테시마미술관 휴관·예약",
+     "섬 내 식당·보급 영업일",
+     "사진 속 도로 정확한 위치",
+     "내리막 보행자와 차량"
+    ],
+    "source_url": "",
+    "source_summary": "사용자 제공 Instagram 화면 캡처—Teshima, Kagawa의 바다 전망 내리막 자전거 장면",
+    "added_on": "2026-09-20",
+    "verification_status": "섬·행정구역·대표 좌표 확인, 원 게시물 URL·촬영 지점·배편·렌털 조건 미확인",
+    "photos": [
+     {
+      "src": "photos/JP-Kagawa-Teshima-Cycling-040/ce82b95326.jpg",
+      "thumb": "photos/JP-Kagawa-Teshima-Cycling-040/ce82b95326_t.jpg",
+      "credit": "Fabimaru · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teshima_road.jpg"
+     },
+     {
+      "src": "photos/JP-Kagawa-Teshima-Cycling-040/d8c6de0daf.jpg",
+      "thumb": "photos/JP-Kagawa-Teshima-Cycling-040/d8c6de0daf_t.jpg",
+      "credit": "Epiq · CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teshima_Museum_Ryue_Nishizawa_Rei_Naito_1.JPG"
+     },
+     {
+      "src": "photos/JP-Kagawa-Teshima-Cycling-040/2cb002634b.jpg",
+      "thumb": "photos/JP-Kagawa-Teshima-Cycling-040/2cb002634b_t.jpg",
+      "credit": "Fabimaru · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teshima_fields.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gwangyang-Gubongsan-Themepark-Area-041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6427008,
+     34.93646837
+    ]
+   },
+   "properties": {
+    "name": "광양 구봉산 테마파크 권역",
+    "short_name": "구봉산",
+    "requested_name": "광양구봉산테마파크",
+    "aliases": [
+     "광양 구봉산 테마파크",
+     "구봉산 전망대",
+     "구봉산 파노라마워크",
+     "가족형 어린이 테마파크"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "광양시",
+    "locality": "성황동·황길동 구봉산 일대",
+    "address": "권역 대표점: 전라남도 광양시 구봉산전망대길 155(구봉산 전망대)",
+    "coordinate_status": "공공데이터포털 구봉산전망대 좌표를 권역 대표점으로 사용. 산 아래 가족형 어린이 테마파크의 좌표가 아니며 시설별 출입구는 재확인 필요",
+    "category": [
+     "전망대",
+     "체험형 전망시설",
+     "광양만",
+     "일몰",
+     "야경",
+     "업힐 후보",
+     "테마파크 권역"
+    ],
+    "main_attraction": "구봉산 정상 전망대의 광양만·광양제철소·이순신대교 조망과 새 체험형 전망시설 파노라마워크. 산 아래 가족형 어린이 테마파크는 별도 시설로 구분",
+    "best_season": [
+     "4월",
+     "5월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "연중 전망 관광 후보. 봄·가을의 맑고 선선한 날은 촬영·라이딩을 위한 일반적인 계절 제안이며 공식 개화·성수기 정보가 아님. 전망대의 일몰·야경과 파노라마워크 관람 시간은 구분할 것",
+    "terrain_context": "구봉산 정상은 해발 473m. 정상부 하단 주차장까지 차량 진입로가 있어 산악 업힐 후보로 검토할 수 있으나 자전거 통행 허용·경사·거리·노면은 미검증",
+    "nearby_relationship": "기존 광양 섬진강 꽃단지·망덕포구 자료와 같은 광양시 내 연계 후보. 실제 연결도로와 라이딩 거리는 미확정",
+    "cycling_use": "구봉산 접근도로를 오르는 업힐 후 주차·보관하고 전망대를 도보 관람하는 후보. 전망 조형물 내부 자전거 이용 코스로 확정하지 않음. 업힐을 줄이려면 차량 접근 후 관람하는 구성도 가능. 야경 관람 후 야간 하산은 조명·교통·통행 확인 전 추천 보류",
+    "facility_details": [
+     {
+      "name": "구봉산 전망대",
+      "address": "전라남도 광양시 구봉산전망대길 155",
+      "coordinates": [
+       127.6427008,
+       34.93646837
+      ],
+      "attraction": "광양만 조망·디지털 봉수대·일출·일몰·야경",
+      "operation_status": "기존 공식 안내에 공사로 휴장 후 2026-10-09 재개 예정. 실제 재개·전망대 야간 접근은 방문 전 확인"
+     },
+     {
+      "name": "파노라마워크",
+      "address": "광양시 용장길 383(공식 관광 안내)",
+      "coordinates": null,
+      "coordinate_status": "구봉산 정상부 확인, 조형물·출입구 정확한 좌표 미확인",
+      "attraction": "약 365m 나선형 철제 경사로를 걸으며 광양만을 조망하는 체험형 전망시설",
+      "operation_status": "2026-10-09~2026-11-08 시범운영 예정",
+      "opening_hours": "10:00~18:00, 매주 월요일 휴무",
+      "reservation": "MY광양 앱 사전예약, 1시간 단위·시간당 200명, 예약 시간 내 관람",
+      "weather_control": "강풍·비·눈 등 기상에 따라 통제. 당일 운영 확인",
+      "cycling_access": "조형물 내부 자전거 반입·탑승 가능 여부 미확인. 도보 관람 후보로만 저장"
+     },
+     {
+      "name": "가족형 어린이 테마파크(가칭)",
+      "address": "광양시 황길동 일원 중앙근린공원",
+      "coordinates": null,
+      "coordinate_status": "정확한 대표점·출입구 좌표 미확인",
+      "attraction": "소재전문 과학관·상상놀이터 등 놀이·체험·교육 복합문화공간 조성사업",
+      "operation_status": "2026-09-08 광양시 보도자료 기준 조성 중. 이번 검색에서 전체 개장 확인 자료를 찾지 못해 현재 방문 가능한 시설로 확정하지 않음",
+      "recommendation_status": "개장·공사구간·입장 조건 확인 전 코스 목적지 추천 보류"
+     }
+    ],
+    "visual_value": "높음—광양만·산업단지·항만의 낮 풍경과 일몰·야경, 철제 전망시설의 곡선",
+    "route_checks_required": [
+     "구봉산 전망대 실제 재개 여부",
+     "파노라마워크 예약·당일 운영",
+     "시설별 위치와 출입구",
+     "자전거 통행·반입 조건",
+     "접근로 공사·교통통제",
+     "실제 업힐 거리·경사",
+     "도로 노폭·노면·차량 통행",
+     "자전거 보관",
+     "야간 조명·하산 안전",
+     "어린이 테마파크 개장 여부"
+    ],
+    "source_url": "https://gwangyang.go.kr/gallery.es?act=view&bid=0008&list_no=11121&mid=a30102010000",
+    "official_source_urls": [
+     "https://gwangyang.go.kr/tour/gallery.es?act=view&b_list=12&bid=0008&keyField=&list_no=21071&mid=a31101020000&nPage=1&orderby=&vlist_no_npage=0",
+     "https://gwangyang.go.kr/kor/board.es?act=view&bid=0057&list_no=206705&mid=a11007000000",
+     "https://www.data.go.kr/data/15021141/standard.do",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3f5ee0d8-eae1-4506-bce0-b8e10436723b"
+    ],
+    "source_summary": "사용자 요청 광양구봉산테마파크를 권역 단위로 저장. 공식 자료상 정상의 전망대·파노라마워크와 황길동 가족형 어린이 테마파크는 별도 시설이므로 위치·운영 상태를 구분",
+    "added_on": "2026-10-08",
+    "verified_on": "2026-10-08",
+    "verification_status": "정상 전망대 공식 좌표·주소·높이, 파노라마워크 시범운영·예약 안내, 2026-09-08 어린이 테마파크 조성 상황 확인. 자전거 코스와 시설별 출입 조건·정확한 출입구는 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/aa5ffeb443.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/aa5ffeb443_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/be5c9f4790.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/be5c9f4790_t.jpg",
+      "credit": "한국관광공사 · 조훈기 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/c9068b07bf.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Gubongsan-Themepark-Area-041/c9068b07bf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Haman-Mujinjeong-Nakhwa-042",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.422806,
+     35.255417
+    ]
+   },
+   "properties": {
+    "name": "함안 무진정 낙화놀이",
+    "short_name": "함안 낙화",
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "함안군",
+    "address": "경상남도 함안군 함안면 괴산4길 25(무진정)",
+    "coordinate_status": "위키백과·위키데이터 무진정 대표 좌표. 행사장 입장 게이트·자전거 거치 위치는 미확인",
+    "category": [
+     "전통문화",
+     "낙화놀이",
+     "야간 관람",
+     "숙박 연계 라이딩"
+    ],
+    "main_attraction": "무진정 연못 위 낙화봉에서 떨어지는 불꽃과 수면 반영. 상시 공연이 아니며 공개행사 또는 별도 페스티벌 예매가 필요",
+    "best_season": [
+     "행사 공지일"
+    ],
+    "season_detail": "2026년 본행사는 5월 24일, 별도 페스티벌은 7월 3~4일로 이미 지난 일정. 2026-10-25 검색 기준 다음 일반 공개행사·2027년 예매 공지는 확인되지 않음. 다음 행사의 날짜·가격·예매처는 미확정",
+    "user_note": "근처에서 자전거를 타다가 숙박하면서 낙화놀이를 구경할 여행지. 예매정보도 함께 업데이트 요청",
+    "cycling_use": "낮 함안 주변 라이딩→숙소 체크인·자전거 보관→저녁 무진정 도보/허용 이동수단 관람→숙박→다음 날 라이딩 후보. 행사장 자전거 반입·통행통제는 미확인",
+    "nearby_relationship": "악양둑방·남강변, 가야읍·말이산고분군, 입곡군립공원을 후보로 검토. 서로 떨어져 있어 모두 한 코스로 확정하지 않음. 실제 GPX로 연결도로·거리·고도·교통량 검증 필요",
+    "lodging_plan": "가야읍 숙박 또는 무진정 접근 가능한 숙소 후보. 자전거 실내 보관·늦은 귀가·도보 가능 거리·행사 교통통제 확인 후 선정. 예매 확보 뒤 취소조건을 확인해 예약",
+    "visual_value": "전통 불꽃·연못 반영·관람 현장음. 낮 라이딩과 저녁 문화 체험을 연결하는 1박 2일 소재",
+    "booking_info": {
+     "checked_on": "2026-10-25",
+     "current_status": "다음 일반 공개행사 및 2027년 예매 공지 미확인",
+     "past_main_event": {
+      "event_date": "2026-05-24",
+      "status": "지난 행사",
+      "booking_open": "2026-04-01 10:00 Asia/Seoul",
+      "platform": "YES24",
+      "limit": "전 국민 4,000명·계정당 최대 4명; 전체 5,800명 규모",
+      "lighting_time": "19시경 예정이었던 행사",
+      "note": "과거 운영 참고용이며 다음 행사에 그대로 적용하지 않음"
+     },
+     "past_festival": {
+      "event_dates": [
+       "2026-07-03",
+       "2026-07-04"
+      ],
+      "status": "지난 행사",
+      "booking_open": "2026-06-19 10:00 Asia/Seoul",
+      "platform": "YES24",
+      "booking_url": "https://m.ticket.yes24.com/Perf/58946",
+      "note": "본행사와 별도 행사. 다음 개최·가격·예약방식 미확정"
+     },
+     "monitoring": "매일 확인, 새 개최·예매·변경 공지 있을 때만 알림 설정",
+     "watch_sources": [
+      "https://www.haman.go.kr/02392/02393.web",
+      "https://ticket.yes24.com/"
+     ]
+    },
+    "route_checks_required": [
+     "GPX 거리·고도·노면·교통량",
+     "행사일 교통통제·입장 마감",
+     "자전거 반입·거치",
+     "숙소 자전거 보관",
+     "숙소와 행사장 간 실제 이동",
+     "우천·강풍 취소",
+     "삼각대·촬영 규정"
+    ],
+    "official_source_urls": [
+     "https://www.haman.go.kr/00956/00958.web?amode=view&gcode=32&idx=17212622",
+     "https://www.haman.go.kr/00956/00958.web?amode=view&gcode=32&idx=17215493",
+     "https://m.ticket.yes24.com/Perf/58946",
+     "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=177222"
+    ],
+    "source_url": "https://www.haman.go.kr/02392/02393.web",
+    "coordinate_source_url": "https://www.wikidata.org/wiki/Q18648606",
+    "added_on": "2026-10-25",
+    "verified_on": "2026-10-25",
+    "verification_status": "공식 관광 주소와 공식 검색 색인의 과거 행사일 확인. 본행사 예약 세부는 2026년 함안군 발표 인용 보도 참고. 공식 본문 일부 접근제한·시간초과. 다음 예매 공지 미확인, 코스·숙소 미확정",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Haman-Mujinjeong-Nakhwa-042/0d383ee476.jpg",
+      "thumb": "photos/KR-GN-Haman-Mujinjeong-Nakhwa-042/0d383ee476_t.jpg",
+      "credit": "Korea Heritage Service · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%ED%95%A8%EC%95%88_%EB%AC%B4%EC%A7%84%EC%A0%95.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Damyang-Deokgyeong-043",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8942506,
+     35.3136671
+    ]
+   },
+   "properties": {
+    "name": "담양 덕경수목원 은행나무길",
+    "short_name": "덕경수목원",
+    "aliases": [
+     "덕경수목농원"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "담양군",
+    "address": "전라남도 담양군 수북면 대방리 954-3 (담양군 블로그 지도 표기)",
+    "coordinate_status": "담양군 공식 블로그를 전재한 웰로의 네이버 정적지도 마커 좌표. 은행나무길 시작점·출입구와 일치 여부는 미확인",
+    "category": [
+     "은행나무",
+     "단풍",
+     "가을 산책",
+     "라이딩 연계 촬영"
+    ],
+    "main_attraction": "은행나무 터널·단풍나무 산책길·낙엽과 숲길. 사유지를 가을에 한정 개방하는 곳",
+    "best_season": [
+     "11월 초~중순",
+     "가을"
+    ],
+    "season_detail": "11월 중심 후보. 담양군의 2025년 10월 29일 취재 글은 그해 11월 10일경 절정을 예상했음. 2026년 현지 단풍 절정은 미확인",
+    "access_info": {
+     "status": "개인 사유지의 계절 한정 개방",
+     "reported_2026_opening": "2026-11-01~2026-11-22 무료 개방 (11월 4일 지역 보도)",
+     "hours": "2026년 정확한 개방 시간 미확인",
+     "bicycle_access": "자전거 반입·주행 허용 여부 미확인"
+    },
+    "cycling_use": "수북면 주변 라이딩 후 자전거 거치 허용 위치를 확인하고 도보로 관람하는 가을 촬영 목적지 후보",
+    "terrain_context": "보도상 진입부 경사와 내부 비포장 숲길이 있음. 자전거 난이도·경사 수치 미측정",
+    "nearby_relationship": "수북면 농촌도로·담양읍 관방제림·메타세쿼이아길 연계 후보. GPX로 거리·연결도로 검증 필요",
+    "route_checks_required": [
+     "당해 연도 개방 기간·시간",
+     "단풍·낙엽 상태",
+     "자전거 반입·거치 규정",
+     "진입 경사·노면",
+     "보행자·차량 혼잡"
+    ],
+    "source_url": "https://www.instagram.com/p/DeynoRbPfs1/",
+    "source_urls": [
+     "https://www.damyangall.kr/news/b365baa3-5bd9-4063-b3f3-ae23f91ecc50",
+     "https://www.welfarehello.com/community/hometownNews/전남-담양-가을-단풍명소-덕경수목원-은행나무길-절정시기-안내--7dd8bec5-1fc3-438d-94f8-7624cfcf568d",
+     "https://www.kmib.co.kr/article/view.asp?arcid=1731397376"
+    ],
+    "official_source_urls": [
+     "https://blog.naver.com/damyanggun/224060281526"
+    ],
+    "verification_status": "사용자가 장소명 제공. 인스타그램 원문 접근 불가. 담양군 블로그 전재에서 주소·지도 좌표 확인, 2026년 개방은 지역 보도 확인. 내부 자전거 허용·올해 단풍 절정 미확인",
+    "added_on": "2026-11-05",
+    "verified_on": "2026-11-05"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Geochang-Uidong-Ginkgo-044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.927875797,
+     35.7157308865
+    ]
+   },
+   "properties": {
+    "name": "거창 의동마을 은행나무길",
+    "short_name": "의동마을 은행길",
+    "aliases": [
+     "거창군 거창읍 학리 은행나무길",
+     "거창은행나무길"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "거창군",
+    "address": "경상남도 거창군 거창읍 의동1길 36 일원 (학리 의동마을 입구)",
+    "coordinate_status": "한국관광공사 TourAPI를 출처로 표시한 로켓여행의 구글지도 링크 좌표. 길 대표 지점이며 전체 구간 경계는 미확인",
+    "category": [
+     "은행나무",
+     "단풍",
+     "농촌마을",
+     "가을 산책",
+     "라이딩 연계 촬영"
+    ],
+    "main_attraction": "노란 은행나무 터널·낙엽길·오래된 창고 지붕이 어우러지는 짧은 농촌 마을길",
+    "best_season": [
+     "10월 말~11월 초",
+     "가을"
+    ],
+    "season_detail": "연도에 따라 11월 중순 가까이 늦어질 수 있음. 2025년 11월 5일 방문기에는 녹색 잎이 남아 있었음. 2026년 실측 절정 상태 미확인",
+    "terrain_context": "약 100~150m로 소개되는 짧은 마을 입구 구간. 자전거 장거리 코스 자체보다 중간 촬영·산책 지점으로 활용",
+    "cycling_use": "거창읍 주변 라이딩 중 잠깐 들르는 촬영·휴식 지점. 관광객이 많은 은행나무길은 내려서 이동하는 방식 권장 (운영 규정 확정 아님)",
+    "nearby_relationship": "의동교·황강변·거창읍 시가지 연결 후보. 실제 자전거도로 연속성과 교량 접근은 GPX로 검증 필요",
+    "access_info": {
+     "published_access": "상시 개방·연중무휴로 관광정보에 안내됨",
+     "context": "주민·농기계·차량이 다니는 생활도로",
+     "bicycle_access": "별도 자전거 규정 미확인"
+    },
+    "route_checks_required": [
+     "방문 직전 단풍 상태",
+     "주민·농기계·차량 통행",
+     "촬영객 혼잡",
+     "젖은 낙엽 미끄럼",
+     "창고·주택 사유지 경계",
+     "강변 연결도로·보급"
+    ],
+    "source_url": "https://www.instagram.com/reel/DfEK6PLxxUR/",
+    "source_urls": [
+     "https://travel.rocketmap.kr/view.php?id=2865675",
+     "https://www.yna.co.kr/view/AKR20201031051100052",
+     "https://sane8253.tistory.com/2262"
+    ],
+    "official_source_urls": [
+     "https://www.geochang.go.kr/02534/00494.web?amode=view&id=TL0001251"
+    ],
+    "verification_status": "사용자가 학리 장소명 제공. 관광정보와 방문기에서 의동마을로 교차 확인. 인스타그램·거창군 공식 상세 본문 접근 불가. 좌표는 관광정보의 지도 링크에서 확인, 자전거 코스·현지 단풍 미측정",
+    "added_on": "2026-11-05",
+    "verified_on": "2026-11-05",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/b67c74f12f.jpg",
+      "thumb": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/b67c74f12f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/77070cf01c.jpg",
+      "thumb": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/77070cf01c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/76fa35b79d.jpg",
+      "thumb": "photos/KR-GN-Geochang-Uidong-Ginkgo-044/76fa35b79d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DG-Gunwi-Sayuwon-045",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.685987,
+     36.095557
+    ]
+   },
+   "properties": {
+    "name": "군위 사유원",
+    "short_name": "군위 사유원",
+    "requested_name": "사유원",
+    "aliases": [
+     "사유원",
+     "팔공산 사유원"
+    ],
+    "country": "대한민국",
+    "region_1": "대구광역시",
+    "region_2": "군위군",
+    "locality": "부계면 동산리",
+    "address": "대구광역시 군위군 부계면 치산효령로 1150",
+    "coordinate_status": "공식 도로명 주소(치산효령로 1150) 기준 입구 좌표—주차장·관람 진입 동선은 방문 전 재확인",
+    "category": [
+     "수목원·정원",
+     "건축 명소",
+     "단풍 명소",
+     "사계절 촬영지",
+     "팔공산·한티재 연계"
+    ],
+    "main_attraction": "팔공산 자락 산지 수목원 안에 자리한 알바로 시자(소요헌·소대)·승효상(현암·명정·치허문)의 건축 파빌리온과 수령 수백 년 모과나무 108그루 군락(풍설기천년)",
+    "best_season": [
+     "10월 하순",
+     "11월 초",
+     "11월 중순",
+     "4월 하순",
+     "5월"
+    ],
+    "season_detail": "10월 하순~11월 중순 팔공산 단풍과 황금빛 모과, 무채색 노출 콘크리트 건축의 대비가 최절정. 봄 신록(4~5월), 여름 배롱나무(별유동천), 겨울 설경까지 사계절 관람 가능",
+    "other_seasons": "여름 200년 배롱나무 개화(별유동천), 겨울 설경과 미니멀 콘크리트 조형미",
+    "terrain_context": "팔공산 북사면(군위 부계면) 산지 지형. 접근로인 치산효령로와 인접 한티재는 고도차·급커브가 있는 본격 산악 업힐·다운힐 구간이며, 원내 관람로도 경사와 계단이 많음",
+    "nearby_relationship": "팔공산 한티재(업힐 명소), 부계면 한밤마을(돌담마을), 군위 아미타여래삼존석굴(제2석굴암)과 같은 권역으로 연계 가능",
+    "cycling_use": "팔공산 한티재~부계면·한밤마을 산악 업힐 라이딩 권역의 핵심 문화·건축 목적지. 단, 원내 자전거 반입이 엄격히 금지되고 도보 관람에 2.5~4시간이 걸리므로 라이딩 중 짧은 정차보다는 차량 지원·숙박 연계 후 운동화로 갈아신고 반나절 관람하는 구성이 적합",
+    "visual_value": "매우 높음—노출 콘크리트 파빌리온(소요헌·소대·현암)의 빛과 그림자, 108그루 모과 고목 군락, 팔공산 능선과 단풍이 겹치는 독보적 건축·조경 미감",
+    "story_value": "높음—팔공산 한티재 업힐의 역동적인 라이딩과 사유원의 고요한 건축·사색 공간을 대비시키는 여행 서사에 적합",
+    "route_checks_required": [
+     "공식 홈페이지 100% 사전 예약 여부 및 입장 회차",
+     "매주 월요일·명절 당일 휴관 확인",
+     "자전거 원내 반입 금지 및 외부 거치·차량 보관 계획",
+     "클릿슈즈 대신 운동화 지참(산지 경사·계단 도보 2.5~4시간)",
+     "드론 비행 및 외부 음식 반입 금지 규정",
+     "한티재·치산효령로 주말 차량 통행량 및 다운힐 노면·기온 변화",
+     "입장료(주중 5만원·주말 6.9만원대) 및 원내 식음·보급 계획"
+    ],
+    "access_info": {
+     "status": "100% 사전 예약제 운영 (공식 홈페이지 예약 필수)",
+     "hours": "09:00~17:00 (입장 마감 15:00), 매주 월요일 및 설·추석 당일 휴관",
+     "published_access": "주중 일반 50,000원 / 주말·공휴일 일반 69,000원 (변동 가능하므로 예약 시 공식 홈페이지 재확인)",
+     "bicycle_access": "원내 자전거·킥보드 반입 엄격 금지(산림보호법 및 사색 공간 규정). 외부 주차장 이용 또는 차량 보관 후 도보 관람 필수. 드론 촬영·외부 음식 반입 금지"
+    },
+    "source_url": "https://sayuwon.com/",
+    "source_summary": "대구 군위군 부계면 팔공산 자락의 사유 정원·수목원 공식 홈페이지 (알바로 시자·승효상 건축물, 풍설기천년 모과나무 군락, 사전 예약 안내)",
+    "added_on": "2026-11-26",
+    "verified_on": "2026-11-26",
+    "verification_status": "공식 주소·좌표·예약제·자전거 반입 금지 규정 확인, 한티재 연계 세부 라이딩 코스 미검증",
+    "photos": [
+     {
+      "src": "photos/KR-DG-Gunwi-Sayuwon-045/e04d09e188.jpg",
+      "thumb": "photos/KR-DG-Gunwi-Sayuwon-045/e04d09e188_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Gunwi-Sayuwon-045/a02a4c9a24.jpg",
+      "thumb": "photos/KR-DG-Gunwi-Sayuwon-045/a02a4c9a24_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Gunwi-Sayuwon-045/0ea02fb053.jpg",
+      "thumb": "photos/KR-DG-Gunwi-Sayuwon-045/0ea02fb053_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  }
+ ]
+}

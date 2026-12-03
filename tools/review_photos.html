@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사진 후보 검토</title>
+<style>
+  :root { --bg:#f6f4ef; --surface:#fff; --line:#e3e0d8; --text:#1d2327; --muted:#69717a; --accent:#0f7a5c; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#11161a; --surface:#1a2126; --line:#2f3940; --text:#e8ecee; --muted:#97a3ab; --accent:#4fd1a5; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--surface); border-bottom:1px solid var(--line); padding:10px 16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header b { font-size:16px; }
+  button { font:inherit; padding:6px 12px; border-radius:8px; border:1px solid var(--line); background:var(--surface); color:var(--text); cursor:pointer; }
+  .place { padding:12px 16px; border-bottom:1px solid var(--line); }
+  .place h3 { margin:0 0 6px; font-size:15px; }
+  .place h3 small { color:var(--muted); font-weight:400; }
+  .grid { display:flex; gap:6px; flex-wrap:wrap; padding-bottom:4px; }
+  figure { margin:0; flex:none; width:118px; cursor:pointer; position:relative; }
+  figure img { width:118px; height:84px; object-fit:cover; border-radius:8px; display:block; border:3px solid transparent; }
+  figure.on img { border-color:var(--accent); }
+  figure .n { position:absolute; top:6px; left:6px; background:var(--accent); color:#fff; border-radius:50%; width:22px; height:22px; display:grid; place-items:center; font-weight:700; font-size:12px; }
+  figcaption { font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .none { color:var(--muted); font-size:13px; }
+  textarea { width:100%; height:120px; font:12px ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<header>
+  <b>사진 후보 검토</b>
+  <span id="stat"></span>
+  <label><input type="checkbox" id="hideEmpty" checked> 후보 없는 장소 숨기기</label>
+  <button id="copy">선택 결과 복사(JSON)</button>
+</header>
+<main id="main"></main>
+<script>
+const picks = {};
+let cands = {};
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function render() {
+  const hide = document.getElementById('hideEmpty').checked;
+  const ids = Object.keys(cands);
+  const withC = ids.filter((id) => cands[id].items.length);
+  document.getElementById('stat').textContent = `후보 있음 ${withC.length}/${ids.length}곳 · 선택 ${Object.values(picks).filter((v) => v.length).length}곳`;
+  document.getElementById('main').innerHTML = ids.filter((id) => !hide || cands[id].items.length).map((id) => {
+    const c = cands[id], sel = picks[id] || [];
+    return `<section class="place" data-id="${esc(id)}"><h3>${esc(c.name)} <small>${c.items.length}개 후보</small></h3>
+      ${c.items.length ? `<div class="grid">${c.items.map((it) => {
+        const k = sel.indexOf(it.title);
+        return `<figure class="${k >= 0 ? 'on' : ''}" data-t="${esc(it.title)}" title="${esc(it.title + '\n' + (it.desc || '') + '\n' + it.how)}">
+          ${k >= 0 ? `<span class="n">${k + 1}</span>` : ''}<img src="${esc(it.thumb)}" loading="lazy" alt="">
+          <figcaption>${esc(it.title.replace(/^File:/, ''))}</figcaption></figure>`;
+      }).join('')}</div>` : '<div class="none">자유 라이선스 사진 후보 없음</div>'}</section>`;
+  }).join('');
+}
+document.getElementById('main').addEventListener('click', (e) => {
+  const f = e.target.closest('figure'); if (!f) return;
+  const id = f.closest('.place').dataset.id, t = f.dataset.t;
+  const sel = (picks[id] ||= []);
+  const k = sel.indexOf(t);
+  if (k >= 0) sel.splice(k, 1); else if (sel.length < 4) sel.push(t);
+  render();
+});
+document.getElementById('hideEmpty').addEventListener('change', render);
+document.getElementById('copy').addEventListener('click', async () => {
+  const out = Object.fromEntries(Object.entries(picks).filter(([, v]) => v.length));
+  await navigator.clipboard.writeText(JSON.stringify(out, null, 1));
+  document.getElementById('copy').textContent = '복사됨';
+});
+fetch('../data/photo_candidates.json', { cache: 'no-cache' }).then((r) => r.json()).then((j) => { cands = j; render(); });
+</script>
+</body>
+</html>
