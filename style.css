@@ -61,11 +61,12 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   display: flex; gap: 8px;
 }
 .search {
-  flex: 1; display: flex; align-items: center; gap: 8px;
+  flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 8px;
   background: var(--surface); border-radius: 999px; padding: 0 14px; height: 44px;
   box-shadow: var(--shadow); color: var(--muted);
 }
-.search input { flex: 1; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; min-width: 0; }
+.search input { flex: 1; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; min-width: 0; width: 100%; text-overflow: ellipsis; }
+.search svg { flex: none; }
 .icon-btn {
   position: relative; width: 44px; height: 44px; border-radius: 50%; border: 0;
   background: var(--surface); box-shadow: var(--shadow); display: grid; place-items: center; flex: none;
