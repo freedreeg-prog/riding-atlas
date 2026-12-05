@@ -3400,9 +3400,10 @@
     ],
     "user_note": "",
     "added_on": "2026-12-03",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "Claude 자동 조사 — 사용자 검증 전",
-    "queue_issue": 1
+    "queue_issue": 1,
+    "verified_on": "2026-12-06"
    }
   },
   {
