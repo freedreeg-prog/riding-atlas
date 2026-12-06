@@ -124,6 +124,8 @@ def validate(feat):
         if not (122 < lng < 150 and 24 < lat < 46):
             errs.append(f"좌표가 한국·일본 범위를 벗어났습니다: {c} (경도, 위도 순서 확인)")
     for k in REQUIRED:
+        if k == "source_url" and p.get("origin") == "엑셀 목록":
+            continue  # 엑셀에서 온 장소는 링크 없이 들어올 수 있다
         if not p.get(k):
             errs.append(f"필수 항목 없음: {k}")
     for k in LISTS:
@@ -148,7 +150,7 @@ def cmd_add(path, issue=None, force=False):
     if not force:
         for f in data["features"]:
             q = f["properties"]
-            same_src = p["source_url"] in [q.get("source_url"), *(q.get("source_urls") or []), *(q.get("additional_source_urls") or [])]
+            same_src = bool(p.get("source_url")) and p["source_url"] in [q.get("source_url"), *(q.get("source_urls") or []), *(q.get("additional_source_urls") or [])]
             near = dist_m(f["geometry"]["coordinates"], feat["geometry"]["coordinates"]) < 300
             if same_src or (near and (p["name"][:3] in q["name"] or q["name"][:3] in p["name"])):
                 sys.exit(f"중복 의심: {f['id']} {q['name']} — 기존 장소를 보강하거나 --force 로 추가하세요.")

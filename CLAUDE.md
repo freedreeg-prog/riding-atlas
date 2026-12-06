@@ -17,7 +17,7 @@
 
 ## 밤 작업 절차 (링크 대기열 처리)
 
-매일 밤 예약 작업이 이 절차를 실행한다. 대기열이 비어 있으면 2단계 GPX 동기화만 하고 끝낸다.
+매일 밤 예약 작업이 이 절차를 실행한다. 대기열과 엑셀에 새 장소가 없으면 GPX 동기화만 하고 끝낸다.
 
 1. **최신화**: `git pull --rebase`
 2. **GPX 동기화**: `python3 scripts/sync_gpx.py` (맥 코스 폴더 + 앱 업로드 모두 반영)
@@ -28,9 +28,14 @@
    4. **추가**: `python3 scripts/queue.py add /tmp/place_<issue>.json --issue <N>` → 새 ID가 출력된다. 중복 의심 메시지가 나오면 기존 항목 보강으로 처리한다.
    5. **사진**: `python3 scripts/photos.py candidates <ID>`, 한국이면 `python3 scripts/photos.py tourapi <ID>`도 실행 → `data/photo_candidates.json`의 후보를 **실제로 보고**(썸네일을 열어 확인) 그 장소가 맞는 사진만 최대 3장 골라 `data/photo_picks.json`에 넣고 `python3 scripts/photos.py apply`. 맞는 사진이 없으면 비워 둔다(앱은 카테고리 아이콘을 보여준다).
    6. **닫기**: `python3 scripts/queue.py close <N> "추가했습니다: <장소명> (<ID>) — 확인할 점: …"`. 장소를 특정하지 못했으면 닫지 말고 `python3 scripts/queue.py comment <N> "…"`로 무엇이 부족한지(장소명·지역 등)만 남긴다. 사용자가 Issue에 답을 달면 다음 밤에 다시 처리한다.
-4. **점검**: `python3 scripts/queue.py check`
-5. **커밋·푸시**: 변경이 있으면 `git add -A && git commit -m "밤 작업: 장소 N곳 추가" && git push`. 충돌하면 `git pull --rebase` 후 다시 푸시.
-6. **보고**: 추가한 장소, 사진 여부, 확인이 필요한 점을 짧게 정리한다.
+4. **엑셀 목록 확인** (사용자가 `../자전거_여행지도/자전거_여행지_정리.xlsx`에 계속 장소를 적는다):
+   1. `python3 scripts/import_xlsx.py apply` → 앱에 없는 줄 중 좌표·분류·추천 시기 등이 다 있는 줄은 바로 추가된다(`added`). 이미 있는 장소(같은 ID·이름·300m 안 비슷한 이름)는 건너뛴다.
+   2. `needs_research`의 줄은 3-2~3-5처럼 조사해 장소 JSON을 만든다. 엑셀에 적힌 값(이름·메모·출처 URL)을 출발점으로 하고, `properties.origin`은 `"엑셀 목록"`으로 둔다(이러면 `source_url` 없이도 된다). `python3 scripts/queue.py add /tmp/place_xlsx_<n>.json`, 사진도 3-5대로.
+   3. 새로 추가한 장소에 사진 단계(3-5)를 한다.
+   4. `python3 scripts/import_xlsx.py sync` → 새 줄이 모두 앱에 들어갔을 때만 엑셀을 앱 데이터 기준으로 다시 쓴다(밤 작업·앱에서 추가된 장소도 엑셀에 반영). 엑셀이 열려 있거나 못 넣은 줄이 남으면 쓰지 않는다 — 그대로 두고 보고에 적는다. 엑셀은 저장소 밖 파일이라 커밋하지 않는다.
+5. **점검**: `python3 scripts/queue.py check`
+6. **커밋·푸시**: 변경이 있으면 `git add -A && git commit -m "밤 작업: 장소 N곳 추가" && git push`. 충돌하면 `git pull --rebase` 후 다시 푸시.
+7. **보고**: 추가한 장소(링크·엑셀 구분), 사진 여부, 확인이 필요한 점을 짧게 정리한다.
 
 ## 장소 형식 (`queue.py add` 입력)
 
