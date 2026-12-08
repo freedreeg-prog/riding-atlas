@@ -3493,6 +3493,271 @@
     ],
     "verified_on": "2026-12-06"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Andong-Maengae-048",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.8801008,
+     36.7661117
+    ]
+   },
+   "properties": {
+    "name": "안동 맹개마을",
+    "short_name": "맹개마을",
+    "aliases": [
+     "맹개마을 진맥소주 양조장",
+     "맹개마을 팜피크닉"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "안동시",
+    "locality": "도산면 가송리",
+    "address": "경상북도 안동시 도산면 가송길 162-135",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 마을은 낙동강 건너편이라 주차장·도강 지점 위치 재확인 필요",
+    "category": [
+     "강변 마을",
+     "물가",
+     "양조장",
+     "역사문화",
+     "밀밭"
+    ],
+    "main_attraction": "백두대간 골짜기 낙동강 건너편, 배나 트랙터로만 들어가는 '육지 속 섬' 마을에서 직접 기른 밀로 빚는 진맥소주 양조장",
+    "best_season": [
+     "5월 하순~6월 중순",
+     "9월 하순~10월 하순"
+    ],
+    "season_detail": "출처 기사(2025년 7월 작성)에는 추천 시기가 없음. 밀 이삭 풍경(초여름)·청량산 일대 단풍(가을)은 일반적인 시기를 적은 것으로 미확인. 맑은 날 밤 별 관측 언급",
+    "other_seasons": "여름 강변 녹음, 겨울 고요한 강 풍경. 강 수위에 따라 도강 방식이 달라질 수 있음(미확인)",
+    "terrain_context": "청량산 남쪽 낙동강 상류 협곡. 가송리 농암종택 일대에서 강을 건너 들어감. 도산서원~가송리 구간은 강을 따라가는 퇴계로(35번 국도) 일대",
+    "nearby_relationship": "농암종택(한옥스테이)·도산서원·선성현문화단지(선성수상길)·안동호·청량산과 묶는 코스를 출처 기사가 제안",
+    "cycling_use": "안동 시내/도산서원~청량산 강변 라이딩의 목적지·숙박지 후보. 마을은 예약자만 트랙터·배로 도강해 들어가므로 자전거 반입 가능 여부는 미확인 — 맹개마을 주차장에 보관하는 것을 전제로 계획",
+    "visual_value": "높음—강과 절벽으로 둘러싸인 고립된 마을, 트랙터 도강",
+    "story_value": "높음—버려졌던 마을을 귀농 부부가 되살려 밀소주를 빚는 이야기, 2024 한국관광의 별 선정(출처 기사)",
+    "route_checks_required": [
+     "예약 필수(숙박·양조장 투어·팜피크닉)",
+     "자전거 반입·보관 가능 여부(미확인)",
+     "가송리 진입로 경사·노면",
+     "운영 요일·요금(미확인)",
+     "보급·화장실"
+    ],
+    "access_info": {
+     "hours": "미확인 — 예약제",
+     "fee": "미확인 — 프로그램별 상이",
+     "bicycle_access": "미확인",
+     "contact": "010-7604-0065 (출처 기사·관광정보 기재)"
+    },
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5ebd82f5-0156-48cb-a75f-c0770587746b&utm_campaign=share&utm_source=url_share&utm_content=rem",
+    "source_summary": "한국관광공사 여행기사 '백두대간 속 고립된 섬, 맹개마을' — 진맥소주 양조장·예약제 투어·숙소와 도산서원 연계 코스 소개(2025년 7월 작성)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5ebd82f5-0156-48cb-a75f-c0770587746b",
+     "https://www.ktriptips.com/kor/tourspot/3060304"
+    ],
+    "user_note": "",
+    "added_on": "2026-12-08",
+    "review_state": "unverified",
+    "verification_status": "Claude 자동 조사 — 사용자 검증 전",
+    "queue_issue": 7,
+    "photos": [
+     {
+      "src": "photos/KR-GB-Andong-Maengae-048/226d0d03fb.jpg",
+      "thumb": "photos/KR-GB-Andong-Maengae-048/226d0d03fb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Andong-Maengae-048/235c0fddb6.jpg",
+      "thumb": "photos/KR-GB-Andong-Maengae-048/235c0fddb6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Andong-Maengae-048/0603a8b039.jpg",
+      "thumb": "photos/KR-GB-Andong-Maengae-048/0603a8b039_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Wando-Geumdangdo-049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0711845,
+     34.4298576
+    ]
+   },
+   "properties": {
+    "name": "완도 금당도 금당팔경길",
+    "short_name": "금당도",
+    "aliases": [
+     "금당팔경",
+     "교암청풍",
+     "금당적벽"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "완도군",
+    "locality": "금당면",
+    "address": "완도군 금당면 금당로 50-1 (TourAPI 표기: 전남광주통합특별시 완도군)",
+    "coordinate_status": "한국관광공사 TourAPI '금당도' 좌표(울포항 인근) — 섬 대표 좌표",
+    "category": [
+     "섬",
+     "해안 절경",
+     "물가",
+     "트레킹",
+     "주상절리"
+    ],
+    "main_attraction": "배 위와 해안길에서 보는 병풍바위·부채바위 주상절리와 교암청풍·금당적벽 등 기암 해안 '금당팔경'",
+    "best_season": [
+     "5월 하순~6월 중순",
+     "10월 중순~11월 초"
+    ],
+    "season_detail": "출처 칼럼은 2026년 6월 12~13일 산행 기록(치자꽃·나리꽃). 가을 추천은 일반적인 걷기 시기로 미확인",
+    "other_seasons": "한여름은 그늘 적은 바위 구간이라 더위 주의(미확인)",
+    "terrain_context": "고흥 거금도 서쪽의 작은 섬. 해발 100~200m대 산(공산 138m 등)과 해안 절벽. 트레킹 코스 약 12.5~17.9km, 바위 잔도·썰물 때만 지나는 구간 있음",
+    "nearby_relationship": "고흥 우두항·녹동항(배편), 거금도·소록도 라이딩과 연계 가능",
+    "cycling_use": "고흥 거금대교·소록대교 라이딩 끝에 배를 타고 들어가는 섬 목적지 후보. 섬 안 도로 라이딩 가능 여부·여객선 자전거 선적 여부는 미확인. 팔경길 자체는 도보 트레킹 코스(바위 구간)라 자전거 불가로 보고 계획",
+    "visual_value": "높음—주상절리 병풍바위, 해안 적벽, 에메랄드빛 바다",
+    "story_value": "중간—'바다 위 조각공원'이라 불리는 덜 알려진 섬",
+    "route_checks_required": [
+     "여객선 출발항(자료 상충: 녹동항 vs 우두항, 장흥 노력항 노선도 있음)",
+     "운항 시간표·요금",
+     "여객선 자전거 선적 가능 여부(미확인)",
+     "섬 안 보급·화장실",
+     "송장굴 구간 물때"
+    ],
+    "access_info": {
+     "hours": "상시(섬)",
+     "fee": "여객선 요금 미확인",
+     "bicycle_access": "미확인"
+    },
+    "source_url": "https://www.careyounews.org/news/articleView.html?idxno=10305",
+    "source_summary": "김한기 작가칼럼 — 2026년 6월 금당도 울포항 원점회귀 약 17km 트레킹(공산·노을적벽·가마바위·교암청풍) 기록",
+    "official_source_urls": [
+     "https://v.daum.net/v/20250618190832800",
+     "https://v.daum.net/v/20250605091340642"
+    ],
+    "user_note": "",
+    "added_on": "2026-12-08",
+    "review_state": "unverified",
+    "verification_status": "Claude 자동 조사 — 사용자 검증 전",
+    "queue_issue": 6,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Wando-Geumdangdo-049/b6ead8a4d5.jpg",
+      "thumb": "photos/KR-JN-Wando-Geumdangdo-049/b6ead8a4d5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Wando-Geumdangdo-049/2bc1d704a7.jpg",
+      "thumb": "photos/KR-JN-Wando-Geumdangdo-049/2bc1d704a7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Wando-Geumdangdo-049/d171ed2d6d.jpg",
+      "thumb": "photos/KR-JN-Wando-Geumdangdo-049/d171ed2d6d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Gunsan-Gogunsan-Seomitgil-050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3765469,
+     35.8493133
+    ]
+   },
+   "properties": {
+    "name": "군산 고군산섬잇길",
+    "short_name": "고군산섬잇길",
+    "aliases": [
+     "고군산 섬잇길",
+     "방축도 출렁다리",
+     "말도 등대"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "군산시",
+    "locality": "옥도면 말도리",
+    "address": "전북특별자치도 군산시 옥도면 방축도길 23-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표(방축도 기점) — 종주 코스는 서쪽 말도(126.3236, 35.8575)까지",
+    "category": [
+     "섬",
+     "해상 인도교",
+     "해안 절경",
+     "물가",
+     "트레킹",
+     "등대"
+    ],
+    "main_attraction": "방축도~광대도~명도~보농도~말도 다섯 섬을 해상 인도교 4개로 잇는 8.64km 해상 트레일, 독립문바위·말도 습곡(천연기념물)·말도등대",
+    "best_season": [
+     "4월 중순~5월",
+     "10월 중순~11월"
+    ],
+    "season_detail": "2026년 8월 8일 임시 개통 후 폭염 속 온열질환자 12명 발생(출처 기사). 10월 말~11월 2일 개통 기념 행사로 정식 개통. 봄·가을 추천은 이 점에 근거한 판단. 광대도 동백은 겨울~이른 봄",
+    "other_seasons": "겨울~이른 봄 광대도 동백, 여름~가을 꽃무릇·나리꽃(출처 기사). 한여름은 그늘·급수 부족",
+    "terrain_context": "고군산군도 외곽 섬들. 해발 100m 안팎 섬 산 5개를 오르내리며 광대도 500여 계단 등 급경사, 완주 4~5시간 이상(중상급)",
+    "nearby_relationship": "장자도 선착장에서 여객선. 새만금방조제~신시도~선유도~장자도 라이딩 코스와 연계",
+    "cycling_use": "새만금·선유도·장자도 라이딩 후 자전거를 장자도에 두고 배로 들어가 걷는 하루 일정 후보. 섬잇길은 계단·데크 위주 도보길이라 자전거 불가로 보고 계획(공식 통행 규정은 미확인). 장자도 주차비 종일 1만 7천원(기사)",
+    "visual_value": "높음—바다 위 출렁다리·독립문바위·해안 습곡 절벽",
+    "story_value": "높음—국내 첫 섬과 섬을 잇는 해상 트레일, 2026년 개통",
+    "route_checks_required": [
+     "여객선 예약(주말 조기 매진)·배편 시간",
+     "장자도 자전거 보관 장소",
+     "명도 전망대 화장실·자판기 없음(기사)",
+     "물·그늘",
+     "섬잇길 자전거 통행 규정(미확인)"
+    ],
+    "access_info": {
+     "hours": "여객선 운항 시간에 따름(미확인)",
+     "fee": "여객선 요금 미확인",
+     "bicycle_access": "미확인 — 계단 구간 많음"
+    },
+    "source_url": "https://m.ohmynews.com/NWS_Web/Mobile/amp.aspx?CNTN_CD=A0003263408",
+    "source_summary": "오마이뉴스(2026-09-03) — 임시 개통한 고군산섬잇길 탐방기, 급경사·계단·폭염 안전 주의와 편의시설 부족 지적",
+    "official_source_urls": [
+     "https://www.wikitree.co.kr/articles/1171050",
+     "https://www.twig24.com/news/2026/10/15/20261015022001"
+    ],
+    "user_note": "",
+    "added_on": "2026-12-08",
+    "review_state": "unverified",
+    "verification_status": "Claude 자동 조사 — 사용자 검증 전",
+    "queue_issue": 5,
+    "photos": [
+     {
+      "src": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/44e6aa5926.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/44e6aa5926_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/fa5afbb193.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/fa5afbb193_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/7738860595.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Gogunsan-Seomitgil-050/7738860595_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }

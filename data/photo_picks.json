@@ -155,5 +155,20 @@
   "TourAPI:c9760a62387d",
   "TourAPI:13e92c031980",
   "TourAPI:6fa958886e02"
+ ],
+ "KR-GB-Andong-Maengae-048": [
+  "TourAPI:73216a3ebbd9",
+  "TourAPI:075b7a4e532e",
+  "TourAPI:ead61e04f88e"
+ ],
+ "KR-JN-Wando-Geumdangdo-049": [
+  "TourAPI:307ec4dbee1c",
+  "TourAPI:f5738ec813c6",
+  "TourAPI:8f086bafa648"
+ ],
+ "KR-JB-Gunsan-Gogunsan-Seomitgil-050": [
+  "TourAPI:7ad4f8e4edf7",
+  "TourAPI:d437e5f5d3ab",
+  "TourAPI:53edec28718d"
  ]
 }
