@@ -42,9 +42,14 @@ COUNTRY = {"한국": "대한민국", "대한민국": "대한민국", "korea": "�
 
 
 def find_xlsx():
-    for f in os.listdir(ATLAS_DIR):
-        if f.endswith(".xlsx") and not f.startswith((".", "~$")):
-            return os.path.join(ATLAS_DIR, f)
+    """원본 엑셀을 찾는다. 구글드라이브 충돌 사본('… (1).xlsx' 등)이 생겨도 원본 이름을 먼저 고른다."""
+    import unicodedata
+    files = [f for f in os.listdir(ATLAS_DIR) if f.endswith(".xlsx") and not f.startswith((".", "~$"))]
+    main = [f for f in files if unicodedata.normalize("NFC", f) == "자전거_여행지_정리.xlsx"]
+    if len(files) > 1:
+        print(f"[주의] 엑셀이 {len(files)}개 있습니다(드라이브 충돌 사본일 수 있음): {', '.join(files)}", file=sys.stderr)
+    if main or files:
+        return os.path.join(ATLAS_DIR, (main or sorted(files, key=len))[0])
     sys.exit(f"{ATLAS_DIR} 에서 엑셀 파일을 찾지 못했습니다.")
 
 
