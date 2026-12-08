@@ -96,13 +96,50 @@ async function loadQueue() {
       ? issues.map((it) => {
         const { url, memo } = parseQueueBody(it.body);
         const when = new Date(it.created_at).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-        return `<li><a href="${esc(url || it.html_url)}" target="_blank" rel="noopener">${esc(url || it.title)}</a>
+        return `<li data-issue="${it.number}"><a href="${esc(url || it.html_url)}" target="_blank" rel="noopener">${esc(url || it.title)}</a>
           <div class="when">${esc(when)} · <a href="${esc(it.html_url)}" target="_blank" rel="noopener">#${it.number}</a></div>
-          ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}</li>`;
+          ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
+          ${it.comments ? '<div class="q-note" hidden></div>' : ''}
+          <div class="q-actions"><button type="button" class="link-btn danger" data-qdel>삭제</button></div></li>`;
       }).join('')
       : '<li class="status">대기 중인 링크가 없습니다.</li>';
+    issues.filter((it) => it.comments).forEach(showLatestNote);
   } catch (e) {
     list.innerHTML = `<li class="status err">${esc(ghErrorText(e))}</li>`;
+  }
+}
+
+// 밤 작업이 남긴 마지막 코멘트(처리 못 한 이유 등)를 대기 항목 아래에 보여 준다
+async function showLatestNote(it) {
+  try {
+    const cs = await gh(`/issues/${it.number}/comments?per_page=100`);
+    const last = cs[cs.length - 1];
+    const box = $(`#queueList li[data-issue="${it.number}"] .q-note`);
+    if (!last || !box) return;
+    const when = new Date(last.created_at).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    box.innerHTML = `<b>처리 메모 · ${esc(when)}</b>${esc(last.body)}`;
+    box.hidden = false;
+  } catch { /* 메모를 못 불러와도 목록은 그대로 */ }
+}
+
+// 대기 링크 삭제: 한 번 더 물어본 뒤 Issue 를 '처리 안 함'으로 닫는다 (밤 작업은 열린 것만 처리)
+function askDeleteQueue(li) {
+  const box = li.querySelector('.q-actions');
+  box.innerHTML = `<span class="q-ask">이 링크를 대기열에서 정말 삭제할까요?</span>
+    <button type="button" class="q-yes" data-qdel-yes>삭제</button>
+    <button type="button" class="q-no" data-qdel-no>취소</button>`;
+}
+async function deleteQueue(li) {
+  if (!hasToken()) { openPanel('settingsPanel'); setStatus($('#settingsStatus'), '먼저 GitHub 연결을 설정해 주세요.', 'err'); return; }
+  const n = li.dataset.issue;
+  const box = li.querySelector('.q-actions');
+  box.innerHTML = '<span class="status">삭제하는 중…</span>';
+  try {
+    await gh(`/issues/${n}/comments`, { method: 'POST', body: JSON.stringify({ body: '앱에서 대기열에서 삭제했습니다.' }) });
+    await gh(`/issues/${n}`, { method: 'PATCH', body: JSON.stringify({ state: 'closed', state_reason: 'not_planned' }) });
+    loadQueue();
+  } catch (e) {
+    box.innerHTML = `<span class="status err">${esc(ghErrorText(e))}</span> <button type="button" class="link-btn danger" data-qdel>다시 시도</button>`;
   }
 }
 
@@ -242,6 +279,12 @@ function bindAdmin() {
     if (p.hidden) { openPanel('addPanel'); loadQueue(); setTimeout(() => $('#addUrl').focus(), 50); } else p.hidden = true;
   });
   $('#addForm').addEventListener('submit', submitLink);
+  $('#queueList').addEventListener('click', (e) => {
+    const li = e.target.closest('li[data-issue]'); if (!li) return;
+    if (e.target.closest('[data-qdel]')) askDeleteQueue(li);
+    else if (e.target.closest('[data-qdel-yes]')) deleteQueue(li);
+    else if (e.target.closest('[data-qdel-no]')) li.querySelector('.q-actions').innerHTML = '<button type="button" class="link-btn danger" data-qdel>삭제</button>';
+  });
   $('#btnSettings').addEventListener('click', () => {
     const c = ghConf();
     $('#ghRepo').value = c.repo || '';

@@ -280,3 +280,9 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .rec-tag { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 999px; background: var(--surface); color: var(--muted); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .rec-tag.now { color: var(--accent); }
 .rec-tag.soon { color: var(--warn); }
+.queue .q-note { margin-top: 6px; padding: 8px 10px; border-radius: 10px; background: var(--warn-soft); color: var(--text); font-size: 13px; white-space: pre-wrap; }
+.queue .q-note b { display: block; color: var(--warn); font-size: 12px; margin-bottom: 2px; }
+.queue .q-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; margin-top: 4px; min-height: 28px; }
+.queue .q-ask { flex: 1 1 100%; text-align: right; font-weight: 600; color: var(--warn); }
+.queue .q-yes { border: 0; border-radius: 9px; padding: 6px 14px; font-weight: 700; font-size: 13px; background: var(--warn); color: var(--surface); }
+.queue .q-no { border: 1px solid var(--line); border-radius: 9px; padding: 6px 14px; font-size: 13px; background: transparent; color: var(--text); }

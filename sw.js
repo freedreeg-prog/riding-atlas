@@ -1,5 +1,5 @@
 /* 서비스워커: 앱 셸은 캐시 우선, 데이터는 네트워크 우선, 지도 타일은 캐시 후 갱신 */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const TILES = 'tiles';

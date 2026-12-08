@@ -69,7 +69,11 @@ def cmd_list():
     out = []
     for it in issues:
         url, memo = parse_body(it.get("body"))
-        out.append({"issue": it["number"], "url": url, "memo": memo, "created_at": it["created_at"], "title": it["title"]})
+        item = {"issue": it["number"], "url": url, "memo": memo, "created_at": it["created_at"], "title": it["title"]}
+        if it.get("comments"):
+            # 밤 작업이 남긴 질문에 사용자가 단 답(장소명·지역 등)도 함께 본다
+            item["comments"] = [{"at": c["created_at"], "body": c["body"]} for c in gh(f"/issues/{it['number']}/comments?per_page=100")]
+        out.append(item)
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
