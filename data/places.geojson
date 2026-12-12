@@ -3823,6 +3823,88 @@
     "review_state": "unverified",
     "queue_issue": 8
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Yeosu-Yongwolsa-052",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.7897409,
+     34.7036628
+    ]
+   },
+   "properties": {
+    "name": "여수 용월사",
+    "short_name": "용월사",
+    "aliases": [
+     "용월사",
+     "바다 위 사찰"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "여수시",
+    "locality": "돌산읍",
+    "address": "전남광주통합특별시(옛 전라남도) 여수시 돌산읍 월전길 129-60",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 진입로(비포장 구간)·주차 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "해안 절벽",
+     "일출",
+     "전망",
+     "역사문화"
+    ],
+    "main_attraction": "20m 넘는 해안 절벽 위에 선 '바다 위 사찰'. 남해를 향한 해수관음상과 108계단 아래 용왕전.",
+    "best_season": [
+     "1월 1일 전후",
+     "사계절"
+    ],
+    "season_detail": "향일암·무슬목과 함께 여수 3대 일출 명소로 꼽히고 월출 명소로도 알려짐(한국관광공사). 계절 꽃·단풍 시기 정보는 미확인.",
+    "other_seasons": "연중 바다 조망. 저녁 월출 풍경.",
+    "terrain_context": "돌산도 서남쪽 해안 산자락, 절벽 위 경내. 범종각에서 108계단으로 바다 쪽 용왕전까지 내려감.",
+    "nearby_relationship": "돌산대교에서 차로 약 10분. 돌산도 해안 도로(향일암·무슬목 방향)와 연계 가능.",
+    "cycling_use": "돌산도 일주 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인 — 경내는 계단이 많아 주차장 쪽에 거치하는 것이 현실적.",
+    "visual_value": "높음—절벽 위 사찰과 탁 트인 남해 수평선",
+    "story_value": "중간—성덕대왕신종을 본떠 만든 범종, 해수관음상, 일출·월출 명소",
+    "operating_info": "06:00~18:00, 연중무휴, 입장료 무료(후기 기준), 주차 가능(무료 여부 미확인), 문의 061-644-2790",
+    "route_checks_required": [
+     "입구 비포장 진입로 노면",
+     "자전거 거치 가능 여부",
+     "돌산도 도로 교통량·경사",
+     "보급·화장실",
+     "일출 시각과 개방 시간(06시) 차이"
+    ],
+    "source_url": "https://www.instagram.com/p/Dg0ATyaEpzK/",
+    "source_summary": "여행사진 계정 게시물 — '사진 속 장소: 전라남도 여수 용월사'",
+    "official_source_urls": [
+     "http://www.yongwolsa.org"
+    ],
+    "verification_status": "주소·좌표·운영시간은 한국관광공사 TourAPI 기준. 자전거 관련 정보 미확인.",
+    "added_on": "2026-12-12",
+    "review_state": "unverified",
+    "queue_issue": 9,
+    "official_source_note": "한국관광공사 TourAPI contentId 2742175",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Yeosu-Yongwolsa-052/92d5b4191f.jpg",
+      "thumb": "photos/KR-JN-Yeosu-Yongwolsa-052/92d5b4191f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeosu-Yongwolsa-052/fddd7cfc6d.jpg",
+      "thumb": "photos/KR-JN-Yeosu-Yongwolsa-052/fddd7cfc6d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeosu-Yongwolsa-052/4915430b59.jpg",
+      "thumb": "photos/KR-JN-Yeosu-Yongwolsa-052/4915430b59_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
