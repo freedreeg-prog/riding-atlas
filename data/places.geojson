@@ -3905,6 +3905,90 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Chilgok-Supchewon-053",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4656,
+     36.0638
+    ]
+   },
+   "properties": {
+    "name": "국립칠곡숲체원",
+    "short_name": "칠곡숲체원",
+    "aliases": [
+     "칠곡숲체원",
+     "다누리 길"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "칠곡군",
+    "locality": "석적읍",
+    "address": "경상북도 칠곡군 석적읍 유학로 532",
+    "coordinate_status": "OpenStreetMap 시설 영역(성곡리) 중심 좌표 — 정문·주차장 위치 재확인 필요",
+    "category": [
+     "숲·휴양림",
+     "저수지 산책로",
+     "숙박"
+    ],
+    "main_attraction": "유학산 자락 저수지를 따라 턱 없는 무장애 데크로드(다누리 길)를 걷는 산림교육센터, 숙박·식사가 저렴함",
+    "best_season": [
+     "4월 중순~5월 하순",
+     "10월 하순~11월 중순"
+    ],
+    "season_detail": "숲·저수지 산책지라 특정 개화 시기는 없음. 신록·단풍철 추천은 일반적인 산지 기준이며 현지 시기는 미확인",
+    "other_seasons": "겨울(12~3월) 비수기 주중 숙박 요금이 낮음(출처 게시물 기준 58,000원부터)",
+    "terrain_context": "유학산 남서쪽 자락의 계곡형 저수지 주변, 진입로는 오르막",
+    "nearby_relationship": "석적읍·낙동강 국토종주 자전거길 생활권, 차로 약 30분 거리 가산수피아(출처 게시물 기준)",
+    "cycling_use": "낙동강 자전거길(칠곡·구미 구간)에서 들르는 숙박·휴식 거점 후보. 시설 안 자전거 진입·보관 가능 여부 미확인",
+    "visual_value": "보통—저수지 데크로드와 숲 풍경",
+    "story_value": "보통—저렴한 국립 숙박·식사, 무장애 숲길",
+    "route_checks_required": [
+     "낙동강 자전거길에서의 진입로·경사",
+     "시설 내 자전거 진입·보관 가능 여부(미확인)",
+     "숙박 예약(숲e랑)",
+     "식사 운영 여부",
+     "겨울철 입장료 면제 여부(미확인)",
+     "휴무일(매월 첫째 월요일)"
+    ],
+    "operating_info": "당일 방문 09:00~18:00, 숙박 입실 15시·퇴실 11시, 매월 첫째 월요일 휴무. 입장료 어른 1,000원·청소년 600원·노인·어린이 300원(공식 확인 필요). 문의 054-977-8773",
+    "source_url": "https://www.threads.com/share/BAZx5JQ3Vh",
+    "source_summary": "1박 5만 원대·식사 8천 원인 국립칠곡숲체원 소개 스레드 — 무장애 저수지 데크로드, 12~3월 입장료 무료, 가산수피아 연계",
+    "official_source_urls": [
+     "https://www.sooperang.go.kr"
+    ],
+    "additional_source_urls": [
+     "https://www.ktriptips.com/kor/tourspot/2554029",
+     "https://www.openstreetmap.org/way/1190740374"
+    ],
+    "verification_status": "장소·주소·좌표 확인, 운영 정보는 제3자 안내 기준, 자전거 관련 미확인",
+    "added_on": "2026-12-14",
+    "review_state": "unverified",
+    "queue_issue": 10,
+    "photos": [
+     {
+      "src": "photos/KR-GB-Chilgok-Supchewon-053/f113e6f4ca.jpg",
+      "thumb": "photos/KR-GB-Chilgok-Supchewon-053/f113e6f4ca_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Chilgok-Supchewon-053/1ed930f947.jpg",
+      "thumb": "photos/KR-GB-Chilgok-Supchewon-053/1ed930f947_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Chilgok-Supchewon-053/b645b05d18.jpg",
+      "thumb": "photos/KR-GB-Chilgok-Supchewon-053/b645b05d18_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }

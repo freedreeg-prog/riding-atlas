@@ -15351,5 +15351,318 @@
     "src": "tourapi"
    }
   ]
+ },
+ "KR-GB-Chilgok-Supchewon-053": {
+  "name": "국립칠곡숲체원",
+  "items": [
+   {
+    "title": "TourAPI:87140a53b12e",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/85/3503985_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/85/3503985_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:b25267e189a0",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/86/3503986_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/86/3503986_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:6bd58ac8e151",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/87/3503987_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/87/3503987_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:b874313fdafa",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/81/3503981_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/81/3503981_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:1c1ac003ce83",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/80/3503980_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/80/3503980_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:219f5df00049",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/83/3503983_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/83/3503983_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:3871d4b84eb9",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/84/3503984_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/84/3503984_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "국립칠곡숲체원",
+    "how": "관광정보:칠곡숲체원",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:8bce90023660",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/97/3409597_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/97/3409597_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:cf831c8bca2e",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/98/3409598_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/98/3409598_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:88af4ea40c69",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/99/3409599_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/99/3409599_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:c66cffd6c31d",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/00/3409600_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/00/3409600_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:120021e9850f",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/01/3409601_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/01/3409601_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:3d250b2a80c7",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/02/3409602_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/02/3409602_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "유학지 수변공원",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:435c4a1080b2",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/78/4108378_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/78/4108378_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:c198bd170d9e",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/80/4108380_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/80/4108380_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:d7d98be98940",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/81/4108381_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/81/4108381_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:272a3313691b",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/82/4108382_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/82/4108382_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:be94651af06c",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/83/4108383_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/83/4108383_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:dc1ed950302c",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/79/4108379_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/79/4108379_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "엠비언트",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:83468f38acd5",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/28/3553328_image2_1.JPG",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/28/3553328_image2_1.JPG",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제1유형(출처표시)",
+    "desc": "도봉사",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:b670ed86d99a",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/30/3553330_image2_1.JPG",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/30/3553330_image2_1.JPG",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제1유형(출처표시)",
+    "desc": "도봉사",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:bbd65e7e8ca5",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/31/3553331_image2_1.JPG",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/31/3553331_image2_1.JPG",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제1유형(출처표시)",
+    "desc": "도봉사",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:5d21d5834d49",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/32/3553332_image2_1.JPG",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/32/3553332_image2_1.JPG",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제1유형(출처표시)",
+    "desc": "도봉사",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:de4a8ed0b8e7",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/29/3553329_image2_1.JPG",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/29/3553329_image2_1.JPG",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제1유형(출처표시)",
+    "desc": "도봉사",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:35302fcda944",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/07/2726907_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/07/2726907_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "가산글램핑",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:550e6dbf684f",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/09/2726909_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/09/2726909_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "가산글램핑",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:82646d002b86",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/10/2726910_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/10/2726910_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "가산글램핑",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   },
+   {
+    "title": "TourAPI:b2629acb2446",
+    "thumb": "https://tong.visitkorea.or.kr/cms/resource/08/2726908_image2_1.jpg",
+    "url": "https://tong.visitkorea.or.kr/cms/resource/08/2726908_image2_1.jpg",
+    "page": null,
+    "artist": "한국관광공사",
+    "license": "공공누리 제3유형(출처표시·변경금지)",
+    "desc": "가산글램핑",
+    "how": "관광정보:주변 3km",
+    "src": "tourapi"
+   }
+  ]
  }
 }
