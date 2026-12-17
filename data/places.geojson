@@ -3881,7 +3881,7 @@
     ],
     "verification_status": "주소·좌표·운영시간은 한국관광공사 TourAPI 기준. 자전거 관련 정보 미확인.",
     "added_on": "2026-12-12",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 9,
     "official_source_note": "한국관광공사 TourAPI contentId 2742175",
     "photos": [
@@ -3903,7 +3903,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-17"
    }
   },
   {
