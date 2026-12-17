@@ -3967,7 +3967,7 @@
     ],
     "verification_status": "장소·주소·좌표 확인, 운영 정보는 제3자 안내 기준, 자전거 관련 미확인",
     "added_on": "2026-12-14",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 10,
     "photos": [
      {
@@ -3988,7 +3988,8 @@
       "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-17"
    }
   },
   {
