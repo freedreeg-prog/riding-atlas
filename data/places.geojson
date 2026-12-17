@@ -3820,8 +3820,9 @@
     ],
     "user_note": "",
     "added_on": "2026-12-08",
-    "review_state": "unverified",
-    "queue_issue": 8
+    "review_state": "verified",
+    "queue_issue": 8,
+    "verified_on": "2026-12-17"
    }
   },
   {
