@@ -3989,6 +3989,90 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Suncheon-Ssanghyangsu-054",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2899068,
+     34.9813437
+    ]
+   },
+   "properties": {
+    "name": "순천 송광사 천자암 쌍향수(곱향나무)",
+    "short_name": "천자암 쌍향수",
+    "aliases": [
+     "송광사 천자암 쌍향수",
+     "천자암 곱향나무",
+     "천연기념물 제88호"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "순천시",
+    "locality": "송광면 이읍리",
+    "address": "전라남도 순천시 송광면 천자암길 105 (천자암)",
+    "coordinate_status": "OSM '천자암' 위치 기준 좌표 — 쌍향수는 암자 뒤뜰, 진입로·주차장 위치 재확인 필요",
+    "category": [
+     "노거수",
+     "천연기념물",
+     "사찰",
+     "역사문화",
+     "업힐"
+    ],
+    "main_attraction": "조계산 송광사 산내 암자 중 가장 높은 천자암 뒤뜰에 나란히 선 약 800년 된 곱향나무 두 그루(천연기념물, 1962년 지정)",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "상록 향나무라 계절 영향이 적다. 조계산 단풍철(11월) 풍경은 미확인",
+    "other_seasons": "사계절 같은 모습의 노거수",
+    "terrain_context": "조계산 중턱 암자. 송광면 상이읍마을에서 약 1.5km 비탈진 임도를 올라 주차장에 닿는다는 여행 기사 기준 — 경사·포장 상태 미확인",
+    "nearby_relationship": "송광사, 조계산 굴목이재(선암사로 넘어가는 등산로)",
+    "cycling_use": "송광사 일대 라이딩의 업힐 목적지 후보. 임도 자전거 진입·보관 가능 여부 미확인",
+    "visual_value": "높음—꼬인 줄기의 쌍둥이 고목",
+    "story_value": "높음—고려 보조국사·담당국사 지팡이 전설, 약 800년 수령",
+    "route_checks_required": [
+     "상이읍마을~천자암 임도 경사·포장",
+     "자전거 진입 허용 여부",
+     "주차장·보관",
+     "보급",
+     "화장실",
+     "암자 관람 예절·개방 시간(미확인)"
+    ],
+    "source_url": "https://www.instagram.com/p/DgRJIHnkR9H/",
+    "source_summary": "인스타그램 게시물: 순천 가볼만한 곳 — 송광사 천자암 쌍향수, 800년 된 천연기념물 향나무 (위치 태그 '송광사 천자암 쌍향수')",
+    "official_source_urls": [
+     "https://encykorea.aks.ac.kr/Article/E0030694"
+    ],
+    "additional_source_urls": [
+     "https://sports.khan.co.kr/article/201203010305283"
+    ],
+    "verification_status": "주소·지정 연도는 확인, 좌표는 OSM 암자 위치, 높이(12~12.5m)는 자료마다 다름",
+    "added_on": "2026-12-17",
+    "review_state": "unverified",
+    "queue_issue": 12,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Suncheon-Ssanghyangsu-054/67fcc01101.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Ssanghyangsu-054/67fcc01101_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Suncheon-Ssanghyangsu-054/7c0d31f538.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Ssanghyangsu-054/7c0d31f538_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Suncheon-Ssanghyangsu-054/eb9fa4a4db.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Ssanghyangsu-054/eb9fa4a4db_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
