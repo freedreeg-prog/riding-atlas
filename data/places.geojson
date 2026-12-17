@@ -4050,7 +4050,7 @@
     ],
     "verification_status": "주소·지정 연도는 확인, 좌표는 OSM 암자 위치, 높이(12~12.5m)는 자료마다 다름",
     "added_on": "2026-12-17",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 12,
     "photos": [
      {
@@ -4071,7 +4071,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-17"
    }
   }
  ]
