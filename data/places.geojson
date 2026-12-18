@@ -4077,6 +4077,95 @@
     ],
     "verified_on": "2026-12-17"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gurye-Saseongam-055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4808457,
+     35.1801671
+    ]
+   },
+   "properties": {
+    "name": "구례 오산 사성암",
+    "short_name": "사성암",
+    "aliases": [
+     "오산 사성암",
+     "구례 사성암",
+     "사성암 운해",
+     "명승 제111호"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "구례군",
+    "locality": "문척면 죽마리",
+    "address": "전라남도 구례군 문척면 사성암길 303",
+    "coordinate_status": "OSM '사성암' 위치 기준 좌표(관광정보 좌표와 일치) — 자전거 보관 위치·진입로 재확인 필요",
+    "category": [
+     "전망대",
+     "운해 조망",
+     "사찰",
+     "역사문화",
+     "업힐"
+    ],
+    "main_attraction": "오산(해발 약 530m) 꼭대기 절벽에 붙은 암자에서 섬진강과 구례 들판, 지리산 능선을 내려다보는 전망과 아침 운해",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "연중 개방. 운해가 잘 끼는 시기·시간대를 밝힌 공식 자료는 찾지 못해 미확인. 링크의 운해 영상은 2026년 12월 초 게시물(촬영일 미확인)",
+    "other_seasons": "약 1km 거리에 구례 섬진강 벚꽃길이 있어 봄 벚꽃철과 연계 가능(당해 개화 시기 확인 필요)",
+    "terrain_context": "섬진강변에서 오산 정상부로 오르는 사성암길(OSM 기준 아스팔트 포장). 업힐 거리·경사도는 미확인",
+    "nearby_relationship": "섬진강 자전거길 사성암 인증센터(직선 약 1km), 구례 섬진강 벚꽃길, 섬진강 대나무숲길",
+    "cycling_use": "섬진강 자전거길 사성암 인증센터에서 이어 붙이는 업힐 목적지 후보. 사성암길의 자전거 통행·보관 가능 여부와 주말 차량 통제가 자전거에도 적용되는지는 미확인. 산 아래 주차장에서 마을버스로도 오를 수 있음",
+    "visual_value": "높음—절벽 암자와 섬진강·지리산 조망, 운해",
+    "story_value": "높음—원효·의상·도선·진각 네 고승이 수도했다고 전하는 암자, 2014년 명승 제111호 지정",
+    "route_checks_required": [
+     "사성암길 자전거 통행 가능 여부",
+     "주말 차량 통제의 자전거 적용 여부",
+     "업힐 거리·경사도",
+     "내리막 안전(마을버스 교행)",
+     "자전거 보관",
+     "보급",
+     "마을버스 시간·요금",
+     "입장료(미확인)",
+     "운해 발생 시기·시간대"
+    ],
+    "source_url": "https://www.instagram.com/reel/Dgg4Ve1SyW8/",
+    "source_summary": "인스타그램 릴스(gurye_holic): 구례 사성암의 아침 운해",
+    "official_source_urls": [
+     "https://dh.aks.ac.kr/~heritage/wiki/index.php/%EA%B5%AC%EB%A1%80_%EC%98%A4%EC%82%B0_%EC%82%AC%EC%84%B1%EC%95%94_%EC%9D%BC%EC%9B%90"
+    ],
+    "additional_source_urls": [
+     "https://info.koreacharts.com/tour/126637/contents.html",
+     "https://www.ktriptips.com/kor/tourspot/126637"
+    ],
+    "verification_status": "주소·좌표·명승 지정은 확인. 연중무휴·상시 개방, 자가용은 평일만 가능하고 주말은 장애인·관계자 외 통제라는 안내는 한국관광공사 정보를 옮긴 사이트 기준(구례군 공식 페이지는 접속 실패). 마을버스 왕복 성인 3,400원·하행 막차 17:30은 여행 기사 기준으로 변동 가능. 관람 시간은 09:00~18:00로 적은 자료도 있음",
+    "added_on": "2026-12-18",
+    "review_state": "unverified",
+    "queue_issue": 13,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Gurye-Saseongam-055/5d633e9a85.jpg",
+      "thumb": "photos/KR-JN-Gurye-Saseongam-055/5d633e9a85_t.jpg",
+      "credit": "한국관광공사 · 박용운 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gurye-Saseongam-055/114b736698.jpg",
+      "thumb": "photos/KR-JN-Gurye-Saseongam-055/114b736698_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gurye-Saseongam-055/8c8defe353.jpg",
+      "thumb": "photos/KR-JN-Gurye-Saseongam-055/8c8defe353_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
