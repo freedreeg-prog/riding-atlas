@@ -4337,6 +4337,5617 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Gyeongju-Daereungwon-058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.2128,
+     35.8382
+    ]
+   },
+   "properties": {
+    "name": "경주 대릉원",
+    "short_name": "대릉원",
+    "aliases": [
+     "경주 대릉원 · 월정교 · 유네스코 양동마을",
+     "대릉원",
+     "월정교",
+     "양동마을",
+     "서악동고분군"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "경주시",
+    "address": "경상북도 경주시 황남동",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "역사 유적",
+     "한옥 마을",
+     "야경"
+    ],
+    "main_attraction": "신라 왕릉이 모인 고분 공원. 월정교와 양동마을을 함께 묶는 경주 역사 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 금빛 잔디 & 새벽 안개 / 일몰 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 월정교, 유네스코 양동마을",
+    "cycling_use": "시내 고분·월정교 구간을 잇는 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 1번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0a351ed2-6545-434c-9a93-2b3b24d3f9ff"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=yYMhs4GIxOQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 - 정문 09:00~22:00 (입장 마감 21:30) - 후문·천마총 09:00~21:30 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Gyeongju-Daereungwon-058/639342060f.jpg",
+      "thumb": "photos/KR-GB-Gyeongju-Daereungwon-058/639342060f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Gyeongju-Daereungwon-058/d671e1b81e.jpg",
+      "thumb": "photos/KR-GB-Gyeongju-Daereungwon-058/d671e1b81e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Gyeongju-Daereungwon-058/d0302a1fe1.jpg",
+      "thumb": "photos/KR-GB-Gyeongju-Daereungwon-058/d0302a1fe1_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Yangsan-Tongdosa-059",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0647184,
+     35.4882502
+    ]
+   },
+   "properties": {
+    "name": "양산 통도사",
+    "short_name": "통도사",
+    "aliases": [
+     "양산 통도사(무풍한송로·서운암) · 울주 외고산 옹기마을",
+     "통도사",
+     "서운암",
+     "무풍한송로",
+     "외고산옹기마을"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "양산시",
+    "address": "경상남도 양산시 하북면 통도사로 108",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "전통 문화",
+     "숲길"
+    ],
+    "main_attraction": "소나무 숲길 무풍한송로와 서운암 장독대가 있는 큰 사찰",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 상록 소나무숲 & 새벽 예불 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 울주 외고산 옹기마을",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 2번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=7a1a6cd1-d3bf-4fd6-8ad7-f664f38d953c"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ilFOMSG6YhA"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 06:30~17:30 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Yangsan-Tongdosa-059/8ec049093a.jpg",
+      "thumb": "photos/KR-GN-Yangsan-Tongdosa-059/8ec049093a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Yangsan-Tongdosa-059/6bca41b744.jpg",
+      "thumb": "photos/KR-GN-Yangsan-Tongdosa-059/6bca41b744_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Yangsan-Tongdosa-059/8050cf92a4.jpg",
+      "thumb": "photos/KR-GN-Yangsan-Tongdosa-059/8050cf92a4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Namhae-Boriam-060",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9827355,
+     34.7518466
+    ]
+   },
+   "properties": {
+    "name": "남해 금산 보리암",
+    "short_name": "금산 보리암",
+    "aliases": [
+     "남해 금산 보리암 · 금산산장",
+     "금산 보리암",
+     "보리암",
+     "금산산장"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "남해군",
+    "address": "경상남도 남해군 상주면 보리암로 665",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "바다 전망",
+     "일출",
+     "운해"
+    ],
+    "main_attraction": "금산 절벽 위 사찰에서 내려다보는 한려해상 섬 풍경과 일출",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울~봄 새벽 운해 및 일출 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 금산산장",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 3번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=92c3f146-90b5-4684-99f8-5f5d2c0cee1f"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ByoNmZG_nN8"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 03:30~20:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Namhae-Boriam-060/b905eaa475.jpg",
+      "thumb": "photos/KR-GN-Namhae-Boriam-060/b905eaa475_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Boriam-060/b9fb70d38d.jpg",
+      "thumb": "photos/KR-GN-Namhae-Boriam-060/b9fb70d38d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Boriam-060/ea5f3f3067.jpg",
+      "thumb": "photos/KR-GN-Namhae-Boriam-060/ea5f3f3067_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Hadong-Samseonggung-061",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.704,
+     35.239
+    ]
+   },
+   "properties": {
+    "name": "하동 삼성궁",
+    "short_name": "삼성궁",
+    "aliases": [
+     "하동 지리산 삼성궁 · 정금차밭 · 섬진강 평사리",
+     "삼성궁",
+     "정금차밭",
+     "최참판댁",
+     "평사리",
+     "쌍계사"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "하동군",
+    "address": "경상남도 하동군 청암면 삼성궁길 13",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "전통 문화",
+     "돌담",
+     "산속 호수"
+    ],
+    "main_attraction": "지리산 자락의 돌탑과 돌담, 연못이 이어지는 공간",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 설경·상록 차밭 & 봄·가을 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 정금차밭, 섬진강 평사리",
+    "cycling_use": "평사리·섬진강변 평지 구간과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 4번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8fa5ea22-82a6-4041-a21e-af0b358820a6"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=toP2pp68ypM"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 08:30~16:40 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Hadong-Samseonggung-061/08984b60ad.jpg",
+      "thumb": "photos/KR-GN-Hadong-Samseonggung-061/08984b60ad_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Hadong-Samseonggung-061/279b019ab0.jpg",
+      "thumb": "photos/KR-GN-Hadong-Samseonggung-061/279b019ab0_t.jpg",
+      "credit": "한국관광공사 · 허칠구 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Hadong-Samseonggung-061/36802787e0.jpg",
+      "thumb": "photos/KR-GN-Hadong-Samseonggung-061/36802787e0_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Changnyeong-Upo-062",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.414,
+     35.5518
+    ]
+   },
+   "properties": {
+    "name": "창녕 우포늪",
+    "short_name": "우포늪",
+    "aliases": [
+     "창녕 우포늪 생태자전거길 · 목선 물안개",
+     "우포늪",
+     "창녕 우포늪"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "창녕군",
+    "address": "경상남도 창녕군 유어면 우포늪길 220",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "생태 호수",
+     "갈대",
+     "일출"
+    ],
+    "main_attraction": "새벽 물안개와 겨울 철새, 왕버들을 볼 수 있는 자연 늪",
+    "best_season": [
+     "11월~2월"
+    ],
+    "season_detail": "목록 기재: 늦가을~한겨울 새벽 일출 전후 (물안개·철새) (공식 자료와 대조 전)",
+    "cycling_use": "우포늪 생태 자전거길(목록에는 약 9km 평지로 기재). 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 5번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EC%B0%BD%EB%85%95%20%EC%9A%B0%ED%8F%AC%EB%8A%AA"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=90KI2vKVlwE"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Changnyeong-Upo-062/1080156102.jpg",
+      "thumb": "photos/KR-GN-Changnyeong-Upo-062/1080156102_t.jpg",
+      "credit": "한국관광공사 · 전용숙 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Changnyeong-Upo-062/93aeafedbc.jpg",
+      "thumb": "photos/KR-GN-Changnyeong-Upo-062/93aeafedbc_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 강승훈 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Changnyeong-Upo-062/75dac81829.jpg",
+      "thumb": "photos/KR-GN-Changnyeong-Upo-062/75dac81829_t.jpg",
+      "credit": "한국관광공사 · 우승민 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Gijang-Ahopsan-063",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1715295,
+     35.2870997
+    ]
+   },
+   "properties": {
+    "name": "부산 기장 아홉산숲",
+    "short_name": "기장 아홉산숲",
+    "aliases": [
+     "부산 기장 아홉산숲 · 오랑대 용왕단 · 해동용궁사",
+     "아홉산숲",
+     "오랑대",
+     "용왕단",
+     "해동용궁사"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "기장군",
+    "address": "부산광역시 기장군 철마면 미동길 37-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "대나무 숲길",
+     "해안 연계",
+     "일출"
+    ],
+    "main_attraction": "오래 보존된 맹종죽 대나무숲. 오랑대·해동용궁사 해안과 함께 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 새벽 일출 파도 & 상록 맹종죽숲 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 오랑대 용왕단, 해동용궁사",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 6번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=833d4a7b-e9ef-4b2a-bfab-4e376620b458"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=jVEGN0fIv-M"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~18:00 (입장마감 17:00)※ 사전 예약 필수 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-BS-Gijang-Ahopsan-063/565917c69b.jpg",
+      "thumb": "photos/KR-BS-Gijang-Ahopsan-063/565917c69b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Gijang-Ahopsan-063/daca63af7a.jpg",
+      "thumb": "photos/KR-BS-Gijang-Ahopsan-063/daca63af7a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Gijang-Ahopsan-063/215e4511e6.jpg",
+      "thumb": "photos/KR-BS-Gijang-Ahopsan-063/215e4511e6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Tongyeong-Seopirang-064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4203,
+     34.8444
+    ]
+   },
+   "properties": {
+    "name": "통영 서피랑",
+    "short_name": "서피랑",
+    "aliases": [
+     "통영 서피랑 · 봉수골 책방골목 · 해저터널 · 강구안",
+     "서피랑",
+     "봉수골",
+     "통영해저터널",
+     "강구안",
+     "서호시장"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "통영시",
+    "address": "경상남도 통영시 서호동 6-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "항구 전망",
+     "벽화 마을",
+     "역사"
+    ],
+    "main_attraction": "강구안 항구를 내려다보는 언덕 마을과 해저터널·봉수골 골목 산책",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 맑은 바다 윤슬 & 봄 벚꽃 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 봉수골 책방골목, 해저터널, 강구안",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 7번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%ED%86%B5%EC%98%81%20%EC%84%9C%ED%94%BC%EB%9E%91"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=_hZhTWj_EBE"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Tongyeong-Seopirang-064/531d88aa25.jpg",
+      "thumb": "photos/KR-GN-Tongyeong-Seopirang-064/531d88aa25_t.jpg",
+      "credit": "한국관광공사 · 김효서 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Tongyeong-Seopirang-064/618b4bc9d2.jpg",
+      "thumb": "photos/KR-GN-Tongyeong-Seopirang-064/618b4bc9d2_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Tongyeong-Seopirang-064/48629a74cb.jpg",
+      "thumb": "photos/KR-GN-Tongyeong-Seopirang-064/48629a74cb_t.jpg",
+      "credit": "한국관광공사 · 김효서 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Geoje-Jisimdo-065",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7485068,
+     34.8179609
+    ]
+   },
+   "properties": {
+    "name": "거제 지심도",
+    "short_name": "지심도",
+    "aliases": [
+     "거제 지심도 동백터널 · 구조라성(샛바람소리길) · 장승포항",
+     "지심도",
+     "구조라성",
+     "샛바람소리길",
+     "장승포항"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "거제시",
+    "address": "경상남도 거제시 일운면 지심도길 31-2",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "동백꽃",
+     "섬",
+     "해안 절벽"
+    ],
+    "main_attraction": "동백 숲 터널과 해안 절벽을 걷는 섬. 배로 들어간다",
+    "best_season": [
+     "12월~3월"
+    ],
+    "season_detail": "목록 기재: 12월~3월 (겨울 동백꽃 개화기 & 쪽빛 바다) (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 구조라성(샛바람소리길), 장승포항",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "배편 시간·자전거 선적",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 8번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EA%B1%B0%EC%A0%9C%20%EC%A7%80%EC%8B%AC%EB%8F%84"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=SowmbuuF-B4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 노선별로 상이함 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Geoje-Jisimdo-065/0f1a13f3eb.jpg",
+      "thumb": "photos/KR-GN-Geoje-Jisimdo-065/0f1a13f3eb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geoje-Jisimdo-065/679f982927.jpg",
+      "thumb": "photos/KR-GN-Geoje-Jisimdo-065/679f982927_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Geoje-Jisimdo-065/f98a0c7890.jpg",
+      "thumb": "photos/KR-GN-Geoje-Jisimdo-065/f98a0c7890_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Pohang-Guryongpo-066",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.560455,
+     35.990621
+    ]
+   },
+   "properties": {
+    "name": "포항 구룡포 일본인 가옥거리",
+    "short_name": "구룡포 일본인 가옥거리",
+    "aliases": [
+     "포항 구룡포 일본인 가옥거리 · 철규분식 · 호미곶 해안둘레길",
+     "구룡포 일본인가옥거리",
+     "구룡포항",
+     "철규분식",
+     "호미곶"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "포항시",
+    "address": "경상북도 포항시 남구 구룡포읍 호미로 277",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "역사 거리",
+     "레트로 건축",
+     "항구"
+    ],
+    "main_attraction": "1920년대 목조 가옥 골목과 계단 위에서 보는 구룡포항",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 코발트빛 동해 바다 & 김 나는 노포 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 철규분식, 호미곶 해안둘레길",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 9번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EA%B5%AC%EB%A3%A1%ED%8F%AC%20%EC%9D%BC%EB%B3%B8%EC%9D%B8%20%EA%B0%80%EC%98%A5%EA%B1%B0%EB%A6%AC"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=4oLOKGGjjYo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Pohang-Guryongpo-066/ade653d91b.jpg",
+      "thumb": "photos/KR-GB-Pohang-Guryongpo-066/ade653d91b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Pohang-Guryongpo-066/6e1ee67561.jpg",
+      "thumb": "photos/KR-GB-Pohang-Guryongpo-066/6e1ee67561_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Pohang-Guryongpo-066/b7d0c34b92.jpg",
+      "thumb": "photos/KR-GB-Pohang-Guryongpo-066/b7d0c34b92_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Changwon-Jehwangsan-067",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6631795,
+     35.1488275
+    ]
+   },
+   "properties": {
+    "name": "창원 진해 제황산공원",
+    "short_name": "진해 제황산공원",
+    "aliases": [
+     "창원 진해 근대문화역사길(흑백다방·장옥거리) · 제황산 모노레일 · 마산 꼬부랑길",
+     "진해 근대문화역사길",
+     "흑백다방",
+     "제황산 모노레일",
+     "가고파 꼬부랑길",
+     "창동예술촌"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "창원시",
+    "address": "경상남도 창원시 진해구 중원동로 52 (제황산동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "전망",
+     "역사 거리",
+     "레트로 건축"
+    ],
+    "main_attraction": "모노레일로 오르는 진해 원도심·진해만 전망과 근대문화역사길",
+    "best_season": [
+     "12월~3월"
+    ],
+    "season_detail": "목록 기재: 겨울~초봄 (벚꽃 인파 빠진 한적한 레트로 원도심) (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 제황산 모노레일, 마산 꼬부랑길",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 10번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EC%A7%84%ED%95%B4%20%EC%A0%9C%ED%99%A9%EC%82%B0%EA%B3%B5%EC%9B%90"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=gtPoK25G6dQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Changwon-Jehwangsan-067/2c53734248.jpg",
+      "thumb": "photos/KR-GN-Changwon-Jehwangsan-067/2c53734248_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Changwon-Jehwangsan-067/182c96ecac.jpg",
+      "thumb": "photos/KR-GN-Changwon-Jehwangsan-067/182c96ecac_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-US-Donggu-Seuldo-068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.4312364,
+     35.4781868
+    ]
+   },
+   "properties": {
+    "name": "울산 슬도",
+    "short_name": "슬도",
+    "aliases": [
+     "울산 방어진항 적산가옥 · 성끝마을 · 슬도 · 대왕암 해송숲",
+     "방어진항",
+     "성끝마을",
+     "슬도",
+     "대왕암공원",
+     "울기등대"
+    ],
+    "country": "대한민국",
+    "region_1": "울산광역시",
+    "region_2": "동구",
+    "address": "울산광역시 동구 방어동 산5-3",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안",
+     "등대",
+     "일출"
+    ],
+    "main_attraction": "구멍 난 바위에 파도가 부딪히는 작은 섬. 성끝마을과 대왕암 해송숲까지 해안길로 이어진다",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 동해 윤슬 & 상록 해송숲 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 방어진항 적산가옥, 성끝마을, 대왕암 해송숲",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 11번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EC%9A%B8%EC%82%B0%20%EC%8A%AC%EB%8F%84"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=BoleAtge9i4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-US-Donggu-Seuldo-068/a5fef529a6.jpg",
+      "thumb": "photos/KR-US-Donggu-Seuldo-068/a5fef529a6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Donggu-Seuldo-068/34562a3a05.jpg",
+      "thumb": "photos/KR-US-Donggu-Seuldo-068/34562a3a05_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Donggu-Seuldo-068/03958951da.jpg",
+      "thumb": "photos/KR-US-Donggu-Seuldo-068/03958951da_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GN-Namhae-Darangyi-069",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8909557,
+     34.7280668
+    ]
+   },
+   "properties": {
+    "name": "남해 가천 다랭이마을",
+    "short_name": "가천 다랭이마을",
+    "aliases": [
+     "남해 가천 다랭이마을 바래길 · 미조항 상록수림 · 물건방조제 어부림",
+     "다랭이마을",
+     "가천 다랭이마을",
+     "미조항",
+     "물건방조제 어부림"
+    ],
+    "country": "대한민국",
+    "region_1": "경상남도",
+    "region_2": "남해군",
+    "address": "경상남도 남해군 남면 남면로 702",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안 마을",
+     "바다 전망",
+     "유채"
+    ],
+    "main_attraction": "바닷가 비탈에 층층이 쌓은 계단식 논과 바래길",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 초록 시금치·마늘 다랭이밭 & 봄 유채 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 미조항 상록수림, 물건방조제 어부림",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 12번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EB%82%A8%ED%95%B4%20%EB%8B%A4%EB%9E%AD%EC%9D%B4%EB%A7%88%EC%9D%84"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=I_Cu83-Lsvw"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 전화 문의 · 쉬는 날 전화 문의 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GN-Namhae-Darangyi-069/09f51c3e4a.jpg",
+      "thumb": "photos/KR-GN-Namhae-Darangyi-069/09f51c3e4a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Darangyi-069/f77548a985.jpg",
+      "thumb": "photos/KR-GN-Namhae-Darangyi-069/f77548a985_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GN-Namhae-Darangyi-069/645848e2a7.jpg",
+      "thumb": "photos/KR-GN-Namhae-Darangyi-069/645848e2a7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Andong-Hahoe-070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5283034,
+     36.550616
+    ]
+   },
+   "properties": {
+    "name": "안동 하회마을",
+    "short_name": "하회마을",
+    "aliases": [
+     "안동 하회마을 · 부용대 · 병산서원 · 만휴정",
+     "하회마을",
+     "부용대",
+     "병산서원",
+     "만휴정"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "안동시",
+    "address": "경상북도 안동시 풍천면 전서로 186-8",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "한옥 마을",
+     "강변 전망",
+     "역사 유적"
+    ],
+    "main_attraction": "낙동강이 감싸 도는 전통 마을과 부용대에서 보는 마을 전경",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울~봄 새벽 낙동강 물안개 & 가을 단풍 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 부용대, 병산서원, 만휴정",
+    "cycling_use": "낙동강 자전거길과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 49번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3e375cc0-c11e-45de-9651-e77d6b40891e"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=1CrSWI6B2Wo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [하절기(4월~9월)]- 09:00~18:00 (입장 마감 17:30)[동절기(10월~3월)]- 09:00~17:00 (입장 마감 16:30) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Andong-Hahoe-070/3c4cbcfdbf.jpg",
+      "thumb": "photos/KR-GB-Andong-Hahoe-070/3c4cbcfdbf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Andong-Hahoe-070/fbdf5b1d96.jpg",
+      "thumb": "photos/KR-GB-Andong-Hahoe-070/fbdf5b1d96_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Andong-Hahoe-070/986a373b32.jpg",
+      "thumb": "photos/KR-GB-Andong-Hahoe-070/986a373b32_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Hwasun-Unjusa-071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8804124,
+     34.9255515
+    ]
+   },
+   "properties": {
+    "name": "화순 운주사",
+    "short_name": "운주사",
+    "aliases": [
+     "화순 운주사(천불천탑·와불) · 화순적벽(물염정·동복호) · 세량지",
+     "운주사",
+     "화순적벽",
+     "물염적벽",
+     "물염정",
+     "세량지"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "화순군",
+    "address": "전라남도 화순군 도암면 천태로 91-44",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "역사 유적",
+     "호반 연계"
+    ],
+    "main_attraction": "골짜기에 흩어진 석탑·석불과 누운 와불",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 산벚꽃 물안개(세량지) & 가을·겨울 고요한 산사 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 화순적벽(물염정·동복호), 세량지",
+    "cycling_use": "화순적벽·동복호 호반 구간과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 50번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4ad3a6f2-496b-45d9-b1ba-de82795db82b"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ZL5cGqY0tBc"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [하계]- 07:00~19:00[동계]- 07:00~18:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Hwasun-Unjusa-071/9e78f160ec.jpg",
+      "thumb": "photos/KR-JN-Hwasun-Unjusa-071/9e78f160ec_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Hwasun-Unjusa-071/00560a1e9f.jpg",
+      "thumb": "photos/KR-JN-Hwasun-Unjusa-071/00560a1e9f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Hwasun-Unjusa-071/492ea00962.jpg",
+      "thumb": "photos/KR-JN-Hwasun-Unjusa-071/492ea00962_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Inje-Jajaknamu-072",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.1942815,
+     38.0092101
+    ]
+   },
+   "properties": {
+    "name": "인제 원대리 자작나무숲",
+    "short_name": "원대리 자작나무숲",
+    "aliases": [
+     "인제 원대리 속삭이는 자작나무숲 · 갑둔리 비밀의 정원",
+     "원대리 자작나무숲",
+     "속삭이는 자작나무숲",
+     "인제 비밀의정원",
+     "갑둔리 비밀의정원"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "인제군",
+    "address": "강원특별자치도 인제군 인제읍 자작나무숲길 760",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "숲길",
+     "설경",
+     "단풍"
+    ],
+    "main_attraction": "흰 줄기가 빽빽한 자작나무숲의 설경과 가을 풍경",
+    "best_season": [
+     "12월~2월",
+     "10월"
+    ],
+    "season_detail": "목록 기재: 12월~2월 설경·상고대 & 가을 황금 단풍 (월·화 휴무 확인) (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 갑둔리 비밀의 정원",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "휴무 요일·입산 통제",
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 51번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=bc23387a-1c9a-4a0a-86f6-ae779baae904"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=269IN6PcjvI"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [하절기(5월~10월)]- 운영시간 09:00~18:00- 입산 가능 09:00~15:00[동절기(11월~3월)]- 운영시간 09:00~17:00- 입산 가능 09:00~14:00※ 자세한 사항은 홈페이지 참조 · 쉬는 날 매주 월요일~화요일 (단, 법정공휴일과 겹치는 경우 정상 운영) ※ 기상이변으로 입산이 통제될 수 있으므로 전화 문의 후 방문 요망 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Inje-Jajaknamu-072/a3f14c4566.jpg",
+      "thumb": "photos/KR-GW-Inje-Jajaknamu-072/a3f14c4566_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Inje-Jajaknamu-072/1a89c9b070.jpg",
+      "thumb": "photos/KR-GW-Inje-Jajaknamu-072/1a89c9b070_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Inje-Jajaknamu-072/4337258b95.jpg",
+      "thumb": "photos/KR-GW-Inje-Jajaknamu-072/4337258b95_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Wando-Cheongsando-073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8570578,
+     34.1813527
+    ]
+   },
+   "properties": {
+    "name": "완도 청산도",
+    "short_name": "완도 청산도",
+    "aliases": [
+     "완도 청산도 (세계중요농업유산 구들장논 · 서편제 돌담길 · 범바위)",
+     "청산도",
+     "구들장논",
+     "청산도 슬로길",
+     "서편제길"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "완도군",
+    "address": "전라남도 완도군 청산면 도청3길 30-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "섬",
+     "돌담 마을",
+     "유채",
+     "청보리"
+    ],
+    "main_attraction": "구들장논과 돌담길, 범바위 해안을 도는 슬로길. 배로 들어간다",
+    "best_season": [
+     "4월",
+     "9월~2월"
+    ],
+    "season_detail": "목록 기재: 봄(4월 청보리·유채) · 가을~겨울 한적한 섬 해안 & 초록 보리싹 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 구들장논, 서편제 돌담길, 범바위",
+    "cycling_use": "섬 일주 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "배편 시간·자전거 선적",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 52번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f1be68b1-fed9-4063-a664-a0888f110b34"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=GJpF7riemCc"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JN-Wando-Cheongsando-073/9ef76514bc.jpg",
+      "thumb": "photos/KR-JN-Wando-Cheongsando-073/9ef76514bc_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Wando-Cheongsando-073/db4e0c4344.jpg",
+      "thumb": "photos/KR-JN-Wando-Cheongsando-073/db4e0c4344_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Wando-Cheongsando-073/0e4f3d80db.jpg",
+      "thumb": "photos/KR-JN-Wando-Cheongsando-073/0e4f3d80db_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Jeju-Bijarim-074",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8074761,
+     33.486222
+    ]
+   },
+   "properties": {
+    "name": "제주 비자림",
+    "short_name": "비자림",
+    "aliases": [
+     "제주 비자림(천년 비자나무 원시림) · 오조리 포구(성산일출봉 뷰) · 종달리 해안도로",
+     "비자림",
+     "제주 비자림",
+     "오조포구",
+     "오조리",
+     "성산일출봉",
+     "종달리 해안도로"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 구좌읍 비자숲길 55",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "숲길",
+     "천연기념물"
+    ],
+    "main_attraction": "오래된 비자나무가 모인 숲길",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 한겨울 상록 원시림 & 겨울 철새·일출 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 오조리 포구(성산일출봉 뷰), 종달리 해안도로",
+    "cycling_use": "오조리 포구·종달리 해안도로 라이딩과 묶는 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 53번 (2026-12-03 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e0abf9cf-9865-4bf4-9077-93f2bb083a45"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=TUkQ8P6sQb4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~18:00 (입장 마감 17:00) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Jeju-Bijarim-074/a634e2fbdd.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Bijarim-074/a634e2fbdd_t.jpg",
+      "credit": "한국관광공사 · 한구관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Jeju-Bijarim-074/ee3693c56e.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Bijarim-074/ee3693c56e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Jeju-Bijarim-074/e7dae876ff.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Bijarim-074/e7dae876ff_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Yangpyeong-Dumulmeori-075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3174715,
+     37.5336226
+    ]
+   },
+   "properties": {
+    "name": "양평 두물머리",
+    "short_name": "두물머리",
+    "aliases": [
+     "양평 두물머리 · 세미원 · 북한강철교 · 능내역 폐철교",
+     "두물머리",
+     "세미원",
+     "북한강철교",
+     "능내역",
+     "남한강 자전거길",
+     "양수역"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "양평군",
+    "address": "경기도 양평군 양서면 두물머리길 145",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "강변",
+     "노을",
+     "일출",
+     "연꽃"
+    ],
+    "main_attraction": "북한강과 남한강이 만나는 물가의 느티나무와 새벽 물안개",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을~겨울 새벽 물안개 & 여름 연꽃(세미원) (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 세미원, 북한강철교, 능내역 폐철교",
+    "cycling_use": "남한강 자전거길, 북한강철교, 능내역을 잇는 평지 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 54번 (2026-12-04 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=925ba0a6-1d1b-42cf-a592-daaa01826e3d"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=oAXetdYS3Hc"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Yangpyeong-Dumulmeori-075/f64086e736.jpg",
+      "thumb": "photos/KR-GG-Yangpyeong-Dumulmeori-075/f64086e736_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Yangpyeong-Dumulmeori-075/055379b83f.jpg",
+      "thumb": "photos/KR-GG-Yangpyeong-Dumulmeori-075/055379b83f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Yangpyeong-Dumulmeori-075/5f42a35346.jpg",
+      "thumb": "photos/KR-GG-Yangpyeong-Dumulmeori-075/5f42a35346_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Ganghwa-Gyodong-076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2809282,
+     37.7802111
+    ]
+   },
+   "properties": {
+    "name": "강화 교동도 대룡시장",
+    "short_name": "교동도 대룡시장",
+    "aliases": [
+     "강화 교동도(대룡시장·화개정원) · 전등사 · 동막해변",
+     "교동도",
+     "대룡시장",
+     "화개정원",
+     "전등사",
+     "동막해변",
+     "강화도"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "강화군",
+    "address": "인천광역시 강화군 교동면 교동남로 35",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "레트로 시장",
+     "섬",
+     "벚꽃"
+    ],
+    "main_attraction": "실향민이 만든 옛 시장 골목이 남은 접경 섬",
+    "best_season": [
+     "4월",
+     "9월~11월",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 봄(진달래·벚꽃) · 가을 단풍·황금 들녘 · 겨울 한적한 갯벌 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 전등사, 동막해변",
+    "cycling_use": "교동도와 강화 남단 해안도로 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 55번 (2026-12-04 등록)",
+    "official_source_urls": [
+     "https://access.visitkorea.or.kr/ms/detail.do?cotId=ca7f3518-3fa4-444d-937b-a08544abd92f"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=WOvEPlHQJAY"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 점포별 상이 · 쉬는 날 점포별 상이 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-IC-Ganghwa-Gyodong-076/9a0dca0369.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Gyodong-076/9a0dca0369_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Ganghwa-Gyodong-076/481c0c53c1.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Gyodong-076/481c0c53c1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Ganghwa-Gyodong-076/184ccfdb89.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Gyodong-076/184ccfdb89_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Danyang-Guinsa-077",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4811305,
+     37.033134
+    ]
+   },
+   "properties": {
+    "name": "단양 구인사",
+    "short_name": "구인사",
+    "aliases": [
+     "단양 구인사 · 보발재 · 도담삼봉 · 단양강 잔도",
+     "구인사",
+     "보발재",
+     "도담삼봉",
+     "단양강 잔도",
+     "단양"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "단양군",
+    "address": "충청북도 단양군 영춘면 구인사길 73",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "단풍",
+     "고갯길",
+     "강변 연계"
+    ],
+    "main_attraction": "소백산 협곡을 따라 전각이 층층이 들어선 큰 절. 보발재 단풍 고갯길과 이어진다",
+    "best_season": [
+     "10월 말~11월 초",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 10월 말~11월 초 단풍(보발재) · 겨울 설경(구인사) · 사계절 새벽 물안개 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 보발재, 도담삼봉, 단양강 잔도",
+    "cycling_use": "보발재 업힐과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 56번 (2026-12-04 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fb8f5b80-230f-42f6-951c-eb81313ba4ea"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=e2UnAQsc72Y"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Danyang-Guinsa-077/abb2f28f97.jpg",
+      "thumb": "photos/KR-CB-Danyang-Guinsa-077/abb2f28f97_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 이범수 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Danyang-Guinsa-077/ef27112532.jpg",
+      "thumb": "photos/KR-CB-Danyang-Guinsa-077/ef27112532_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Danyang-Guinsa-077/c4ba5d7969.jpg",
+      "thumb": "photos/KR-CB-Danyang-Guinsa-077/c4ba5d7969_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Pyeongchang-Woljeongsa-078",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5925237,
+     37.731571
+    ]
+   },
+   "properties": {
+    "name": "평창 월정사 전나무숲길",
+    "short_name": "월정사 전나무숲길",
+    "aliases": [
+     "평창 오대산 월정사 전나무숲길 · 선재길 · 대관령 하늘목장",
+     "오대산",
+     "월정사",
+     "월정사 전나무숲길",
+     "선재길",
+     "대관령 하늘목장",
+     "삼양라운드힐"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "평창군",
+    "address": "강원특별자치도 평창군 진부면 오대산로 374-8",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "숲길",
+     "설경",
+     "단풍"
+    ],
+    "main_attraction": "월정사 들머리의 전나무 숲길과 오대산 선재길",
+    "best_season": [
+     "12월~2월",
+     "10월",
+     "6월~8월"
+    ],
+    "season_detail": "목록 기재: 12월~2월 설경 · 10월 단풍 · 여름 짙은 피톤치드 녹음 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 선재길, 대관령 하늘목장",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 57번 (2026-12-04 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=97df8ac5-abfb-4ff7-8f79-741caee6b22c"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=gXJlEta6ysk"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Pyeongchang-Woljeongsa-078/2057f5449a.jpg",
+      "thumb": "photos/KR-GW-Pyeongchang-Woljeongsa-078/2057f5449a_t.jpg",
+      "credit": "한국관광공사 · 고요한 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Pyeongchang-Woljeongsa-078/c76deb7be4.jpg",
+      "thumb": "photos/KR-GW-Pyeongchang-Woljeongsa-078/c76deb7be4_t.jpg",
+      "credit": "한국관광공사 · 고요한 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Pyeongchang-Woljeongsa-078/8a1ab5d28a.jpg",
+      "thumb": "photos/KR-GW-Pyeongchang-Woljeongsa-078/8a1ab5d28a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GJ-Donggu-Seoseokdae-079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0028962,
+     35.1207379
+    ]
+   },
+   "properties": {
+    "name": "광주 무등산 서석대",
+    "short_name": "무등산 서석대",
+    "aliases": [
+     "광주 무등산 주상절리대(서석대·입석대) · 양림동 근대역사문화마을 · 광주호 호수생태원",
+     "무등산",
+     "무등산 주상절리대",
+     "서석대",
+     "입석대",
+     "양림동",
+     "펭귄마을",
+     "광주호 호수생태원"
+    ],
+    "country": "대한민국",
+    "region_1": "광주광역시",
+    "region_2": "동구",
+    "address": "광주광역시 동구 용연동 산 354-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "산 정상 전망",
+     "주상절리",
+     "설경",
+     "단풍",
+     "억새"
+    ],
+    "main_attraction": "무등산 고지대에 병풍처럼 선 주상절리와 겨울 상고대",
+    "best_season": [
+     "12월~2월",
+     "10월~11월"
+    ],
+    "season_detail": "목록 기재: 12월~2월 상고대 설경 · 10월~11월 단풍·억새 · 사계절 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 양림동 근대역사문화마을, 광주호 호수생태원",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 58번 (2026-12-04 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a623ef86-57bc-4650-a7a9-4f608ca123a0"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=k88cTfjzX8U"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [무등산국립공원]- 하절기(3월~11월) 04:00~17:00- 동절기(12월~2월) 04:00~16:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GJ-Donggu-Seoseokdae-079/e21f0ee47c.jpg",
+      "thumb": "photos/KR-GJ-Donggu-Seoseokdae-079/e21f0ee47c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Donggu-Seoseokdae-079/c8aac4b20e.jpg",
+      "thumb": "photos/KR-GJ-Donggu-Seoseokdae-079/c8aac4b20e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Donggu-Seoseokdae-079/ba17ee8628.jpg",
+      "thumb": "photos/KR-GJ-Donggu-Seoseokdae-079/ba17ee8628_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Eunpyeong-Hanok-080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9392096,
+     37.641341
+    ]
+   },
+   "properties": {
+    "name": "서울 은평한옥마을",
+    "short_name": "은평한옥마을",
+    "aliases": [
+     "서울 은평한옥마을 · 진관사 계곡 · 북한산 마실길",
+     "은평한옥마을",
+     "진관사",
+     "진관사 계곡",
+     "북한산 한옥마을",
+     "삼천사"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "은평구",
+    "address": "서울특별시 은평구 연서로50길 7-10 (진관동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "한옥 마을",
+     "사찰",
+     "산 전망"
+    ],
+    "main_attraction": "북한산 암봉을 배경으로 한 한옥 단지와 진관사 계곡",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을 단풍 & 겨울 눈 덮인 한옥 지붕·암봉 실루엣 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 진관사 계곡, 북한산 마실길",
+    "cycling_use": "불광천·창릉천 자전거길에서 이어 가는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 59번 (2026-12-05 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=981f66d0-9d58-4b64-b8c1-96e28106f914"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=_fgFplpmAHo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SE-Eunpyeong-Hanok-080/c2fd545cff.jpg",
+      "thumb": "photos/KR-SE-Eunpyeong-Hanok-080/c2fd545cff_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 이범수 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Eunpyeong-Hanok-080/873f4830fc.jpg",
+      "thumb": "photos/KR-SE-Eunpyeong-Hanok-080/873f4830fc_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Eunpyeong-Hanok-080/c4b3afd4fd.jpg",
+      "thumb": "photos/KR-SE-Eunpyeong-Hanok-080/c4b3afd4fd_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Seogu-Jangtaesan-081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3412573,
+     36.2159112
+    ]
+   },
+   "properties": {
+    "name": "대전 장태산자연휴양림",
+    "short_name": "장태산자연휴양림",
+    "aliases": [
+     "대전 장태산 자연휴양림(메타세쿼이아 스카이웨이) · 상소동 산림욕장(돌탑 숲)",
+     "장태산 자연휴양림",
+     "장태산 메타세쿼이아숲",
+     "상소동 산림욕장",
+     "상소동 돌탑"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "서구",
+    "address": "대전광역시 서구 장안로 461",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "메타세쿼이아 숲",
+     "단풍",
+     "전망"
+    ],
+    "main_attraction": "메타세쿼이아 숲 위를 걷는 스카이웨이",
+    "best_season": [
+     "11월",
+     "6월~8월",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 11월 황금빛 메타세쿼이아 단풍 · 여름 짙은 피톤치드 녹음 · 겨울 설경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 상소동 산림욕장(돌탑 숲)",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 60번 (2026-12-05 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=003f6148-92b4-4e48-925b-109dc6e01f76"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=Zu2Vrsc-vNc"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [숲속어드벤처/출렁다리]- 3월~6월/9월~10월 09:00~18:00- 7월~8월 09:00~19:00- 11월~2월 09:00~17:00[숙박시설]- 입실 15:00- 퇴실 11:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Seogu-Jangtaesan-081/aff37db013.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Jangtaesan-081/aff37db013_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 이범수 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Seogu-Jangtaesan-081/9ba68dff22.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Jangtaesan-081/9ba68dff22_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Seogu-Jangtaesan-081/c7105bf44f.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Jangtaesan-081/c7105bf44f_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 이범수 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SJ-Sejong-Iueungdari-082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.28727,
+     36.481657
+    ]
+   },
+   "properties": {
+    "name": "세종 금강보행교(이응다리)",
+    "short_name": "금강보행교(이응다리)",
+    "aliases": [
+     "세종 금강보행교(이응다리) · 영평사(구절초 천년 산사) · 합강정 금강자전거길",
+     "금강보행교",
+     "이응다리",
+     "세종 영평사",
+     "영평사 구절초",
+     "합강정"
+    ],
+    "country": "대한민국",
+    "region_1": "세종특별자치시",
+    "region_2": "세종시",
+    "address": "세종특별자치시 세종동 29-111",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "강변",
+     "야경",
+     "노을",
+     "구절초꽃 연계"
+    ],
+    "main_attraction": "금강 위 원형 다리. 아래층 자전거 도로에서 강과 노을을 본다",
+    "best_season": [
+     "9월~10월"
+    ],
+    "season_detail": "목록 기재: 9월~10월 영평사 구절초 만개 & 불교 낙화법 · 사계절 금강 노을·야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 영평사(구절초 천년 산사), 합강정 금강자전거길",
+    "cycling_use": "금강 자전거길과 바로 이어지는 라이딩 목적지(다리 아래층 자전거 도로로 기재). 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 61번 (2026-12-05 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c95db770-ff20-4a0c-bf2b-c45bc2a6335d"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=KTclESZlWWc"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 06:00~23:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SJ-Sejong-Iueungdari-082/f30911a664.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Iueungdari-082/f30911a664_t.jpg",
+      "credit": "한국관광공사 · 양영훈 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SJ-Sejong-Iueungdari-082/090855f446.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Iueungdari-082/090855f446_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SJ-Sejong-Iueungdari-082/6d578aa7f2.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Iueungdari-082/6d578aa7f2_t.jpg",
+      "credit": "한국관광공사 · 양영훈 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Seosan-Ganworam-083",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.4114086,
+     36.6037898
+    ]
+   },
+   "properties": {
+    "name": "서산 간월암",
+    "short_name": "간월암",
+    "aliases": [
+     "서산 간월암(밀물 속 바다 위 암자) · 해미읍성 · 개심사 · 천수만 방조제길",
+     "간월암",
+     "서산 간월암",
+     "해미읍성",
+     "개심사",
+     "천수만 방조제"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "서산시",
+    "address": "충청남도 서산시 부석면 간월도1길 119-29",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "바다",
+     "낙조",
+     "벚꽃 연계"
+    ],
+    "main_attraction": "밀물 때 섬이 되는 바닷가 암자와 서해 낙조",
+    "best_season": [
+     "4월 말~5월",
+     "9월~2월"
+    ],
+    "season_detail": "목록 기재: 4월 말~5월 개심사 청벚꽃·겹벚꽃 · 가을~겨울 간월암 황금 낙조 & 철새 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 해미읍성, 개심사, 천수만 방조제길",
+    "cycling_use": "천수만 방조제 평지 구간과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "물때(썰물 시간)",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 62번 (2026-12-05 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=11c0ad01-6cb2-4855-abed-ff10fc20fd0e"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ox4bT9H7qfo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 ※ 홈페이지에서 물때 정보 참조 · 쉬는 날 ※ 홈페이지에서 물때 정보 참조 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CN-Seosan-Ganworam-083/6ede660928.jpg",
+      "thumb": "photos/KR-CN-Seosan-Ganworam-083/6ede660928_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Seosan-Ganworam-083/a13f2d363e.jpg",
+      "thumb": "photos/KR-CN-Seosan-Ganworam-083/a13f2d363e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Seosan-Ganworam-083/59cf9f82db.jpg",
+      "thumb": "photos/KR-CN-Seosan-Ganworam-083/59cf9f82db_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Pocheon-Bidulginang-084",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2169138,
+     38.0797774
+    ]
+   },
+   "properties": {
+    "name": "포천 비둘기낭 폭포",
+    "short_name": "비둘기낭 폭포",
+    "aliases": [
+     "포천 한탄강 하늘다리 · 비둘기낭 폭포 · 멍우리협곡 · 광릉숲(국립수목원)",
+     "비둘기낭 폭포",
+     "한탄강 하늘다리",
+     "멍우리협곡",
+     "포천 국립수목원",
+     "광릉숲"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "포천시",
+    "address": "경기도 포천시 영북면 대회산리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "폭포",
+     "현무암 협곡",
+     "천연기념물"
+    ],
+    "main_attraction": "현무암 협곡 안 에메랄드빛 폭포와 한탄강 하늘다리",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 빙벽·에메랄드 현무암 협곡 & 봄·가을 광릉숲 전나무길 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 한탄강 하늘다리, 멍우리협곡, 광릉숲(국립수목원)",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 63번 (2026-12-05 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=71709fed-96ba-4b27-94b2-ad9316908607"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=NtEXyvcdRAY"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~18:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Pocheon-Bidulginang-084/4890b78839.jpg",
+      "thumb": "photos/KR-GG-Pocheon-Bidulginang-084/4890b78839_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김경조 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Pocheon-Bidulginang-084/d12876a79a.jpg",
+      "thumb": "photos/KR-GG-Pocheon-Bidulginang-084/d12876a79a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Pocheon-Bidulginang-084/84df783b35.jpg",
+      "thumb": "photos/KR-GG-Pocheon-Bidulginang-084/84df783b35_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Seogwipo-Gapado-085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.2735773,
+     33.1664034
+    ]
+   },
+   "properties": {
+    "name": "제주 가파도",
+    "short_name": "제주 가파도",
+    "aliases": [
+     "제주 가파도(청보리섬 해상 자전거길) · 송악산 둘레길 · 용머리해안",
+     "가파도",
+     "가파도 청보리",
+     "송악산 둘레길",
+     "용머리해안",
+     "산방산"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "서귀포시",
+    "address": "제주특별자치도 서귀포시 대정읍 가파로",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "섬",
+     "청보리",
+     "해안"
+    ],
+    "main_attraction": "청보리밭이 펼쳐진 낮고 평평한 섬. 배로 들어간다",
+    "best_season": [
+     "4월~5월"
+    ],
+    "season_detail": "목록 기재: 4월~5월 가파도 청보리 물결 · 사계절 간조 때 열리는 용머리해안 화산 절벽 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 송악산 둘레길, 용머리해안",
+    "cycling_use": "섬 해안도로 일주 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "배편 시간·자전거 선적",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 64번 (2026-12-06 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e21ab70f-cf9c-48e0-8a2b-2c43c4beb80c"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=rw-pnZalxlQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방※ 여객선 운항 시간 확인 요망 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Seogwipo-Gapado-085/743e814372.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Gapado-085/743e814372_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Seogwipo-Gapado-085/a58f8c5dbc.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Gapado-085/a58f8c5dbc_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Seogwipo-Gapado-085/3137162fb4.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Gapado-085/3137162fb4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-US-Ulju-Bangudae-086",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1784,
+     35.6039
+    ]
+   },
+   "properties": {
+    "name": "울산 반구대 암각화",
+    "short_name": "반구대 암각화",
+    "aliases": [
+     "울산 반구대 암각화 · 태화강 국가정원 십리대숲 · 대곡천 숲길",
+     "반구대 암각화",
+     "천전리 각석",
+     "태화강 국가정원",
+     "십리대숲",
+     "은하수길",
+     "대곡천"
+    ],
+    "country": "대한민국",
+    "region_1": "울산광역시",
+    "region_2": "울주군",
+    "address": "울산광역시 울주군 언양읍 대곡리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "역사 유적",
+     "계곡",
+     "대나무숲 연계"
+    ],
+    "main_attraction": "대곡천 절벽에 새긴 선사시대 고래·사냥 그림",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 여름~가을 대나무숲 그늘·은하수길 & 겨울 고요한 대곡천 암벽 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 태화강 국가정원 십리대숲, 대곡천 숲길",
+    "cycling_use": "태화강 국가정원·십리대숲 자전거길과 묶는 코스 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 65번 (2026-12-06 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=cc647ecf-4e76-46b6-b49c-3c6b32ea155d"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=tc22JpEYCrs"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-US-Ulju-Bangudae-086/9d14e4bbab.jpg",
+      "thumb": "photos/KR-US-Ulju-Bangudae-086/9d14e4bbab_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Bangudae-086/1b90c506e9.jpg",
+      "thumb": "photos/KR-US-Ulju-Bangudae-086/1b90c506e9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Bangudae-086/5503b4ac11.jpg",
+      "thumb": "photos/KR-US-Ulju-Bangudae-086/5503b4ac11_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Boeun-Beopjusa-087",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8328569,
+     36.5410422
+    ]
+   },
+   "properties": {
+    "name": "보은 속리산 법주사",
+    "short_name": "속리산 법주사",
+    "aliases": [
+     "보은 속리산 법주사(팔상전 5층목탑) · 세조길 · 말티재(12굽이 고갯길)",
+     "속리산",
+     "법주사",
+     "팔상전",
+     "세조길",
+     "오리숲길",
+     "말티재",
+     "말티재 전망대"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "보은군",
+    "address": "충청북도 보은군 속리산면 법주사로 405",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "단풍",
+     "고갯길",
+     "업힐 연계"
+    ],
+    "main_attraction": "5층 목탑 팔상전이 있는 사찰과 세조길, 열두 굽이 말티재",
+    "best_season": [
+     "10월 말~11월 초",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 10월 말~11월 초 단풍(말티재·세조길) · 겨울 설경 · 사계절 소나무 숲 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 세조길, 말티재(12굽이 고갯길)",
+    "cycling_use": "말티재 업힐과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 66번 (2026-12-06 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1f743d63-3b88-47c7-a46e-553daf52dd42"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=GBNi7FeFb80"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 - 하절기 04:00~20:00 (입장 마감 18:00)- 동절기 05:00~20:00 (입장 마감 18:00) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Boeun-Beopjusa-087/a64908cfd5.jpg",
+      "thumb": "photos/KR-CB-Boeun-Beopjusa-087/a64908cfd5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Boeun-Beopjusa-087/61c116fa3f.jpg",
+      "thumb": "photos/KR-CB-Boeun-Beopjusa-087/61c116fa3f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Boeun-Beopjusa-087/bd06ff15fc.jpg",
+      "thumb": "photos/KR-CB-Boeun-Beopjusa-087/bd06ff15fc_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Saha-Dadaepo-088",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.963151,
+     35.046247
+    ]
+   },
+   "properties": {
+    "name": "부산 다대포해수욕장",
+    "short_name": "다대포해수욕장",
+    "aliases": [
+     "부산 다대포 해변(몰운대·아미산 전망대) · 을숙도 생태공원 · 장림포구",
+     "다대포 해수욕장",
+     "다대포",
+     "몰운대",
+     "아미산 전망대",
+     "고우니 생태길",
+     "을숙도",
+     "장림포구",
+     "부네치아"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "사하구",
+    "address": "부산광역시 사하구 몰운대1길 14",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안",
+     "낙조",
+     "갈대"
+    ],
+    "main_attraction": "넓은 모래밭의 낙조와 습지 데크길, 아미산 전망대",
+    "best_season": [
+     "9월~2월"
+    ],
+    "season_detail": "목록 기재: 가을~겨울 황금빛 갈대·철새 도래지 & 사계절 서부산 일몰 노을 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 을숙도 생태공원, 장림포구",
+    "cycling_use": "낙동강 하구 을숙도 자전거길과 묶는 라이딩 목적지. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 67번 (2026-12-06 등록)",
+    "official_source_urls": [
+     "https://access.visitkorea.or.kr/cos/detail.do?cotId=341bd0b5-b872-43c9-9be4-ebcc6d70fedc"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=iV7vIhLvoZI"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-BS-Saha-Dadaepo-088/d62b6d3534.jpg",
+      "thumb": "photos/KR-BS-Saha-Dadaepo-088/d62b6d3534_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Saha-Dadaepo-088/b4c808b216.jpg",
+      "thumb": "photos/KR-BS-Saha-Dadaepo-088/b4c808b216_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Saha-Dadaepo-088/d6aa97f172.jpg",
+      "thumb": "photos/KR-BS-Saha-Dadaepo-088/d6aa97f172_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DG-Dalseong-Daegyeonsa-089",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5296665,
+     35.6963178
+    ]
+   },
+   "properties": {
+    "name": "대구 비슬산 대견사",
+    "short_name": "비슬산 대견사",
+    "aliases": [
+     "대구 비슬산 대견사(해발 1,000m 절벽 사찰) · 옥연지 송해공원 · 강정보 디아크",
+     "비슬산",
+     "대견사",
+     "비슬산 암괴류",
+     "옥연지",
+     "송해공원",
+     "강정보",
+     "디아크"
+    ],
+    "country": "대한민국",
+    "region_1": "대구광역시",
+    "region_2": "달성군",
+    "address": "대구광역시 달성군 유가읍 일연선사길 177",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "산 정상 전망",
+     "참꽃(진달래)",
+     "억새"
+    ],
+    "main_attraction": "비슬산 높은 바위 끝의 절과 봄 참꽃 군락",
+    "best_season": [
+     "4월 말~5월 초",
+     "12월~2월",
+     "9월~11월"
+    ],
+    "season_detail": "목록 기재: 4월 말~5월 초 30만 평 참꽃(진달래) 군락 · 겨울 상고대 설경 · 가을 억새·물안개 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 옥연지 송해공원, 강정보 디아크",
+    "cycling_use": "송해공원·강정보 디아크 평지 자전거길과 묶는 코스 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 68번 (2026-12-06 등록)",
+    "official_source_urls": [
+     "https://access.visitkorea.or.kr/ms/detail.do?cotId=be4ad273-f5d3-424c-abd1-f7f7f1557e86"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=l0WMWOD5-mM"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 05:00~19:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DG-Dalseong-Daegyeonsa-089/a190e1a70c.jpg",
+      "thumb": "photos/KR-DG-Dalseong-Daegyeonsa-089/a190e1a70c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Dalseong-Daegyeonsa-089/b472eb0a8c.jpg",
+      "thumb": "photos/KR-DG-Dalseong-Daegyeonsa-089/b472eb0a8c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Dalseong-Daegyeonsa-089/4961a3a486.jpg",
+      "thumb": "photos/KR-DG-Dalseong-Daegyeonsa-089/4961a3a486_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Yeongjong-Hanagae-090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.409268,
+     37.384642
+    ]
+   },
+   "properties": {
+    "name": "인천 무의도 하나개해수욕장",
+    "short_name": "무의도 하나개해수욕장",
+    "aliases": [
+     "인천 무의도(하나개해변 해상탐방로) · 소무의도(무의바다누리길) · 영종도 씨사이드파크",
+     "무의도",
+     "하나개해변",
+     "소무의도",
+     "무의바다누리길",
+     "실미도",
+     "영종도 씨사이드파크"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "영종구",
+    "address": "인천광역시 영종구 하나개로 150 (무의동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "섬",
+     "해안",
+     "낙조"
+    ],
+    "main_attraction": "바다 위 해상탐방로와 갯벌, 서해 낙조",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을~겨울 서해 붉은 낙조 & 봄·여름 갯벌 바닷길 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 소무의도(무의바다누리길), 영종도 씨사이드파크",
+    "cycling_use": "영종도 씨사이드파크 해안 라이딩과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 69번 (2026-12-07 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=27d21711-6814-4775-b2ac-3e458cf341f6"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=88XO-Sxm_dA"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-IC-Yeongjong-Hanagae-090/0e7554be89.jpg",
+      "thumb": "photos/KR-IC-Yeongjong-Hanagae-090/0e7554be89_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Yeongjong-Hanagae-090/fc1ab846bf.jpg",
+      "thumb": "photos/KR-IC-Yeongjong-Hanagae-090/fc1ab846bf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Yeongjong-Hanagae-090/cdbf1b63ea.jpg",
+      "thumb": "photos/KR-IC-Yeongjong-Hanagae-090/cdbf1b63ea_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Jongno-Baegak-091",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9664957,
+     37.5926045
+    ]
+   },
+   "properties": {
+    "name": "서울 한양도성 백악구간",
+    "short_name": "한양도성 백악구간",
+    "aliases": [
+     "서울 한양도성 백악구간(창의문·북악산 성곽길) · 부암동 백사실계곡 · 백석동천",
+     "한양도성",
+     "한양도성 백악구간",
+     "북악산 성곽길",
+     "창의문",
+     "백사실계곡",
+     "백석동천",
+     "부암동"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "종로구",
+    "address": "서울특별시 종로구 창의문로 118 (부암동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "성곽 유적",
+     "산 능선 전망",
+     "단풍"
+    ],
+    "main_attraction": "북악산 능선을 따라 이어지는 옛 성곽길과 백사실계곡",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을 성곽 단풍 & 겨울 눈 쌓인 600년 돌 성곽 능선 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 부암동 백사실계곡, 백석동천",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 70번 (2026-12-07 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0645001a-4a36-4e0e-b897-8a32c69bd583"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=sR7ydfoly6Y"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방※ 계절별 탐방 권장시간이 상이하므로 홈페이지 참고 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SE-Jongno-Baegak-091/1a0203c189.jpg",
+      "thumb": "photos/KR-SE-Jongno-Baegak-091/1a0203c189_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Jongno-Baegak-091/65a5211be8.jpg",
+      "thumb": "photos/KR-SE-Jongno-Baegak-091/65a5211be8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Jongno-Baegak-091/a682f3dd33.jpg",
+      "thumb": "photos/KR-SE-Jongno-Baegak-091/a682f3dd33_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Daedeok-Gyejoksan-092",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4538486,
+     36.3947042
+    ]
+   },
+   "properties": {
+    "name": "대전 계족산 황톳길",
+    "short_name": "계족산 황톳길",
+    "aliases": [
+     "대전 계족산 황톳길 · 대청호 오백리길(명상정원·추동습지) · 금강 로하스길",
+     "계족산 황톳길",
+     "장동산림욕장",
+     "대청호 오백리길",
+     "대청호 명상정원",
+     "추동습지",
+     "로하스 해피로드"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "대덕구",
+    "address": "대전광역시 대덕구 장동",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "황톳길",
+     "숲길",
+     "호수 연계"
+    ],
+    "main_attraction": "맨발로 걷는 붉은 황토 숲길",
+    "best_season": [
+     "4월~10월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄~가을 맨발 황톳길(4~10월) & 가을·겨울 대청호 새벽 물안개 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 대청호 명상정원(앱 등록), 추동습지, 금강 로하스길",
+    "cycling_use": "금강 로하스길·대청호 구간과 묶는 코스 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 71번 (2026-12-07 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=136551fc-62df-488f-926f-87db56e2d527"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=No960lHIfgY"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Daedeok-Gyejoksan-092/cb72aa7d96.jpg",
+      "thumb": "photos/KR-DJ-Daedeok-Gyejoksan-092/cb72aa7d96_t.jpg",
+      "credit": "한국관광공사 · IR 스튜디오 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Daedeok-Gyejoksan-092/b904d67671.jpg",
+      "thumb": "photos/KR-DJ-Daedeok-Gyejoksan-092/b904d67671_t.jpg",
+      "credit": "한국관광공사 · IR 스튜디오 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Daedeok-Gyejoksan-092/194611212d.jpg",
+      "thumb": "photos/KR-DJ-Daedeok-Gyejoksan-092/194611212d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GJ-Seogu-Seochang-093",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.8198859,
+     35.1115253
+    ]
+   },
+   "properties": {
+    "name": "광주 영산강 서창 들녘 억새밭",
+    "short_name": "영산강 서창 들녘 억새밭",
+    "aliases": [
+     "광주 영산강 서창 들녘 억새밭 · 1913송정역시장 · 국립아시아문화전당(ACC)",
+     "서창억새",
+     "영산강 자전거길",
+     "1913송정역시장",
+     "국립아시아문화전당",
+     "ACC 하늘마당",
+     "동명동"
+    ],
+    "country": "대한민국",
+    "region_1": "광주광역시",
+    "region_2": "서구",
+    "address": "광주광역시 서구 서창동 (서창교 일대)",
+    "coordinate_status": "OSM 위치 기준 좌표 — 진입 지점 재확인 필요",
+    "category": [
+     "억새",
+     "강변",
+     "노을"
+    ],
+    "main_attraction": "영산강변에 펼쳐진 가을 억새와 노을",
+    "best_season": [
+     "10월~11월"
+    ],
+    "season_detail": "목록 기재: 10월~11월 영산강 은빛 억새·붉은 노을 & 사계절 도심 야간·로컬 마켓 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 1913송정역시장, 국립아시아문화전당(ACC)",
+    "cycling_use": "영산강 자전거길 평지 라이딩 구간. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 72번 (2026-12-07 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4b0f3078-a41d-4575-bbc4-398099a7822f"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=J2pNhuMq9UQ"
+    ],
+    "verification_status": "주소·좌표는 지도 위치 기준. 운영시간 미확인. 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Gangneung-Badabuchae-094",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0542,
+     37.6662
+    ]
+   },
+   "properties": {
+    "name": "강릉 정동심곡 바다부채길",
+    "short_name": "정동심곡 바다부채길",
+    "aliases": [
+     "강릉 정동심곡 바다부채길 · 안반데기(해발 1,100m 고원) · 경포호 동해안 길",
+     "정동심곡 바다부채길",
+     "바다부채길",
+     "안반데기",
+     "멍에전망대",
+     "경포호",
+     "가시연습지"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "강릉시",
+    "address": "강원특별자치도 강릉시 강동면 심곡리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안 절벽",
+     "천연기념물",
+     "고원 연계"
+    ],
+    "main_attraction": "해안단구 절벽 아래 바다 옆을 걷는 탐방로. 안반데기·경포호와 함께 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 여름~가을 안반데기 운해·은하수 & 겨울 동해안 푸른 파도 해안절벽 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 안반데기(해발 1,100m 고원), 경포호 동해안 길",
+    "cycling_use": "경포호·동해안 자전거길과 묶는 정차점(탐방로 자체는 도보). 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 73번 (2026-12-07 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8c3b4b32-b365-4d4a-84b5-9f2fc1911170"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=AEG_MANcMNo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 - 하절기(4월~10월) 09:00~17:30 (매표 마감 16:30)- 동절기(11월~3월) 09:00~16:30 (매표 마감 15:30)※ 천재지변이나 일출·일몰 시간, 군부대의 작전 등을 고려하여 시장이 필요하다고 인정할 경우 입장 시간이 변경될 수 있음 · 쉬는 날 연중무휴※ 단, 기상특보(풍랑주의보, 풍랑경보 등) 발령 시 휴무 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Gangneung-Badabuchae-094/38b5a83f1b.jpg",
+      "thumb": "photos/KR-GW-Gangneung-Badabuchae-094/38b5a83f1b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Gangneung-Badabuchae-094/99e50e2730.jpg",
+      "thumb": "photos/KR-GW-Gangneung-Badabuchae-094/99e50e2730_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Gangneung-Badabuchae-094/efc943c6c5.jpg",
+      "thumb": "photos/KR-GW-Gangneung-Badabuchae-094/efc943c6c5_t.jpg",
+      "credit": "한국관광공사 · IR 스튜디오 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SJ-Sejong-Arboretum-095",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2856916,
+     36.4986109
+    ]
+   },
+   "properties": {
+    "name": "국립세종수목원",
+    "short_name": "국립세종수목원",
+    "aliases": [
+     "세종 국립세종수목원(한국전통정원) · 세종호수공원 · 비암사(800년 느티나무)",
+     "국립세종수목원",
+     "세종호수공원",
+     "비암사",
+     "사계절전시온실",
+     "한국전통정원"
+    ],
+    "country": "대한민국",
+    "region_1": "세종특별자치시",
+    "region_2": "세종시",
+    "address": "세종특별자치시 수목원로 136 (세종동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "수목원",
+     "한국전통정원",
+     "호수 연계"
+    ],
+    "main_attraction": "사계절전시온실과 한국전통정원이 있는 도심 수목원",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 사계절온실 열대수목·봄 전통정원 벚꽃·가을 단풍 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 세종호수공원, 비암사(800년 느티나무)",
+    "cycling_use": "세종호수공원 수변 자전거길과 묶는 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 74번 (2026-12-08 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6db3636f-0970-4dc0-abf1-63c2ae3b7495"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=yy4pF8TtFbU"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [하절기(3월~10월)]- 09:00~18:00 (입장 마감 17:00)[동절기(11월~2월)]- 09:00~17:00 (입장 마감 16:00) · 쉬는 날 매주 월요일 (단, 월요일이 공휴일인 경우 그 다음날 휴관) / 1월 1일 / 설·추석 당일 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SJ-Sejong-Arboretum-095/76993a0fc0.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Arboretum-095/76993a0fc0_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SJ-Sejong-Arboretum-095/4b8fb35df4.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Arboretum-095/4b8fb35df4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SJ-Sejong-Arboretum-095/ace775ce85.jpg",
+      "thumb": "photos/KR-SJ-Sejong-Arboretum-095/ace775ce85_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Suwon-Banghwasuryujeong-096",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0180999,
+     37.2875373
+    ]
+   },
+   "properties": {
+    "name": "수원화성 방화수류정",
+    "short_name": "수원화성 방화수류정",
+    "aliases": [
+     "수원 수원화성(방화수류정·화홍문) · 화성행궁 · 광교호수공원",
+     "수원화성",
+     "방화수류정",
+     "화홍문",
+     "용연",
+     "화성행궁",
+     "광교호수공원"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "수원시",
+    "address": "경기도 수원시 팔달구 수원천로392번길 44-6 (매향동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "성곽 유적",
+     "야경",
+     "연못"
+    ],
+    "main_attraction": "용연 연못에 비치는 정자와 성곽 야경",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 용연 버드나무·가을 억새·겨울 눈 덮인 성곽 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 화성행궁, 광교호수공원",
+    "cycling_use": "광교호수공원·수원천 자전거길과 묶는 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 75번 (2026-12-08 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=364f4f02-46b6-4427-8826-c56058c9af7b"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=Kpb47CENrvo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Suwon-Banghwasuryujeong-096/a5480c0e75.jpg",
+      "thumb": "photos/KR-GG-Suwon-Banghwasuryujeong-096/a5480c0e75_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Suwon-Banghwasuryujeong-096/e649237890.jpg",
+      "thumb": "photos/KR-GG-Suwon-Banghwasuryujeong-096/e649237890_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Suwon-Banghwasuryujeong-096/73cbe891b9.jpg",
+      "thumb": "photos/KR-GG-Suwon-Banghwasuryujeong-096/73cbe891b9_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Jeju-Sinchang-097",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1721252,
+     33.3430957
+    ]
+   },
+   "properties": {
+    "name": "제주 신창풍차해안도로",
+    "short_name": "신창풍차해안도로",
+    "aliases": [
+     "제주 신창풍차해안도로 · 수월봉(엉알길 지질트레일) · 차귀도 낙조",
+     "신창풍차해안도로",
+     "싱계물공원",
+     "수월봉",
+     "엉알길",
+     "차귀도",
+     "제주 환상자전거길"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 한경면 한경해안로 485",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안도로",
+     "낙조",
+     "풍력단지"
+    ],
+    "main_attraction": "바다 위 풍차가 늘어선 서쪽 해안도로와 수월봉·차귀도 낙조",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을~겨울 에메랄드빛 서쪽 바다와 붉은 낙조 일몰 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 수월봉(엉알길 지질트레일), 차귀도 낙조",
+    "cycling_use": "제주 환상자전거길 라이딩 구간. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 76번 (2026-12-08 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d62eb709-d112-42c2-ae2d-b01f80b0c66a"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=t9nUpD2Dtsg"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Jeju-Sinchang-097/c6a79111fd.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Sinchang-097/c6a79111fd_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Jeju-Sinchang-097/6cee33c75f.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Sinchang-097/6cee33c75f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Jeju-Sinchang-097/bf0d3ea884.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Sinchang-097/bf0d3ea884_t.jpg",
+      "credit": "한국관광공사 · 권용의 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Yeongdo-Huinyeoul-098",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0435396,
+     35.0798897
+    ]
+   },
+   "properties": {
+    "name": "부산 흰여울문화마을",
+    "short_name": "흰여울문화마을",
+    "aliases": [
+     "부산 영도 흰여울문화마을(절영해안산책로) · 태종대 다누비 기암절벽",
+     "흰여울문화마을",
+     "흰여울해안터널",
+     "절영해안산책로",
+     "태종대",
+     "영도등대",
+     "영도"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "영도구",
+    "address": "부산광역시 영도구 절영로 194 (영선동4가)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안 마을",
+     "바다 전망"
+    ],
+    "main_attraction": "절벽 위 흰 담벼락 골목과 절영해안산책로, 태종대",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 맑은 남해 파도 & 봄~가을 골목 바다 윤슬 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 태종대 다누비 기암절벽",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 77번 (2026-12-08 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=91c9d21b-50cc-4875-a717-c4fff63e3372"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=rVHgieBo-9A"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-BS-Yeongdo-Huinyeoul-098/5685317471.jpg",
+      "thumb": "photos/KR-BS-Yeongdo-Huinyeoul-098/5685317471_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Yeongdo-Huinyeoul-098/d551866c68.jpg",
+      "thumb": "photos/KR-BS-Yeongdo-Huinyeoul-098/d551866c68_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Yeongdo-Huinyeoul-098/ba12932d69.jpg",
+      "thumb": "photos/KR-BS-Yeongdo-Huinyeoul-098/ba12932d69_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 이범수 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Jecheon-Uirimji-099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.2080748,
+     37.1741062
+    ]
+   },
+   "properties": {
+    "name": "제천 의림지",
+    "short_name": "의림지",
+    "aliases": [
+     "제천 의림지(고대 저수지·용추폭포) · 옥순봉 출렁다리(청풍호반) · 배론성지",
+     "의림지",
+     "제림",
+     "용추폭포 유리전망대",
+     "옥순봉 출렁다리",
+     "청풍호",
+     "배론성지"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "제천시",
+    "address": "충청북도 제천시 의림지로 33",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "저수지",
+     "역사 유적",
+     "폭포",
+     "단풍 연계"
+    ],
+    "main_attraction": "오래된 수리시설 저수지와 소나무 둑길, 용추폭포 전망대",
+    "best_season": [
+     "10월~11월",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 10월~11월 배론성지·청풍호 단풍 & 겨울 눈 덮인 제림 노송·얼음 폭포 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 옥순봉 출렁다리(청풍호반), 배론성지",
+    "cycling_use": "청풍호 라이딩과 묶는 정차점 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 78번 (2026-12-08 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1cce14df-2858-4561-b045-e8020e5f83da"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=WofV0Z68Dn4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Jecheon-Uirimji-099/b3c26d088a.jpg",
+      "thumb": "photos/KR-CB-Jecheon-Uirimji-099/b3c26d088a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Jecheon-Uirimji-099/7a85a37115.jpg",
+      "thumb": "photos/KR-CB-Jecheon-Uirimji-099/7a85a37115_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Jecheon-Uirimji-099/0fd8423011.jpg",
+      "thumb": "photos/KR-CB-Jecheon-Uirimji-099/0fd8423011_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-US-Ulju-Ganjeolgot-100",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3605432,
+     35.3589254
+    ]
+   },
+   "properties": {
+    "name": "울산 간절곶",
+    "short_name": "간절곶",
+    "aliases": [
+     "울산 간절곶(한반도 최동단 일출) · 진하 명선도(야간 바다섬) · 서생포왜성",
+     "간절곶",
+     "간절곶등대",
+     "진하해수욕장",
+     "명선도",
+     "명선교",
+     "서생포왜성"
+    ],
+    "country": "대한민국",
+    "region_1": "울산광역시",
+    "region_2": "울주군",
+    "address": "울산광역시 울주군 서생면 간절곶1길 39-2",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출",
+     "해안",
+     "등대"
+    ],
+    "main_attraction": "동해 일출로 알려진 곶과 등대. 진하 명선도·서생포왜성과 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 한반도 최동단 일출 & 야간 명선도 미디어아트 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 진하 명선도(야간 바다섬), 서생포왜성",
+    "cycling_use": "동해안 해안 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 79번 (2026-12-10 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=7f26ffeb-6f49-449f-b4ad-18fee17be1eb"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ii3ZK16NQXM"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-US-Ulju-Ganjeolgot-100/a7ca0580b1.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganjeolgot-100/a7ca0580b1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Ganjeolgot-100/b26e2de759.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganjeolgot-100/b26e2de759_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Ganjeolgot-100/4fad1aeaa3.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganjeolgot-100/4fad1aeaa3_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Namdong-Sorae-101",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.7463347,
+     37.4073622
+    ]
+   },
+   "properties": {
+    "name": "인천 소래습지생태공원",
+    "short_name": "소래습지생태공원",
+    "aliases": [
+     "인천 소래습지생태공원(폐염전·풍차 일출) · 인천개항장 근대거리 · 월미도",
+     "소래습지생태공원",
+     "소래염전",
+     "인천개항장",
+     "청일조계지",
+     "월미도"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "남동구",
+    "address": "인천광역시 남동구 소래로154번길 77",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "갯벌 해안",
+     "일출",
+     "억새"
+    ],
+    "main_attraction": "옛 염전과 소금창고, 풍차 너머로 보는 새벽 풍경",
+    "best_season": [
+     "9월~2월"
+    ],
+    "season_detail": "목록 기재: 가을 붉은 칠면초·억새 & 겨울 새벽 폐염전 물안개·풍차 일출 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 인천개항장 근대거리, 월미도",
+    "cycling_use": "갯골·해안 자전거길과 묶는 라이딩 목적지. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 80번 (2026-12-10 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=5aa7bb04-a4bf-4c6e-9d5b-80093faae1ca"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=w2V33IvztSg"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 ※ 시설별로 이용시간 상이 자세한 사항은 전화문의 · 쉬는 날 매주 월요일 (단, 월요일이 공휴일인 경우 그 다음날) / 1월 1일 / 법정 공휴일 다음날 / 설·추석 연휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-IC-Namdong-Sorae-101/afbfce554e.jpg",
+      "thumb": "photos/KR-IC-Namdong-Sorae-101/afbfce554e_t.jpg",
+      "credit": "한국관광공사 · 박순애 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Namdong-Sorae-101/54f64bd5d2.jpg",
+      "thumb": "photos/KR-IC-Namdong-Sorae-101/54f64bd5d2_t.jpg",
+      "credit": "한국관광공사 · 나기환 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Namdong-Sorae-101/13eb8a3cbc.jpg",
+      "thumb": "photos/KR-IC-Namdong-Sorae-101/13eb8a3cbc_t.jpg",
+      "credit": "한국관광공사 · 송영준 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Gyeongsan-Gatbawi-102",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.7357931,
+     35.9822204
+    ]
+   },
+   "properties": {
+    "name": "팔공산 갓바위",
+    "short_name": "팔공산 갓바위",
+    "aliases": [
+     "대구 팔공산 갓바위(바위 정상 석불) · 동화사 · 아양기찻길",
+     "팔공산 갓바위",
+     "관봉석조여래좌상",
+     "동화사",
+     "아양기찻길",
+     "금호강"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "경산시",
+    "address": "경상북도 경산시 와촌면 갓바위로 681-55",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요 (목록은 대구 동구로 적었으나 갓바위지구 주소는 경산시)",
+    "category": [
+     "석불 유적",
+     "산 정상 전망",
+     "일출"
+    ],
+    "main_attraction": "관봉 꼭대기의 석불과 일출 전망",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 새벽 일출·설경 & 봄 금호강 아양기찻길 벚꽃 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 동화사, 아양기찻길",
+    "cycling_use": "금호강 아양기찻길 구간과 묶는 코스 후보(갓바위는 계단 도보). 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 81번 (2026-12-10 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=5245ccd3-c109-49d4-8bb3-c7a7793a85a3"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=3acneCnZW4A"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 00:00~24:00 · 쉬는 날 연중무휴 ※ 기상여건에 따라 출입통제 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GB-Gyeongsan-Gatbawi-102/809e313802.jpg",
+      "thumb": "photos/KR-GB-Gyeongsan-Gatbawi-102/809e313802_t.jpg",
+      "credit": "한국관광공사 · 앙지뉴 필름 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Gyeongsan-Gatbawi-102/fa0ea2bb6c.jpg",
+      "thumb": "photos/KR-GB-Gyeongsan-Gatbawi-102/fa0ea2bb6c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Gyeongsan-Gatbawi-102/279839cdb6.jpg",
+      "thumb": "photos/KR-GB-Gyeongsan-Gatbawi-102/279839cdb6_t.jpg",
+      "credit": "한국관광공사 · 앙지뉴 필름 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Seogu-Hanbat-103",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3862516,
+     36.3685826
+    ]
+   },
+   "properties": {
+    "name": "대전 한밭수목원",
+    "short_name": "한밭수목원",
+    "aliases": [
+     "대전 한밭수목원 · 엑스포다리(갑천 물빛광장) · 뿌리공원",
+     "한밭수목원",
+     "엑스포다리",
+     "한빛탑",
+     "갑천 자전거길",
+     "뿌리공원",
+     "한국족보박물관"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "서구",
+    "address": "대전광역시 서구 둔산대로 169",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "수목원",
+     "강변",
+     "야경 연계"
+    ],
+    "main_attraction": "도심 수목원과 갑천 엑스포다리 야경",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 수목원 꽃·가을 단풍 & 사계절 갑천 엑스포다리 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 엑스포다리(갑천 물빛광장), 뿌리공원",
+    "cycling_use": "갑천 자전거길 평지 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 82번 (2026-12-10 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=88e99ca3-8e16-469c-a753-45ecba45573e"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=QjhAEhJEK28"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [4월~10월(하절기)] - 동원 05:00~21:00 (입장 마감 20:00)- 서원 05:00~21:00 (입장 마감 20:00)- 열대식물원 09:00~18:00 (입장 마감 17:30)[11월~3월(동절기)]- 동원 07:00~19:00 (입장 마감 18:00)- 서원 07:00~19:00 (입장 마감 18:00)- 열대식물원 09:00~18:00 (입장 마감 17:30)※ 자세한 사항은 홈페이지 참조 · 쉬는 날 [동원, 열대식물원] 매주 월요일[서원] 매주 화요일 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Seogu-Hanbat-103/0eb52ced75.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Hanbat-103/0eb52ced75_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Seogu-Hanbat-103/21c3677747.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Hanbat-103/21c3677747_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Seogu-Hanbat-103/09783e415e.jpg",
+      "thumb": "photos/KR-DJ-Seogu-Hanbat-103/09783e415e_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Yeongdeungpo-Seonyudo-104",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9024276,
+     37.5422375
+    ]
+   },
+   "properties": {
+    "name": "서울 선유도공원",
+    "short_name": "선유도공원",
+    "aliases": [
+     "서울 선유도공원(폐정수장 수생정원) · 하늘공원 억새능선 · 양화 한강길",
+     "선유도공원",
+     "시간의 정원",
+     "하늘공원",
+     "난지한강공원",
+     "양화대교"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "영등포구",
+    "address": "서울특별시 영등포구 선유로 343 (당산동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "수생정원",
+     "강변",
+     "억새 연계",
+     "노을"
+    ],
+    "main_attraction": "옛 정수장을 고친 한강 위 정원. 하늘공원 억새와 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 가을 하늘공원 은빛 억새·빗소리 정원 & 사계절 한강 노을 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 하늘공원 억새능선, 양화 한강길",
+    "cycling_use": "한강 자전거길 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 83번 (2026-12-10 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=25ec663c-bfa9-4f22-97e9-919f622f8dbf"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=wdCWLtJ339U"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 06:00~24:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/cd4ca240f0.jpg",
+      "thumb": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/cd4ca240f0_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/f2cd2672ee.jpg",
+      "thumb": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/f2cd2672ee_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/098a76f0de.jpg",
+      "thumb": "photos/KR-SE-Yeongdeungpo-Seonyudo-104/098a76f0de_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GJ-Gwangsan-Wolbong-105",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.7451869,
+     35.2358263
+    ]
+   },
+   "properties": {
+    "name": "광주 월봉서원",
+    "short_name": "월봉서원",
+    "aliases": [
+     "광주 월봉서원(빙월당) · 황룡강 장록습지(국가습지) · 송산유원지",
+     "월봉서원",
+     "빙월당",
+     "너브실마을",
+     "황룡강 장록습지",
+     "장록습지",
+     "송산유원지"
+    ],
+    "country": "대한민국",
+    "region_1": "광주광역시",
+    "region_2": "광산구",
+    "address": "광주광역시 광산구 광곡길 133",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "한옥 서원",
+     "역사 유적",
+     "강변 습지 연계"
+    ],
+    "main_attraction": "기대승을 기리는 한옥 서원과 황룡강 장록습지",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄~가을 서원 다도 체험 & 겨울 물안개 피어오르는 도심 국가습지 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 황룡강 장록습지(국가습지), 송산유원지",
+    "cycling_use": "황룡강 생태길 평지 라이딩과 묶는 목적지. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 84번 (2026-12-11 등록)",
+    "official_source_urls": [
+     "https://www.gwangsan.go.kr/culture/clturTourView.do?pageId=culture7&directYn=Y&tourSn=362"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=17dVcmzEUFk"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GJ-Gwangsan-Wolbong-105/769656e033.jpg",
+      "thumb": "photos/KR-GJ-Gwangsan-Wolbong-105/769656e033_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Gwangsan-Wolbong-105/3b4e37bfbe.jpg",
+      "thumb": "photos/KR-GJ-Gwangsan-Wolbong-105/3b4e37bfbe_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Gwangsan-Wolbong-105/286ee74395.jpg",
+      "thumb": "photos/KR-GJ-Gwangsan-Wolbong-105/286ee74395_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SJ-Yeonseo-Gobok-106",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2274661,
+     36.599963
+    ]
+   },
+   "properties": {
+    "name": "세종 고복자연공원",
+    "short_name": "고복자연공원",
+    "aliases": [
+     "세종 고복자연공원(고복저수지 수변길) · 베어트리파크 · 조천 연꽃공원",
+     "고복자연공원",
+     "고복저수지",
+     "민락정",
+     "베어트리파크",
+     "조천 연꽃공원"
+    ],
+    "country": "대한민국",
+    "region_1": "세종특별자치시",
+    "region_2": "세종시",
+    "address": "세종특별자치시 연서면 도신고복로 586",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "저수지",
+     "벚꽃",
+     "단풍",
+     "정원 연계"
+    ],
+    "main_attraction": "고복저수지 수변 데크길과 물가 정자",
+    "best_season": [
+     "4월~5월",
+     "11월"
+    ],
+    "season_detail": "목록 기재: 4월~5월 고복저수지 벚꽃·베어트리파크 철쭉 & 11월 송백 분재·단풍 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 베어트리파크, 조천 연꽃공원",
+    "cycling_use": "조천변 자전거길과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 85번 (2026-12-11 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=24dc8003-7616-4fcf-870d-0405e1a06543"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=HU1fpE6l06g"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Siheung-Gaetgol-107",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.7812406,
+     37.3897711
+    ]
+   },
+   "properties": {
+    "name": "시흥 갯골생태공원",
+    "short_name": "갯골생태공원",
+    "aliases": [
+     "시흥 갯골생태공원(내만 갯벌·흔들전망대) · 오이도 낙조 · 물왕호수",
+     "시흥 갯골생태공원",
+     "갯골생태공원",
+     "흔들전망대",
+     "시흥 갯골염전",
+     "오이도",
+     "오이도 빨강등대",
+     "물왕호수"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "시흥시",
+    "address": "경기도 시흥시 동서로 287 (장곡동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "갈대",
+     "억새",
+     "갯벌",
+     "전망대",
+     "낙조 연계"
+    ],
+    "main_attraction": "구불구불한 내만 갯골과 나선형 흔들전망대",
+    "best_season": [
+     "9월~11월"
+    ],
+    "season_detail": "목록 기재: 9월~11월 갈대·칠면초·억새 & 사계절 서해 오이도 일몰 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 오이도 낙조, 물왕호수",
+    "cycling_use": "시흥 그린웨이로 오이도까지 이어 가는 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 86번 (2026-12-11 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=5e0fc946-c22f-41ce-b8e8-bca5f311fe02"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=uoIr7Oap-WQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Siheung-Gaetgol-107/a25fbbc5c9.jpg",
+      "thumb": "photos/KR-GG-Siheung-Gaetgol-107/a25fbbc5c9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Siheung-Gaetgol-107/eee884294b.jpg",
+      "thumb": "photos/KR-GG-Siheung-Gaetgol-107/eee884294b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Siheung-Gaetgol-107/5482041dff.jpg",
+      "thumb": "photos/KR-GG-Siheung-Gaetgol-107/5482041dff_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Goseong-Hwajinpo-108",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.4390957,
+     38.4787852
+    ]
+   },
+   "properties": {
+    "name": "고성 화진포",
+    "short_name": "화진포",
+    "aliases": [
+     "고성 화진포(석호·역사별장) · 능파대(타포니 기암) · 청간정",
+     "화진포",
+     "화진포의 성",
+     "김일성 별장",
+     "능파대",
+     "문암리 능파대",
+     "청간정"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "고성군",
+    "address": "강원특별자치도 고성군 거진읍 현내면",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "호수",
+     "해안",
+     "솔숲",
+     "역사"
+    ],
+    "main_attraction": "바다와 맞닿은 석호와 솔숲, 옛 별장들",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 맑은 동해 파도와 100년 금강송 솔숲·호수 물안개 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 능파대(타포니 기암), 청간정",
+    "cycling_use": "화진포 호수 둘레 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 87번 (2026-12-11 등록)",
+    "official_source_urls": [
+     "https://www.gwgs.go.kr/tour/sub01_0502.do"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=a93CS3LbiE4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [매년 7~8월 일반해변]- 06:00~24:00 [마을관리해변]- 06:00~22:00[역사안보전시관 및 생태박물관]- 하절기 09:00~18:00- 동절기 09:00~17:30 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Goseong-Hwajinpo-108/929414d420.jpg",
+      "thumb": "photos/KR-GW-Goseong-Hwajinpo-108/929414d420_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Goseong-Hwajinpo-108/3394bf24a5.jpg",
+      "thumb": "photos/KR-GW-Goseong-Hwajinpo-108/3394bf24a5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Goseong-Hwajinpo-108/6afc23a646.jpg",
+      "thumb": "photos/KR-GW-Goseong-Hwajinpo-108/6afc23a646_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Buyeo-Gungnamji-109",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9123109,
+     36.2697028
+    ]
+   },
+   "properties": {
+    "name": "부여 궁남지",
+    "short_name": "궁남지",
+    "aliases": [
+     "부여 궁남지(포룡정 야경) · 부소산성 낙화암 · 정림사지 오층석탑 · 백마강 길",
+     "궁남지",
+     "포룡정",
+     "부소산성",
+     "낙화암",
+     "고란사",
+     "정림사지",
+     "백마강"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "부여군",
+    "address": "충청남도 부여군 부여읍 궁남로 52",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "연꽃",
+     "역사 유적",
+     "연못 정원",
+     "야경"
+    ],
+    "main_attraction": "연못 가운데 정자 포룡정과 여름 연꽃, 야경",
+    "best_season": [
+     "7월",
+     "9월~2월"
+    ],
+    "season_detail": "목록 기재: 7월 궁남지 연꽃 만개 · 가을 단풍·겨울 고요한 백제 유적 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 부소산성 낙화암, 정림사지 오층석탑, 백마강 길",
+    "cycling_use": "백마강 금강자전거길과 묶는 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 88번 (2026-12-11 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=27f3c810-b34f-4237-a62f-22f040c6e874"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=kFnDfe1_kyQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CN-Buyeo-Gungnamji-109/471641f870.jpg",
+      "thumb": "photos/KR-CN-Buyeo-Gungnamji-109/471641f870_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Buyeo-Gungnamji-109/9827046eda.jpg",
+      "thumb": "photos/KR-CN-Buyeo-Gungnamji-109/9827046eda_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Buyeo-Gungnamji-109/e91707a26a.jpg",
+      "thumb": "photos/KR-CN-Buyeo-Gungnamji-109/e91707a26a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Ongjin-Mokseom-110",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5327,
+     37.2289
+    ]
+   },
+   "properties": {
+    "name": "인천 선재도 목섬",
+    "short_name": "선재도 목섬",
+    "aliases": [
+     "인천 선재도 목섬(모세의 바닷길) · 영흥도 십리포 소사나무숲",
+     "선재도",
+     "목섬",
+     "영흥도",
+     "십리포해변",
+     "소사나무 군락",
+     "측도"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "옹진군",
+    "address": "인천광역시 옹진군 영흥면 선재리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "섬",
+     "바닷길",
+     "낙조"
+    ],
+    "main_attraction": "썰물 때 모랫길이 열려 걸어 들어가는 작은 섬",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 간조 때 열리는 모래 바닷길 & 가을~겨울 서해 낙조 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 영흥도 십리포 소사나무숲",
+    "cycling_use": "선재도·영흥도 해안도로 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "물때(썰물 시간)",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 89번 (2026-12-13 등록)",
+    "official_source_urls": [
+     "https://www.incheontour.or.kr/place-seonjae"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=KKQmRZv7grI"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-IC-Ongjin-Mokseom-110/44beafaf99.jpg",
+      "thumb": "photos/KR-IC-Ongjin-Mokseom-110/44beafaf99_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Ongjin-Mokseom-110/d0a67d1ba9.jpg",
+      "thumb": "photos/KR-IC-Ongjin-Mokseom-110/d0a67d1ba9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Seogwipo-Saryeoni-111",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6792747,
+     33.3989394
+    ]
+   },
+   "properties": {
+    "name": "제주 사려니숲길",
+    "short_name": "사려니숲길",
+    "aliases": [
+     "제주 사려니숲길(삼나무 화산송이길) · 1100고지 습지 · 한담해안산책로",
+     "사려니숲길",
+     "1100고지 습지",
+     "1100고지",
+     "한담해안산책로",
+     "애월 한담"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "서귀포시",
+    "address": "제주특별자치도 서귀포시 표선면 가시리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "숲길",
+     "고원 습지 연계",
+     "설경 연계"
+    ],
+    "main_attraction": "삼나무 숲과 붉은 화산송이 길. 1100고지 설경과 묶는 코스",
+    "best_season": [
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 12월~2월 1100고지 상고대 설경 & 비 오는 날 사려니숲길 짙은 녹음 ASMR (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 1100고지 습지, 한담해안산책로",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 90번 (2026-12-13 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=620c7f3c-f0a9-48d5-a331-aef869277edf"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ycru2n7ZZdQ"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~17:00 ※ 안전한 산행을 위하여 아래 시간 이후 입산 통제- 하절기(4월~9월) 14:00- 동절기(10월~3월) 12:00 · 쉬는 날 연중무휴 (단, 우천 및 폭설 시 통행 제한 있을 수 있으므로 방문 전 유선 확인 필요) (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Seogwipo-Saryeoni-111/fbbadfb3e8.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Saryeoni-111/fbbadfb3e8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Seogwipo-Saryeoni-111/a5414e7fdb.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Saryeoni-111/a5414e7fdb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Seogwipo-Saryeoni-111/aa1e9dcbd9.jpg",
+      "thumb": "photos/KR-JJ-Seogwipo-Saryeoni-111/aa1e9dcbd9_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Chungju-Sujupalbong-112",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.9242046,
+     36.8982703
+    ]
+   },
+   "properties": {
+    "name": "충주 수주팔봉",
+    "short_name": "수주팔봉",
+    "aliases": [
+     "충주 수주팔봉(달천강 칼바위 절벽) · 활옥동굴(지하 호수 카약) · 탄금호 무지개길",
+     "수주팔봉",
+     "수주팔봉 전망대",
+     "활옥동굴",
+     "탄금호",
+     "탄금호 무지개길",
+     "중앙탑사적공원"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "충주시",
+    "address": "충청북도 충주시 살미면",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "강변",
+     "기암 절벽",
+     "출렁다리 전망"
+    ],
+    "main_attraction": "달천 물가에 솟은 바위 봉우리와 출렁다리",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 동굴 11~15℃ 사계절 카약 & 봄~가을 달천강 물안개·무지개길 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 활옥동굴(지하 호수 카약), 탄금호 무지개길",
+    "cycling_use": "탄금호·남한강 자전거길과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 91번 (2026-12-13 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dae856cf-dc4a-4433-aae4-acb31db15312"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=w33OmYfCi9o"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Chungju-Sujupalbong-112/0ce3c8ea0b.jpg",
+      "thumb": "photos/KR-CB-Chungju-Sujupalbong-112/0ce3c8ea0b_t.jpg",
+      "credit": "한국관광공사 · 윤진호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Chungju-Sujupalbong-112/eead3f6c83.jpg",
+      "thumb": "photos/KR-CB-Chungju-Sujupalbong-112/eead3f6c83_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Chungju-Sujupalbong-112/ff152a56ff.jpg",
+      "thumb": "photos/KR-CB-Chungju-Sujupalbong-112/ff152a56ff_t.jpg",
+      "credit": "한국관광공사 · 최현호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Yeoju-Silleuksa-113",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.6596791,
+     37.297195
+    ]
+   },
+   "properties": {
+    "name": "여주 신륵사",
+    "short_name": "신륵사",
+    "aliases": [
+     "여주 신륵사(남한강 강변 사찰) · 강천섬(은행나무 잔디섬) · 세종대왕릉(영릉)",
+     "신륵사",
+     "강월헌",
+     "강천섬",
+     "강천섬 유원지",
+     "세종대왕릉",
+     "여주 영릉"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "여주시",
+    "address": "경기도 여주시 신륵사길 73 (천송동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "강변 사찰",
+     "은행나무 연계",
+     "억새"
+    ],
+    "main_attraction": "남한강 바위 위 정자 강월헌이 있는 사찰. 강천섬 은행나무와 묶는 코스",
+    "best_season": [
+     "10월 말~11월 중순"
+    ],
+    "season_detail": "목록 기재: 10월 말~11월 중순 강천섬 황금 은행나무·억새 & 사계절 남한강 강변 라이딩 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 강천섬(은행나무 잔디섬), 세종대왕릉(영릉)",
+    "cycling_use": "남한강 자전거길 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 92번 (2026-12-13 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=08291b2d-01ed-4f02-bfe6-1c04d3e7a316"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ImqX2sW0cWI"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 08:00~18:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Yeoju-Silleuksa-113/d6f4f05787.jpg",
+      "thumb": "photos/KR-GG-Yeoju-Silleuksa-113/d6f4f05787_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Yeoju-Silleuksa-113/c88157ac16.jpg",
+      "thumb": "photos/KR-GG-Yeoju-Silleuksa-113/c88157ac16_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Yeoju-Silleuksa-113/0aa17e2135.jpg",
+      "thumb": "photos/KR-GG-Yeoju-Silleuksa-113/0aa17e2135_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Geumjeong-Beomeosa-114",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0702466,
+     35.2838303
+    ]
+   },
+   "properties": {
+    "name": "부산 범어사",
+    "short_name": "범어사",
+    "aliases": [
+     "부산 범어사(금정산 천년 고찰) · 금정산성 북문 능선 · 회동수원지 편백숲",
+     "범어사",
+     "금정산성",
+     "고당봉",
+     "회동수원지",
+     "땅뫼산 황토숲길",
+     "오륜대"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "금정구",
+    "address": "부산광역시 금정구 범어사로 250 (청룡동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "억새 연계",
+     "숲길"
+    ],
+    "main_attraction": "금정산 자락의 큰 절. 금정산성 능선과 회동수원지 숲길로 이어진다",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 등나무 군락·가을 산성 억새·겨울 고요한 편백숲 호반길 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 금정산성 북문 능선, 회동수원지 편백숲",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 93번 (2026-12-13 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=61be2ddb-fa4b-41f3-bf63-8a40e0308aa6"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=BFOC8KIFbCw"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 08:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-BS-Geumjeong-Beomeosa-114/6fdfb8e5e2.jpg",
+      "thumb": "photos/KR-BS-Geumjeong-Beomeosa-114/6fdfb8e5e2_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Geumjeong-Beomeosa-114/86fb410ded.jpg",
+      "thumb": "photos/KR-BS-Geumjeong-Beomeosa-114/86fb410ded_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Geumjeong-Beomeosa-114/82815b2824.jpg",
+      "thumb": "photos/KR-BS-Geumjeong-Beomeosa-114/82815b2824_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DG-Junggu-Cheongna-115",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.5849555,
+     35.8666074
+    ]
+   },
+   "properties": {
+    "name": "대구 근대골목 청라언덕",
+    "short_name": "대구 근대골목 청라언덕",
+    "aliases": [
+     "대구 근대골목(청라언덕·계산성당) · 서문시장 야시장 · 앞산 전망대",
+     "대구 근대골목",
+     "청라언덕",
+     "계산성당",
+     "이상화 고택",
+     "서문시장",
+     "앞산 전망대"
+    ],
+    "country": "대한민국",
+    "region_1": "대구광역시",
+    "region_2": "중구",
+    "address": "대구광역시 중구 달구벌대로 2029 (동산동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "근대 건축",
+     "역사 거리",
+     "야경 연계"
+    ],
+    "main_attraction": "붉은 벽돌 선교사 주택과 계산성당을 잇는 근대골목",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 청라언덕 담쟁이·가을 은행나무 & 연중 앞산 전망대 도심 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 서문시장 야시장, 앞산 전망대",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 94번 (2026-12-14 등록)",
+    "official_source_urls": [
+     "https://access.visitkorea.or.kr/cos/detail.do?cotId=c5c706b5-d0c2-4447-b19b-ab515506f85f"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=21parmhaEjk"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DG-Junggu-Cheongna-115/cdcd30578a.jpg",
+      "thumb": "photos/KR-DG-Junggu-Cheongna-115/cdcd30578a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Junggu-Cheongna-115/5c3b864686.jpg",
+      "thumb": "photos/KR-DG-Junggu-Cheongna-115/5c3b864686_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Junggu-Cheongna-115/f37760250b.jpg",
+      "thumb": "photos/KR-DG-Junggu-Cheongna-115/f37760250b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-US-Ulju-Ganwoljae-116",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0453559,
+     35.5482015
+    ]
+   },
+   "properties": {
+    "name": "울산 영남알프스 간월재",
+    "short_name": "간월재",
+    "aliases": [
+     "울산 영남알프스 간월재(억새 능선) · 가지산 석남사 · 자수정 동굴나라",
+     "영남알프스",
+     "간월재",
+     "신불산",
+     "가지산",
+     "석남사",
+     "자수정 동굴나라"
+    ],
+    "country": "대한민국",
+    "region_1": "울산광역시",
+    "region_2": "울주군",
+    "address": "울산광역시 울주군 상북면 간월산길 614",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "억새",
+     "고갯길",
+     "업힐",
+     "산악 전망"
+    ],
+    "main_attraction": "산 능선 안부에 펼쳐진 억새 평원",
+    "best_season": [
+     "10월~11월",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 10월~11월 간월재 은빛 억새 능선 · 겨울 가지산 설경 · 사계절 동굴 보트 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 가지산 석남사, 자수정 동굴나라",
+    "cycling_use": "임도로 오르는 MTB·그래블 업힐 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 95번 (2026-12-14 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=edf2e918-8d6f-49ab-8ee9-3c05b12e99a1"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=52Uf-DCi4wI"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-US-Ulju-Ganwoljae-116/66a38c5da8.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganwoljae-116/66a38c5da8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Ganwoljae-116/8295d627bb.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganwoljae-116/8295d627bb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-US-Ulju-Ganwoljae-116/b6df026688.jpg",
+      "thumb": "photos/KR-US-Ulju-Ganwoljae-116/b6df026688_t.jpg",
+      "credit": "한국관광공사 · 방현혁 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Gwangjin-Achasan-117",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.09568,
+     37.5624108
+    ]
+   },
+   "properties": {
+    "name": "서울 아차산",
+    "short_name": "아차산",
+    "aliases": [
+     "서울 아차산(고구려 보루·한강 일출) · 서울숲 · 뚝섬 한강길",
+     "아차산",
+     "아차산 해맞이광장",
+     "아차산 동행숲길",
+     "서울숲",
+     "뚝섬한강공원",
+     "뚝섬 자벌레"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "광진구",
+    "address": "서울특별시 광진구 긴고랑로 213 (중곡동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출",
+     "산 능선 전망",
+     "역사 유적"
+    ],
+    "main_attraction": "고구려 보루가 남은 완만한 능선에서 보는 한강 일출",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 한강 아침 일출·눈꽃 능선 & 가을 서울숲 단풍 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 서울숲, 뚝섬 한강길",
+    "cycling_use": "뚝섬 한강 자전거길과 묶는 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 96번 (2026-12-14 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ecc7c42d-d479-4919-85ce-837e7cc21b45"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=sgCyS3IK7Q4"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SE-Gwangjin-Achasan-117/3be9045b20.jpg",
+      "thumb": "photos/KR-SE-Gwangjin-Achasan-117/3be9045b20_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Gwangjin-Achasan-117/32370466b5.jpg",
+      "thumb": "photos/KR-SE-Gwangjin-Achasan-117/32370466b5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Gwangjin-Achasan-117/a26d6395ed.jpg",
+      "thumb": "photos/KR-SE-Gwangjin-Achasan-117/a26d6395ed_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Donggu-Sojedong-118",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4392669,
+     36.3341794
+    ]
+   },
+   "properties": {
+    "name": "대전 소제동 철도관사촌",
+    "short_name": "소제동 철도관사촌",
+    "aliases": [
+     "대전 소제동 철도관사촌 · 옛 충남도청(근현대사전시관) · 만인산 태실 숲길",
+     "소제동 철도관사촌",
+     "솔랑시울길",
+     "대전근현대사전시관",
+     "구 충남도청",
+     "만인산"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "동구",
+    "address": "대전광역시 동구 소제동 일원",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "레트로 마을",
+     "근대 건축"
+    ],
+    "main_attraction": "옛 철도 관사를 고친 카페 골목",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 비 오는 날 소제동 골목 & 가을~겨울 만인산 숲길 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 옛 충남도청(근현대사전시관), 만인산 태실 숲길",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 97번 (2026-12-14 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ca081096-88c9-46a4-adc6-721a6f7915b5"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=04ENRCYReVY"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Donggu-Sojedong-118/1999e8ac28.jpg",
+      "thumb": "photos/KR-DJ-Donggu-Sojedong-118/1999e8ac28_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Donggu-Sojedong-118/0d973bf20f.jpg",
+      "thumb": "photos/KR-DJ-Donggu-Sojedong-118/0d973bf20f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SJ-Jeondong-Dwiungbak-119",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2591554,
+     36.6758878
+    ]
+   },
+   "properties": {
+    "name": "세종 뒤웅박고을",
+    "short_name": "뒤웅박고을",
+    "aliases": [
+     "세종 뒤웅박고을(전통 장독대 정원) · 운주산성 · 세종중앙공원",
+     "뒤웅박고을",
+     "세종전통장류박물관",
+     "운주산성",
+     "세종중앙공원",
+     "장남들광장"
+    ],
+    "country": "대한민국",
+    "region_1": "세종특별자치시",
+    "region_2": "세종시",
+    "address": "세종특별자치시 전동면 배일길 90-43",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "전통 장독대",
+     "정원"
+    ],
+    "main_attraction": "운주산 자락에 장독이 줄지어 선 전통장 테마 공간",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 가을~겨울 수천 개 장독대 위 햇살·설경 & 봄~가을 중앙공원 라이딩 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 운주산성, 세종중앙공원",
+    "cycling_use": "세종중앙공원 자전거길과 묶는 코스 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 98번 (2026-12-14 등록)",
+    "official_source_urls": [
+     "https://access.visitkorea.or.kr/ms/detail.do?cotId=006c5fe4-976f-4993-9a74-1ae84e2df483"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=qFqDR1Ddi6s"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 11:30~20:00 · 쉬는 날 매주 화요일 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GJ-Namgu-Sajik-120",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9114888,
+     35.1416138
+    ]
+   },
+   "properties": {
+    "name": "광주 사직공원 전망타워",
+    "short_name": "사직공원 전망타워",
+    "aliases": [
+     "광주 사직공원 전망타워 · 전일빌딩245 · 대인예술시장(야시장)",
+     "사직공원 전망타워",
+     "전일빌딩245",
+     "대인예술시장",
+     "대인시장",
+     "5·18민주광장"
+    ],
+    "country": "대한민국",
+    "region_1": "광주광역시",
+    "region_2": "남구",
+    "address": "광주광역시 남구 사직길 49-1 (사동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "전망대",
+     "야경",
+     "노을"
+    ],
+    "main_attraction": "광주 구도심과 무등산을 둘러보는 전망타워",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 일몰~블루아워 사직공원 360도 파노라마 & 주말 밤 대인예술야시장 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 전일빌딩245, 대인예술시장(야시장)",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 99번 (2026-12-17 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ed22ac19-ce77-42ec-8641-e18ebcf15611"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=mOFh1nxA3Uo"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~22:00 (입장 마감 21:40) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GJ-Namgu-Sajik-120/e6b5fab149.jpg",
+      "thumb": "photos/KR-GJ-Namgu-Sajik-120/e6b5fab149_t.jpg",
+      "credit": "한국관광공사 · 이창훈 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Namgu-Sajik-120/155ebb9c63.jpg",
+      "thumb": "photos/KR-GJ-Namgu-Sajik-120/155ebb9c63_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GJ-Namgu-Sajik-120/1f33506eec.jpg",
+      "thumb": "photos/KR-GJ-Namgu-Sajik-120/1f33506eec_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Samcheok-Jangho-121",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.3142,
+     37.2859
+    ]
+   },
+   "properties": {
+    "name": "삼척 장호항",
+    "short_name": "장호항",
+    "aliases": [
+     "삼척 장호항(투명 카약 만) · 초곡용굴촛대바위길 · 대이리 환선굴",
+     "장호항",
+     "삼척해상케이블카",
+     "초곡용굴촛대바위길",
+     "환선굴",
+     "대이리 동굴지대"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "삼척시",
+    "address": "강원특별자치도 삼척시 근덕면 장호리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안",
+     "항구",
+     "동굴 연계"
+    ],
+    "main_attraction": "맑은 바다의 투명 카약으로 알려진 항구. 초곡용굴촛대바위길과 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 여름 에메랄드 투명 카약 & 겨울 웅장한 파도 촛대바위·석회암 동굴 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 초곡용굴촛대바위길, 대이리 환선굴",
+    "cycling_use": "동해안 자전거길 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 100번 (2026-12-17 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1d8ab093-b216-4ae1-b69f-809e982c1a13"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=G70ykk_AKwk"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GW-Samcheok-Jangho-121/dc7845a799.jpg",
+      "thumb": "photos/KR-GW-Samcheok-Jangho-121/dc7845a799_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Samcheok-Jangho-121/e0c636a555.jpg",
+      "thumb": "photos/KR-GW-Samcheok-Jangho-121/e0c636a555_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Samcheok-Jangho-121/b93a9309f0.jpg",
+      "thumb": "photos/KR-GW-Samcheok-Jangho-121/b93a9309f0_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Taean-Sinduri-122",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.1967,
+     36.8451
+    ]
+   },
+   "properties": {
+    "name": "태안 신두리 해안사구",
+    "short_name": "신두리 해안사구",
+    "aliases": [
+     "태안 신두리 해안사구(모래언덕) · 천리포수목원 · 꽃지 할미할아비바위",
+     "신두리 해안사구",
+     "신두리 사구센터",
+     "천리포수목원",
+     "꽃지해수욕장",
+     "할미할아비바위"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "태안군",
+    "address": "충청남도 태안군 원북면 신두리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안 사구",
+     "천연기념물",
+     "낙조 연계"
+    ],
+    "main_attraction": "바람이 만든 바닷가 모래언덕. 천리포수목원·꽃지 낙조와 묶는 코스",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 바람결 모래언덕·목련 준비 바다 정원 & 연중 서해 꽃지 낙조 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 천리포수목원, 꽃지 할미할아비바위",
+    "cycling_use": "태안 해안 라이딩의 정차점. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 101번 (2026-12-17 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0441ddca-b215-45de-a159-eddbb9624123"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=EOoFq86hkzU"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 - 하절기(3월~10월) 09:00~18:00- 동절기(11월~2월) 09:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CN-Taean-Sinduri-122/3bce1c90c9.jpg",
+      "thumb": "photos/KR-CN-Taean-Sinduri-122/3bce1c90c9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Taean-Sinduri-122/62b645245e.jpg",
+      "thumb": "photos/KR-CN-Taean-Sinduri-122/62b645245e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Taean-Sinduri-122/ca35f00659.jpg",
+      "thumb": "photos/KR-CN-Taean-Sinduri-122/ca35f00659_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Jeju-Udo-123",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9550015,
+     33.5072572
+    ]
+   },
+   "properties": {
+    "name": "제주 우도",
+    "short_name": "제주 우도",
+    "aliases": [
+     "제주 우도(검멀레 해식동굴·서빈백사) · 섭지코지(유민미술관)",
+     "우도",
+     "검멀레해변",
+     "동안경굴",
+     "서빈백사",
+     "우도봉",
+     "섭지코지",
+     "유민미술관"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 우도면",
+    "coordinate_status": "OSM 위치 기준 좌표 — 진입 지점 재확인 필요",
+    "category": [
+     "섬",
+     "해안",
+     "유채",
+     "억새"
+    ],
+    "main_attraction": "검멀레 해변과 서빈백사가 있는 섬. 배로 들어간다",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 4월 유채꽃·가을 억새 & 겨울 맑은 에메랄드 해안 섬 일주 라이딩 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 섭지코지(유민미술관)",
+    "cycling_use": "섬 해안도로 일주 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "배편 시간·자전거 선적",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 102번 (2026-12-17 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9e32f858-e199-4e5a-9775-13f3b45dc557"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=FxYxVs6IoQU"
+    ],
+    "verification_status": "주소·좌표는 지도 위치 기준. 운영시간 미확인. 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Jeju-Udo-123/e48c597042.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Udo-123/e48c597042_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Jeju-Udo-123/e9603c9b8b.jpg",
+      "thumb": "photos/KR-JJ-Jeju-Udo-123/e9603c9b8b_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Ganghwa-Bomunsa-124",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3209574,
+     37.688287
+    ]
+   },
+   "properties": {
+    "name": "강화 석모도 보문사",
+    "short_name": "석모도 보문사",
+    "aliases": [
+     "강화 석모도 보문사(눈썹바위 마애석불) · 마니산 참성단 · 장화리 낙조",
+     "석모도",
+     "보문사",
+     "눈썹바위",
+     "마니산",
+     "참성단",
+     "장화리 일몰조망지"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "강화군",
+    "address": "인천광역시 강화군 삼산남로828번길 44 보문사",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "사찰",
+     "바다 전망",
+     "낙조"
+    ],
+    "main_attraction": "눈썹바위 아래 마애석불과 서해 낙조 전망",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 서해 낙조·고요한 해안 사찰 & 봄·가을 마니산 능선 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 마니산 참성단, 장화리 낙조",
+    "cycling_use": "석모대교를 건너는 해안도로 라이딩 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 103번 (2026-12-17 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=97184c54-fb23-4f53-a399-445a66d2e81e"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=17RpFaewam8"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~18:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-IC-Ganghwa-Bomunsa-124/91c39b55e6.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Bomunsa-124/91c39b55e6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Ganghwa-Bomunsa-124/aa2c4482db.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Bomunsa-124/aa2c4482db_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Ganghwa-Bomunsa-124/cf126c8128.jpg",
+      "thumb": "photos/KR-IC-Ganghwa-Bomunsa-124/cf126c8128_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Goesan-Sanmagi-125",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.8397451,
+     36.7693621
+    ]
+   },
+   "properties": {
+    "name": "괴산 산막이옛길",
+    "short_name": "산막이옛길",
+    "aliases": [
+     "괴산 산막이옛길(연하협 구름다리) · 화양구곡 · 문광저수지",
+     "산막이옛길",
+     "연하협 구름다리",
+     "괴산호",
+     "화양구곡",
+     "문광저수지"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "괴산군",
+    "address": "충청북도 괴산군 칠성면 명태재로외사4길 1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "호반",
+     "은행나무 연계",
+     "계곡 연계"
+    ],
+    "main_attraction": "괴산호 절벽을 따라 걷는 호반 데크길. 문광저수지 은행나무와 묶는 코스",
+    "best_season": [
+     "10월 말~11월 초"
+    ],
+    "season_detail": "목록 기재: 10월 말~11월 초 문광저수지 물안개·황금 반영 & 사계절 괴산호 데크 트레킹 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 화양구곡, 문광저수지",
+    "cycling_use": "문광저수지 호반 라이딩과 묶는 코스 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 104번 (2026-12-18 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dcf5582d-b2e2-417d-a08b-b9a96b504418"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=1Nl3TSO_5rA"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-CB-Goesan-Sanmagi-125/81803b9053.jpg",
+      "thumb": "photos/KR-CB-Goesan-Sanmagi-125/81803b9053_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Goesan-Sanmagi-125/e1a5b6a55a.jpg",
+      "thumb": "photos/KR-CB-Goesan-Sanmagi-125/e1a5b6a55a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Goesan-Sanmagi-125/b5854c31ad.jpg",
+      "thumb": "photos/KR-CB-Goesan-Sanmagi-125/b5854c31ad_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Jongno-Myeongnyundang-126",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9957,
+     37.5861
+    ]
+   },
+   "properties": {
+    "name": "서울 성균관 명륜당",
+    "short_name": "성균관 명륜당",
+    "aliases": [
+     "서울 성균관 명륜당(500년 은행나무) · 창경궁 대온실 · 낙산 야경",
+     "성균관 명륜당",
+     "서울 문묘",
+     "창경궁 대온실",
+     "춘당지",
+     "낙산공원",
+     "이화동"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "종로구",
+    "address": "서울특별시 종로구 명륜3가",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "은행나무",
+     "역사 유적",
+     "야경 연계"
+    ],
+    "main_attraction": "마당을 채우는 오래된 은행나무의 가을. 창경궁 대온실·낙산과 묶는 도보 코스",
+    "best_season": [
+     "11월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 11월 명륜당 500년 노란 은행나무 & 연중 창경궁 대온실·낙산 야경 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 창경궁 대온실, 낙산 야경",
+    "cycling_use": "목록에서 도보 위주(OFF BIKE)로 분류된 곳. 라이딩 중 들르거나 별도 도보 일정으로 활용. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 105번 (2026-12-18 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=30d079ee-0ab3-4a1f-b66e-c513d5a7d76a"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=lUEqBtGCeYE"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [3월~10월] 09:00~18:00[11월~2월] 09:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-SE-Jongno-Myeongnyundang-126/70bced8c25.jpg",
+      "thumb": "photos/KR-SE-Jongno-Myeongnyundang-126/70bced8c25_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Jongno-Myeongnyundang-126/9a8dd03802.jpg",
+      "thumb": "photos/KR-SE-Jongno-Myeongnyundang-126/9a8dd03802_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Jongno-Myeongnyundang-126/dfe66fb96b.jpg",
+      "thumb": "photos/KR-SE-Jongno-Myeongnyundang-126/dfe66fb96b_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 박성근 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Namgu-Igidae-127",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.1278,
+     35.1182
+    ]
+   },
+   "properties": {
+    "name": "부산 이기대 해안산책로",
+    "short_name": "이기대 해안산책로",
+    "aliases": [
+     "부산 이기대 해안산책로 · 오륙도 스카이워크 · 수영강 광안리 길",
+     "이기대 해안산책로",
+     "이기대",
+     "농바위",
+     "오륙도 스카이워크",
+     "오륙도",
+     "수영강"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "남구",
+    "address": "부산광역시 남구 용호동",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안 절벽",
+     "바다 전망",
+     "야경"
+    ],
+    "main_attraction": "해안 절벽길에서 바라보는 광안대교와 해운대 도심",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "목록 기재: 사계절 · 겨울 맑은 파도와 마천루 야경 대비 & 봄 유채꽃 해맞이공원 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 오륙도 스카이워크, 수영강 광안리 길",
+    "cycling_use": "수영강·광안리 자전거길과 묶는 정차점(산책로 자체는 도보). 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 106번 (2026-12-18 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=bbec35d0-16f1-4350-9911-e18716252102"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ycKP8MHeORA"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-BS-Namgu-Igidae-127/07d6221716.jpg",
+      "thumb": "photos/KR-BS-Namgu-Igidae-127/07d6221716_t.jpg",
+      "credit": "한국관광공사 · 부산울산지사 위브부산 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Namgu-Igidae-127/cdf3338aff.jpg",
+      "thumb": "photos/KR-BS-Namgu-Igidae-127/cdf3338aff_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Namgu-Igidae-127/95937ab6e2.jpg",
+      "thumb": "photos/KR-BS-Namgu-Igidae-127/95937ab6e2_t.jpg",
+      "credit": "한국관광공사 · 부산울산지사 위브부산 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Gwangju-Namhansanseong-128",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.1883675,
+     37.4766145
+    ]
+   },
+   "properties": {
+    "name": "경기 광주 남한산성",
+    "short_name": "남한산성",
+    "aliases": [
+     "경기 광주 남한산성(수어장대) · 화담숲(이끼원·숲 정원) · 경안천 습지",
+     "남한산성",
+     "수어장대",
+     "남한산성 행궁",
+     "화담숲",
+     "경안천 습지생태공원"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "광주시",
+    "address": "경기도 광주시 남한산성면 남한산성로 731",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "성곽 유적",
+     "단풍",
+     "설경",
+     "전망"
+    ],
+    "main_attraction": "산 능선을 따라 이어지는 성곽과 수어장대. 화담숲 단풍과 묶는 코스",
+    "best_season": [
+     "9월~11월",
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 가을 화담숲 오색 단풍 & 겨울 눈 덮인 남한산성 성곽 능선 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 화담숲(이끼원·숲 정원), 경안천 습지",
+    "cycling_use": "경안천 자전거길과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "겨울 결빙·통제",
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 107번 (2026-12-18 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=857387b2-ca18-483d-88aa-e21809c04b17"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ZS6mW3KepJ8"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [남한산성 행궁]하절기(4월~10월) 10:00~18:00 동절기(11월~3월) 10:00~17:00 ※ 관람시작시간 30분전 매표 시작, 관람마감시간 30분전 매표 마감 · 쉬는 날 매주 월요일 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-GG-Gwangju-Namhansanseong-128/b4323dc16f.jpg",
+      "thumb": "photos/KR-GG-Gwangju-Namhansanseong-128/b4323dc16f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Gwangju-Namhansanseong-128/3ab281c447.jpg",
+      "thumb": "photos/KR-GG-Gwangju-Namhansanseong-128/3ab281c447_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Gwangju-Namhansanseong-128/394878971b.jpg",
+      "thumb": "photos/KR-GG-Gwangju-Namhansanseong-128/394878971b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Yuseong-Sutonggol-129",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2885783,
+     36.3453003
+    ]
+   },
+   "properties": {
+    "name": "대전 계룡산 수통골",
+    "short_name": "계룡산 수통골",
+    "aliases": [
+     "대전 계룡산 수통골 계곡 · 유성온천 족욕체험장 · 유림공원",
+     "수통골",
+     "수통폭포",
+     "계룡산 수통골",
+     "유성온천 족욕체험장",
+     "유림공원"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "유성구",
+    "address": "대전광역시 유성구 수통골로 47-3",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "계곡",
+     "숲길",
+     "온천 연계"
+    ],
+    "main_attraction": "도심 가까운 계룡산 계곡길과 유성온천 족욕체험장",
+    "best_season": [
+     "12월~2월"
+    ],
+    "season_detail": "목록 기재: 12월~2월 하얀 온천 김 피어오르는 야외 무료 온천 족욕 & 사계절 계룡산 계곡 트레킹 (공식 자료와 대조 전)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 유성온천 족욕체험장, 유림공원",
+    "cycling_use": "갑천·유림공원 자전거길과 묶는 목적지 후보. 자전거 진입·보관 가능 여부는 미확인",
+    "route_checks_required": [
+     "자전거 진입·보관",
+     "실제 도로망·누적 상승고도",
+     "보급",
+     "화장실",
+     "운영시간·요금 변동"
+    ],
+    "origin": "엑셀 목록",
+    "source_summary": "전국 촬영후보지 마스터 목록 108번 (2026-12-18 등록)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/cs_detail_cos.do?cotid=2b12e2fc-0ca3-4200-a182-b8ff74ad0373"
+    ],
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=P_0ziueIy-s"
+    ],
+    "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Yuseong-Sutonggol-129/a46e8d39c2.jpg",
+      "thumb": "photos/KR-DJ-Yuseong-Sutonggol-129/a46e8d39c2_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Yuseong-Sutonggol-129/90e21db50a.jpg",
+      "thumb": "photos/KR-DJ-Yuseong-Sutonggol-129/90e21db50a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Yuseong-Sutonggol-129/f0234df99e.jpg",
+      "thumb": "photos/KR-DJ-Yuseong-Sutonggol-129/f0234df99e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
