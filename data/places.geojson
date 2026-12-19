@@ -4253,6 +4253,90 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Haenam-SaniGarden-057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.3967,
+     34.7095
+    ]
+   },
+   "properties": {
+    "name": "해남 산이정원",
+    "short_name": "산이정원",
+    "aliases": [
+     "해남 산이정원",
+     "산이정원 설경"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "해남군",
+    "locality": "산이면 구성리",
+    "address": "전라남도 해남군 산이면 구성리 664",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "정원",
+     "식물원",
+     "설경",
+     "전망"
+    ],
+    "main_attraction": "간척지 언덕에 조성한 약 16만㎡ 정원. 완만한 언덕 곡선과 조형물, 눈 온 날의 설경",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "연중무휴. 링크는 눈 내린 날의 설경을 소개하며, 설경은 눈이 온 직후에만 볼 수 있어 당일 적설 확인 필요. 계절별 꽃의 정확한 시기는 미확인",
+    "other_seasons": "2026년 5월 기사에 노란 금작화가 핀 맞이정원 소개. 2026년 12월에는 금~일요일 야간 행사 기사가 있음(일정·요금 확인 필요)",
+    "terrain_context": "바다를 메운 간척지 위에 만든 정원. 주변 도로의 경사·바람 조건은 미확인",
+    "nearby_relationship": "영암금호방조제(약 2km), 솔라시도 태양광발전소, 목포 방면 연계",
+    "cycling_use": "영암금호방조제와 묶는 목적지 후보. 정원 내 자전거 반입·입구 보관 가능 여부는 미확인. 근처 솔라시도로는 OSM에 자동차 중심 간선도로(expressway)로 표시돼 자전거 통행 가능 여부 확인 필요",
+    "visual_value": "높음—언덕 곡선과 설경, 대형 조형물",
+    "story_value": "보통—황무지였던 간척지를 정원으로 바꾼 전남 최초 사립식물원(2024년 5월 개장)",
+    "route_checks_required": [
+     "솔라시도로·방조제 구간 자전거 통행 가능 여부",
+     "자전거 반입·보관",
+     "눈·결빙 시 노면",
+     "바닷바람",
+     "보급",
+     "당일 적설 상황",
+     "운영시간·요금 변동"
+    ],
+    "source_url": "https://www.instagram.com/p/DgpLLBNkWuM/",
+    "source_summary": "인스타그램 게시물(ho.on_foto): 눈 내린 날의 해남 산이정원 설경",
+    "official_source_urls": [
+     "https://www.sanigarden.co.kr/"
+    ],
+    "additional_source_urls": [
+     "https://info.koreacharts.com/tour/3336621/contents.html",
+     "https://v.daum.net/v/20260505192700940"
+    ],
+    "verification_status": "주소·좌표·운영시간은 한국관광공사 정보로 확인. 11~2월 09:00~17:00(입장 마감 16:00), 3~10월 09:00~18:00(입장 마감 17:00). 성인 입장료 주중 10,000원·주말 12,000원은 한국관광공사 정보를 옮긴 사이트 기준",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "queue_issue": 14,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Haenam-SaniGarden-057/2e29fbacf6.jpg",
+      "thumb": "photos/KR-JN-Haenam-SaniGarden-057/2e29fbacf6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Haenam-SaniGarden-057/a919dbcbcd.jpg",
+      "thumb": "photos/KR-JN-Haenam-SaniGarden-057/a919dbcbcd_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Haenam-SaniGarden-057/df038e6df6.jpg",
+      "thumb": "photos/KR-JN-Haenam-SaniGarden-057/df038e6df6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
