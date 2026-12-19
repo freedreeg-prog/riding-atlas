@@ -4166,6 +4166,93 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Donggu-DaecheonghoMeditation-056",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.4859108,
+     36.3796074
+    ]
+   },
+   "properties": {
+    "name": "대청호 명상정원",
+    "short_name": "명상정원",
+    "aliases": [
+     "대청호 명상의 정원",
+     "대청호 K나무",
+     "슬픈연가 촬영지"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "동구",
+    "locality": "추동",
+    "address": "대전광역시 동구 추동 680",
+    "coordinate_status": "OSM '명상공원' 위치 기준 좌표(관광정보 좌표와 일치) — 나무 위치와 주차장 진입로 재확인 필요",
+    "category": [
+     "호수",
+     "수변 정원",
+     "전망",
+     "일출"
+    ],
+    "main_attraction": "대청호 물가에 홀로 선 나무와 호수 풍경, 전통담장·산책로가 있는 호반 정원",
+    "best_season": [
+     "1월~12월"
+    ],
+    "season_detail": "연중무휴(일출~일몰). 대청호 수위가 오르면 진입 불가. 2021년 기사는 해 뜰 무렵을 홀로 선 나무의 사진 시간대로 소개",
+    "other_seasons": "봄 들꽃, 여름 비, 겨울 눈·일출 풍경이 2021년 기사에 소개됨",
+    "terrain_context": "대청호 동쪽 물가의 완만한 지형. 마산동쉼터 주차장에서 데크길로 약 700~800m(2021년 기사 기준)",
+    "nearby_relationship": "대청호오백리길 4구간 호반낭만길, 마산동쉼터, 추동인공생태습지, 대청호자연수변공원, 대청호자연생태관",
+    "cycling_use": "대청호 동쪽 라이딩의 정차점 후보. 정원과 데크길의 자전거 통행·보관 가능 여부는 미확인이라, 마산동쉼터 쪽에 세우고 걸어가는 방법을 우선 검토",
+    "visual_value": "높음—호수를 배경으로 홀로 선 나무",
+    "story_value": "보통—드라마 '슬픈 연가' 등 촬영지",
+    "route_checks_required": [
+     "데크길·정원 자전거 통행 가능 여부",
+     "자전거 보관",
+     "대청호 수위(상승 시 진입 불가)",
+     "K나무의 정확한 위치",
+     "보급",
+     "화장실 위치"
+    ],
+    "source_url": "https://www.instagram.com/p/DglheAOPeHE/",
+    "source_summary": "인스타그램 게시물: 위치 태그 '대청호', 해시태그 #대청호K나무 #일러스트 #2019 — 물가의 나무와 집을 그린 일러스트라 붉은 꽃과 집은 실제 풍경이 아닐 수 있음",
+    "official_source_urls": [
+     "https://daejeontour.co.kr/sights_djt/117"
+    ],
+    "additional_source_urls": [
+     "https://blog.naver.com/whitepapi/223677383188",
+     "https://info.koreacharts.com/tour/3051657/contents.html",
+     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002746535",
+     "https://m.seoul.co.kr/news/2021/07/08/20210708018010"
+    ],
+    "verification_status": "장소는 사용자가 확인해 준 이름 기준. 게시물의 'K나무'가 명상정원의 홀로 선 나무와 같은 나무인지는 자료로 확인하지 못함. 입장료·주차 무료, 일출~일몰 개방은 한국관광공사 정보를 옮긴 사이트 기준",
+    "user_note": "대청호 명상정원",
+    "added_on": "2026-12-19",
+    "review_state": "unverified",
+    "queue_issue": 11,
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/ac903182cd.jpg",
+      "thumb": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/ac903182cd_t.jpg",
+      "credit": "한국관광공사 · 이모연 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/8744ce6e41.jpg",
+      "thumb": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/8744ce6e41_t.jpg",
+      "credit": "한국관광공사 · 우윤진 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/e2a7bae95a.jpg",
+      "thumb": "photos/KR-DJ-Donggu-DaecheonghoMeditation-056/e2a7bae95a_t.jpg",
+      "credit": "한국관광공사 · 우윤진 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
