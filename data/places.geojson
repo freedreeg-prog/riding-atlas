@@ -5204,7 +5204,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 03:30~20:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GN-Namhae-Boriam-060/b905eaa475.jpg",
@@ -5238,7 +5238,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=92c3f146-90b5-4684-99f8-5f5d2c0cee1f",
     "visitkorea_label": "대한민국 구석구석 (남해 금산·보리암)",
     "youtube_url": "https://www.youtube.com/watch?v=ByoNmZG_nN8",
-    "youtube_label": "유튜브 (명승 제39호 남해 금산 보리암)"
+    "youtube_label": "유튜브 (명승 제39호 남해 금산 보리암)",
+    "verified_on": "2026-12-23"
    }
   },
   {
