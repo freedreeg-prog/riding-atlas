@@ -10378,7 +10378,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-DG-Junggu-Cheongna-115/cdcd30578a.jpg",
@@ -10413,7 +10413,8 @@
     "visitkorea_url": "https://access.visitkorea.or.kr/cos/detail.do?cotId=c5c706b5-d0c2-4447-b19b-ab515506f85f",
     "visitkorea_label": "대한민국 구석구석 (대구 근대골목·앞산전망대 코스)",
     "youtube_url": "https://www.youtube.com/watch?v=21parmhaEjk",
-    "youtube_label": "유튜브 4K HDR (대구 근대골목 야간 워킹)"
+    "youtube_label": "유튜브 4K HDR (대구 근대골목 야간 워킹)",
+    "verified_on": "2026-12-23"
    }
   },
   {
