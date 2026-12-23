@@ -202,7 +202,7 @@ async function verifyPlace(id, btn) {
     const pl = state.places.find((x) => x.id === id);
     pl.p.review_state = 'verified'; pl.p.verified_on = today(); pl.isNew = false;
     state.markers.get(id)?.el.classList.remove('new');
-    openDetail(pl); render();
+    openDetail(pl); renderChips(); render();
   } catch (e) {
     btn.disabled = false; btn.textContent = '검증 완료';
     alert(e.status ? ghErrorText(e) : e.message);
@@ -219,7 +219,7 @@ async function deletePlace(id, btn) {
     state.places = state.places.filter((x) => x.id !== id);
     state.markers.get(id)?.marker.remove();
     state.markers.delete(id);
-    closeDetail(); render();
+    closeDetail(); renderChips(); render();
   } catch (e) {
     btn.disabled = false; btn.textContent = '삭제';
     alert(ghErrorText(e));
@@ -229,7 +229,7 @@ async function deletePlace(id, btn) {
 // 상세 카드에 들어가는 부분 (app.js 의 openDetail 이 호출)
 function adminDetailHTML(pl) {
   if (!pl.isNew) return '';
-  return `<div class="review"><b>미검증 — Claude가 자동으로 정리한 장소입니다</b>
+  return `<div class="review"><b>미검증 — 자동으로 정리·추가된 장소입니다</b>
     <span>내용을 확인한 뒤 표시를 바꿔주세요.</span>
     <button class="ok" data-verify="${esc(pl.id)}">검증 완료</button>
     <button class="del" data-delete="${esc(pl.id)}">삭제</button></div>`;

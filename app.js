@@ -29,6 +29,8 @@ const state = {
   activeCourses: new Set(),
   month: NOW_MONTH,       // 0 = 전체
   theme: null,
+  format: null,           // 'ON BIKE' | 'OFF BIKE' | null
+  unverifiedOnly: false,
   country: 'all',
   q: '',
   nearOnly: false,
@@ -171,6 +173,20 @@ function iconSVG(id, cls = 'ic') {
   return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${id}"/></svg>`;
 }
 
+function formatOf(p) {
+  const f = p.shooting_format || '';
+  if (f) return f;
+  const cyc = p.cycling_use || '';
+  if (/OFF BIKE|도보 위주/.test(cyc) && !/겸용|모두/.test(cyc)) return 'OFF BIKE';
+  return 'ON BIKE';
+}
+
+function formatMatches(plFmt, filterFmt) {
+  if (!filterFmt) return true;
+  if (plFmt === 'ON·OFF 겸용') return true;
+  return plFmt === filterFmt;
+}
+
 // ---------- 데이터 ----------
 async function loadData() {
   const [pj, cj] = await Promise.all([
@@ -180,6 +196,7 @@ async function loadData() {
   state.places = pj.features.map((f) => {
     const p = f.properties;
     const themes = themesOf(p);
+    const fmt = formatOf(p);
     return {
       id: f.id,
       lng: f.geometry.coordinates[0],
@@ -188,10 +205,15 @@ async function loadData() {
       months: monthsFrom(p.best_season),
       dekads: dekadsFrom(p.best_season),
       themes,
+      format: fmt,
       color: '#5f6b73',
       photos: arr(p.photos),
       isNew: p.review_state === 'unverified',
-      search: [p.name, p.short_name, ...arr(p.aliases), p.region_1, p.region_2, p.locality, ...arr(p.category), p.main_attraction].join(' ').toLowerCase(),
+      search: [
+        p.name, p.short_name, ...arr(p.aliases), p.region_1, p.region_2, p.locality,
+        ...arr(p.category), p.main_attraction, fmt, p.trip_type,
+        ...arr(p.global_hook_type), p.eng_title_hook,
+      ].join(' ').toLowerCase(),
     };
   });
   state.courses = cj.courses.map((c, i) => ({ ...c, color: COURSE_COLORS[i % COURSE_COLORS.length] }));
@@ -353,6 +375,8 @@ function filtered() {
       (state.country === 'all' || pl.p.country === state.country) &&
       (!state.month || pl.months.includes(state.month)) &&
       (!state.theme || pl.themes.some((t) => t.id === state.theme)) &&
+      formatMatches(pl.format, state.format) &&
+      (!state.unverifiedOnly || pl.isNew) &&
       (!q || q.split(/\s+/).every((w) => pl.search.includes(w))) &&
       (!state.nearOnly || near))
     .sort((a, b) => (a.near && b.near ? a.near.km - b.near.km : a.near ? -1 : b.near ? 1 : 0));
@@ -367,8 +391,15 @@ function renderChips() {
   }
   mc.innerHTML = h;
   const tc = $('#themeChips');
+  const unvCount = state.places.filter((pl) => pl.isNew).length;
+  const quickChips = [
+    unvCount ? `<button class="chip warn-chip${state.unverifiedOnly ? ' on' : ''}" data-unverified>미검증 ${unvCount}</button>` : '',
+    `<button class="chip fmt-chip${state.format === 'ON BIKE' ? ' on' : ''}" data-format="ON BIKE">🚲 ON BIKE</button>`,
+    `<button class="chip fmt-chip${state.format === 'OFF BIKE' ? ' on' : ''}" data-format="OFF BIKE">🚶 OFF BIKE</button>`,
+    `<span class="chip-sep" aria-hidden="true"></span>`,
+  ].join('');
   const hasEtc = state.places.some((pl) => pl.themes[0] === ETC);
-  tc.innerHTML = [...THEMES, ...(hasEtc ? [ETC] : [])].map((t) =>
+  tc.innerHTML = quickChips + [...THEMES, ...(hasEtc ? [ETC] : [])].map((t) =>
     `<button class="chip${state.theme === t.id ? ' on' : ''}" data-theme="${t.id}">${iconSVG(t.id)}${t.label}</button>`).join('');
 }
 
@@ -386,6 +417,12 @@ function thumbHTML(pl) {
     src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
 }
 
+function fmtBadgeHTML(fmt) {
+  if (fmt === 'ON·OFF 겸용') return '<span class="badge fmt-both">ON·OFF</span>';
+  if (fmt === 'OFF BIKE') return '<span class="badge fmt-off">OFF</span>';
+  return '<span class="badge fmt-on">ON</span>';
+}
+
 function render() {
   const rows = filtered();
   const visible = new Set(rows.map((r) => r.pl.id));
@@ -393,15 +430,18 @@ function render() {
     el.parentElement.style.display = visible.has(id) || id === state.selected ? '' : 'none';
     el.classList.toggle('sel', id === state.selected);
   }
-  const title = state.month ? `${state.month}월에 가기 좋은 곳` : '전체 여행지';
+  const baseTitle = state.unverifiedOnly
+    ? '미검증(신규) 장소'
+    : state.month ? `${state.month}월에 가기 좋은 곳` : '전체 여행지';
+  const title = state.format ? `${baseTitle} · ${state.format}` : baseTitle;
   $('#listTitle').innerHTML = `${esc(title)}<small>${rows.length}곳</small>`;
-  $('#list').innerHTML = (state.q.trim() ? '' : todayHTML()) + (rows.length
+  $('#list').innerHTML = (state.q.trim() || state.unverifiedOnly ? '' : todayHTML()) + (rows.length
     ? rows.map(({ pl, near }) => `
       <li class="item${pl.id === state.selected ? ' sel' : ''}" data-id="${esc(pl.id)}">
         ${thumbHTML(pl)}
         <div class="meta" style="--c:${pl.color}">
-          <h3>${esc(pl.p.short_name || pl.p.name)}${pl.isNew ? '<span class="badge">미검증</span>' : ''}${near ? `<span class="badge near">코스 ${near.km.toFixed(1)}km</span>` : ''}</h3>
-          <div class="sub">${esc([pl.p.region_1, pl.p.region_2].filter(Boolean).join(' '))} · ${esc(arr(pl.p.category).slice(0, 2).join(', '))}</div>
+          <h3>${esc(pl.p.short_name || pl.p.name)}${fmtBadgeHTML(pl.format)}${pl.isNew ? '<span class="badge">미검증</span>' : ''}${near ? `<span class="badge near">코스 ${near.km.toFixed(1)}km</span>` : ''}</h3>
+          <div class="sub">${esc([pl.p.region_1, pl.p.region_2].filter(Boolean).join(' '))}${pl.p.trip_type ? ` · ${esc(pl.p.trip_type)}` : ''} · ${esc(arr(pl.p.category).slice(0, 2).join(', '))}</div>
           ${monthsBar(pl)}
         </div>
       </li>`).join('')
@@ -465,6 +505,21 @@ function openDetail(pl) {
     .filter((u, i, a) => u && a.indexOf(u) === i);
   const facilities = arr(p.facility_details).map((f) => `<div style="margin-bottom:8px"><b>${esc(f.name)}</b>${f.address ? ` <span class="status">${esc(f.address)}</span>` : ''}<br>${esc(f.attraction || '')}${f.operation_status ? `<br><span class="status">${esc(f.operation_status)}</span>` : ''}</div>`).join('');
 
+  const ytUrl = p.youtube_url || sources.find((u) => /youtube\.com|youtu\.be/.test(u)) || '';
+  const ktoUrl = p.visitkorea_url || sources.find((u) => /visitkorea\.or\.kr/.test(u)) || '';
+  const mediaBtns = [
+    ytUrl ? `<a class="btn-yt" href="${esc(ytUrl)}" target="_blank" rel="noopener">▶ 유튜브 대표 영상</a>` : '',
+    ktoUrl ? `<a class="btn-kto" href="${esc(ktoUrl)}" target="_blank" rel="noopener">🇰🇷 대한민국 구석구석</a>` : '',
+  ].filter(Boolean).join('');
+  const hooks = arr(p.global_hook_type);
+  const shootPlanHTML = (p.trip_type || hooks.length || p.eng_title_hook) ? `
+    <div class="sec shoot-sec">
+      <h4>🎬 촬영 · 글로벌 기획 포인트</h4>
+      ${(pl.format || p.trip_type) ? `<div class="shoot-meta"><span class="tag theme">${esc(pl.format)}</span>${p.trip_type ? `<span class="tag">${esc(p.trip_type)}</span>` : ''}${p.master_no ? `<span class="tag">마스터 #${esc(p.master_no)}</span>` : ''}</div>` : ''}
+      ${hooks.length ? `<div class="tags" style="margin:6px 0 8px">${hooks.map((h) => `<span class="tag hook">${esc(h)}</span>`).join('')}</div>` : ''}
+      ${p.eng_title_hook ? `<div class="hook-box"><div class="hook-text">${esc(p.eng_title_hook)}</div><button type="button" class="copy-btn" data-copy="${esc(p.eng_title_hook)}">영문 제목 복사</button></div>` : ''}
+    </div>` : '';
+
   const d = $('#detail');
   d.style.setProperty('--c', pl.color);
   d.innerHTML = `
@@ -477,10 +532,12 @@ function openDetail(pl) {
     <div class="d-body">
       <h2>${esc(p.name)}${pl.isNew ? '<span class="badge">미검증</span>' : ''}</h2>
       <div class="addr">${esc(p.address || [p.region_1, p.region_2, p.locality].filter(Boolean).join(' '))}</div>
-      <div class="tags">${pl.themes.map((t) => `<span class="tag theme">${iconSVG(t.id)}${t.label}</span>`).join('')}${arr(p.category).map((c) => `<span class="tag">${esc(c)}</span>`).join('')}</div>
+      <div class="tags"><span class="tag theme">${esc(pl.format)}</span>${p.trip_type ? `<span class="tag">${esc(p.trip_type)}</span>` : ''}${pl.themes.map((t) => `<span class="tag theme">${iconSVG(t.id)}${t.label}</span>`).join('')}${arr(p.category).map((c) => `<span class="tag">${esc(c)}</span>`).join('')}</div>
       ${typeof adminDetailHTML === 'function' ? adminDetailHTML(pl) : ''}
       <div class="actions">${nav}</div>
+      ${mediaBtns ? `<div class="actions media-actions">${mediaBtns}</div>` : ''}
       ${p.main_attraction ? `<p class="lead">${esc(p.main_attraction)}</p>` : ''}
+      ${shootPlanHTML}
       ${near ? sec('GPX 코스와의 거리', `<p><b style="color:${near.course.color}">${esc(near.course.name)}</b>에서 약 ${near.km.toFixed(1)}km</p>`) : ''}
       ${sec('추천 시기', `${monthsBar(pl, false)}<p>${esc(arr(p.best_season).join(', '))}</p>${p.season_detail ? `<p class="status" style="margin-top:4px">${esc(p.season_detail)}</p>` : ''}`)}
       ${sec('다른 계절', esc(p.other_seasons))}
@@ -553,6 +610,20 @@ function bindUI() {
     state.month = +b.dataset.month; renderChips(); render();
   });
   $('#themeChips').addEventListener('click', (e) => {
+    const u = e.target.closest('[data-unverified]');
+    if (u) {
+      state.unverifiedOnly = !state.unverifiedOnly;
+      // 미검증 모아보기 켜면 전체 시기로 자동 전환해 놓치는 항목 없게 함
+      if (state.unverifiedOnly) state.month = 0;
+      renderChips(); render();
+      return;
+    }
+    const f = e.target.closest('[data-format]');
+    if (f) {
+      state.format = state.format === f.dataset.format ? null : f.dataset.format;
+      renderChips(); render();
+      return;
+    }
     const b = e.target.closest('[data-theme]'); if (!b) return;
     state.theme = state.theme === b.dataset.theme ? null : b.dataset.theme; renderChips(); render();
   });
