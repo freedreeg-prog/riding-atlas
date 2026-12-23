@@ -4840,7 +4840,7 @@
     "verification_status": "장소는 사용자가 확인해 준 이름 기준. 게시물의 'K나무'가 명상정원의 홀로 선 나무와 같은 나무인지는 자료로 확인하지 못함. 입장료·주차 무료, 일출~일몰 개방은 한국관광공사 정보를 옮긴 사이트 기준",
     "user_note": "대청호 명상정원",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 11,
     "photos": [
      {
@@ -4875,7 +4875,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=136551fc-62df-488f-926f-87db56e2d527",
     "visitkorea_label": "대한민국 구석구석 (대전 계족산 황톳길 공식 특집)",
     "youtube_url": "https://www.youtube.com/watch?v=No960lHIfgY",
-    "youtube_label": "유튜브 (한국관광 100선 대전 계족산 황톳길)"
+    "youtube_label": "유튜브 (한국관광 100선 대전 계족산 황톳길)",
+    "verified_on": "2026-12-23"
    }
   },
   {
