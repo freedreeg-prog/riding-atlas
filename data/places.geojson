@@ -9998,7 +9998,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~17:00 ※ 안전한 산행을 위하여 아래 시간 이후 입산 통제- 하절기(4월~9월) 14:00- 동절기(10월~3월) 12:00 · 쉬는 날 연중무휴 (단, 우천 및 폭설 시 통행 제한 있을 수 있으므로 방문 전 유선 확인 필요) (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-JJ-Seogwipo-Saryeoni-111/fbbadfb3e8.jpg",
@@ -10033,7 +10033,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=620c7f3c-f0a9-48d5-a331-aef869277edf",
     "visitkorea_label": "대한민국 구석구석 (제주 1100고지 습지 공식 상세)",
     "youtube_url": "https://www.youtube.com/watch?v=ycru2n7ZZdQ",
-    "youtube_label": "유튜브 (제주 사려니숲길 빗소리 ASMR)"
+    "youtube_label": "유튜브 (제주 사려니숲길 빗소리 ASMR)",
+    "verified_on": "2026-12-23"
    }
   },
   {
