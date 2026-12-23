@@ -12477,7 +12477,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=95ed115d-ca18-42bc-9540-8c45b6f72941",
     "source_summary": "전국 촬영후보지 마스터 #116 (2026-12-22 등록)",
     "added_on": "2026-12-22",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 116,
     "shooting_format": "ON·OFF 겸용",
@@ -12507,7 +12507,8 @@
       "source": "https://www.youtube.com/watch?v=Vyn2CRxEjBc",
       "external": true
      }
-    ]
+    ],
+    "verified_on": "2026-12-23"
    }
   },
   {
