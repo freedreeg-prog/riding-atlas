@@ -6505,7 +6505,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~18:00 (입장 마감 17:00) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-JJ-Jeju-Bijarim-074/a634e2fbdd.jpg",
@@ -6540,7 +6540,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e0abf9cf-9865-4bf4-9077-93f2bb083a45",
     "visitkorea_label": "대한민국 구석구석 (제주 비자림 공식 상세)",
     "youtube_url": "https://www.youtube.com/watch?v=TUkQ8P6sQb4",
-    "youtube_label": "유튜브 4K ASMR (비자림 천년 원시림 자연의 소리)"
+    "youtube_label": "유튜브 4K ASMR (비자림 천년 원시림 자연의 소리)",
+    "verified_on": "2026-12-23"
    }
   },
   {
