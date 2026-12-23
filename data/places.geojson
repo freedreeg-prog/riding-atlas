@@ -9716,7 +9716,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [매년 7~8월 일반해변]- 06:00~24:00 [마을관리해변]- 06:00~22:00[역사안보전시관 및 생태박물관]- 하절기 09:00~18:00- 동절기 09:00~17:30 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GW-Goseong-Hwajinpo-108/929414d420.jpg",
@@ -9751,7 +9751,8 @@
     "visitkorea_url": "https://www.gwgs.go.kr/tour/sub01_0502.do",
     "visitkorea_label": "고성군 문화관광 (화진포 공식 관광안내)",
     "youtube_url": "https://www.youtube.com/watch?v=a93CS3LbiE4",
-    "youtube_label": "유튜브 4K (고성 화진포 소나무숲 · 백섬전망대)"
+    "youtube_label": "유튜브 4K (고성 화진포 소나무숲 · 백섬전망대)",
+    "verified_on": "2026-12-23"
    }
   },
   {
