@@ -5759,7 +5759,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GB-Pohang-Guryongpo-066/ade653d91b.jpg",
@@ -5793,7 +5793,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EA%B5%AC%EB%A3%A1%ED%8F%AC%20%EC%9D%BC%EB%B3%B8%EC%9D%B8%20%EA%B0%80%EC%98%A5%EA%B1%B0%EB%A6%AC",
     "visitkorea_label": "대한민국 구석구석 (포항 구룡포 일본인가옥거리)",
     "youtube_url": "https://www.youtube.com/watch?v=4oLOKGGjjYo",
-    "youtube_label": "유튜브 (구룡포 일본인가옥거리 탐방)"
+    "youtube_label": "유튜브 (구룡포 일본인가옥거리 탐방)",
+    "verified_on": "2026-12-23"
    }
   },
   {
