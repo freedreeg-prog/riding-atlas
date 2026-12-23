@@ -10283,7 +10283,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 08:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-BS-Geumjeong-Beomeosa-114/6fdfb8e5e2.jpg",
@@ -10318,7 +10318,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=61be2ddb-fa4b-41f3-bf63-8a40e0308aa6",
     "visitkorea_label": "대한민국 구석구석 (부산 범어사·회동수원지·금정산성 코스)",
     "youtube_url": "https://www.youtube.com/watch?v=BFOC8KIFbCw",
-    "youtube_label": "유튜브 4K (부산 금정산 범어사 탐방)"
+    "youtube_label": "유튜브 4K (부산 금정산 범어사 탐방)",
+    "verified_on": "2026-12-23"
    }
   },
   {
