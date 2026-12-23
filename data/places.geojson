@@ -10476,7 +10476,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-US-Ulju-Ganwoljae-116/66a38c5da8.jpg",
@@ -10511,7 +10511,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=edf2e918-8d6f-49ab-8ee9-3c05b12e99a1",
     "visitkorea_label": "대한민국 구석구석 (울산 영남알프스 간월재 특집)",
     "youtube_url": "https://www.youtube.com/watch?v=52Uf-DCi4wI",
-    "youtube_label": "유튜브 4K (영남알프스 간월재 은빛 억새)"
+    "youtube_label": "유튜브 4K (영남알프스 간월재 은빛 억새)",
+    "verified_on": "2026-12-23"
    }
   },
   {
