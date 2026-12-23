@@ -10834,7 +10834,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~22:00 (입장 마감 21:40) · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GJ-Namgu-Sajik-120/e6b5fab149.jpg",
@@ -10869,7 +10869,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ed22ac19-ce77-42ec-8641-e18ebcf15611",
     "visitkorea_label": "대한민국 구석구석 (광주 사직공원 전망타워 공식 상세)",
     "youtube_url": "https://www.youtube.com/watch?v=mOFh1nxA3Uo",
-    "youtube_label": "유튜브 (광주 사직공원 전망타워 G타워 야경)"
+    "youtube_label": "유튜브 (광주 사직공원 전망타워 G타워 야경)",
+    "verified_on": "2026-12-23"
    }
   },
   {
