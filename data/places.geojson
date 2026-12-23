@@ -5018,7 +5018,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 - 정문 09:00~22:00 (입장 마감 21:30) - 후문·천마총 09:00~21:30 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GB-Gyeongju-Daereungwon-058/639342060f.jpg",
@@ -5053,7 +5053,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=0a351ed2-6545-434c-9a93-2b3b24d3f9ff",
     "visitkorea_label": "대한민국 구석구석 (경주 대릉원·역사유적)",
     "youtube_url": "https://www.youtube.com/watch?v=yYMhs4GIxOQ",
-    "youtube_label": "유튜브 4K (경주 양동민속마을)"
+    "youtube_label": "유튜브 4K (경주 양동민속마을)",
+    "verified_on": "2026-12-23"
    }
   },
   {
