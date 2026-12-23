@@ -9814,7 +9814,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-CN-Buyeo-Gungnamji-109/471641f870.jpg",
@@ -9849,7 +9849,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=27f3c810-b34f-4237-a62f-22f040c6e874",
     "visitkorea_label": "대한민국 구석구석 (부여 부소산성·낙화암 공식 특집)",
     "youtube_url": "https://www.youtube.com/watch?v=kFnDfe1_kyQ",
-    "youtube_label": "유튜브 (부여 궁남지·부소산성·황포돛배 여행)"
+    "youtube_label": "유튜브 (부여 궁남지·부소산성·황포돛배 여행)",
+    "verified_on": "2026-12-23"
    }
   },
   {
