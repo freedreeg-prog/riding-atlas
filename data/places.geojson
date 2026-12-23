@@ -9850,7 +9850,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [남한산성 행궁]하절기(4월~10월) 10:00~18:00 동절기(11월~3월) 10:00~17:00 ※ 관람시작시간 30분전 매표 시작, 관람마감시간 30분전 매표 마감 · 쉬는 날 매주 월요일 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GG-Gwangju-Namhansanseong-128/b4323dc16f.jpg",
@@ -9870,7 +9870,8 @@
       "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-23"
    }
   },
   {
