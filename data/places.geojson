@@ -8310,7 +8310,7 @@
     ],
     "verification_status": "주소·좌표는 지도 위치 기준. 운영시간 미확인. 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "master_no": 72,
     "shooting_format": "ON BIKE",
     "trip_type": "당일치기",
@@ -8334,7 +8334,8 @@
       "source": "https://www.youtube.com/watch?v=J2pNhuMq9UQ",
       "external": true
      }
-    ]
+    ],
+    "verified_on": "2026-12-23"
    }
   },
   {
