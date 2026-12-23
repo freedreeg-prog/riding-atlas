@@ -6219,7 +6219,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [하계]- 07:00~19:00[동계]- 07:00~18:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-JN-Hwasun-Unjusa-071/9e78f160ec.jpg",
@@ -6254,7 +6254,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=4ad3a6f2-496b-45d9-b1ba-de82795db82b",
     "visitkorea_label": "대한민국 구석구석 (화순 운주사·화순적벽 특집)",
     "youtube_url": "https://www.youtube.com/watch?v=ZL5cGqY0tBc",
-    "youtube_label": "유튜브 다큐 (천불천탑의 미스터리 화순 운주사)"
+    "youtube_label": "유튜브 다큐 (천불천탑의 미스터리 화순 운주사)",
+    "verified_on": "2026-12-23"
    }
   },
   {
