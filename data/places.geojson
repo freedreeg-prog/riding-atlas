@@ -9954,6 +9954,95 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Chungju-Ageobong-130",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0479151,
+     36.9238462
+    ]
+   },
+   "properties": {
+    "name": "충주 악어봉 (충주호 악어섬 전망대)",
+    "short_name": "악어봉",
+    "aliases": [
+     "작은 악어봉",
+     "충주호 악어섬",
+     "게으른악어"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "충주시",
+    "locality": "살미면",
+    "address": "충청북도 충주시 살미면 신당리 (탐방로 입구: 월악로 927 인근, 카페 '게으른악어' 맞은편)",
+    "coordinate_status": "탐방로 입구 맞은편 카페 '게으른악어'의 OpenStreetMap 좌표 — 전망대는 남쪽 약 0.8km 산 위(36.91757, 128.04413), 입구 위치 재확인 필요",
+    "category": [
+     "전망대",
+     "호수",
+     "등산",
+     "단풍"
+    ],
+    "main_attraction": "충주호로 뻗은 산자락이 물가로 기어드는 악어 떼처럼 보이는 풍경을 내려다보는 작은 악어봉 전망대",
+    "best_season": [
+     "10월"
+    ],
+    "season_detail": "공식 추천 시기는 미확인. 가을 단풍철 전망이 좋다는 여행 기사를 근거로 10월로 표시함. 국립공원 가을철 산불조심기간(2026년 11월 1일~12월 15일로 보도)에 악어봉이 통제되는지는 공지마다 달라 확인 필요",
+    "other_seasons": "다른 계절의 풍경과 호수 수위에 따른 악어섬 모양 변화는 미확인",
+    "terrain_context": "월악로 변 입구에서 육교를 건너 작은 악어봉(448m) 전망대까지 편도 약 0.9km, 왕복 약 1시간 30분. 짧지만 계단과 경사가 있음. 전망대 너머 큰 악어봉(559m) 방향은 출입 금지 구간. 한국관광공사 안내 기준 입장 무료, 상시 개방·연중무휴, 주차 가능 (문의: 충주종합관광안내소 043-842-0531)",
+    "nearby_relationship": "같은 충주시의 수주팔봉과 묶는 코스를 검토할 수 있음. 실제 도로 거리는 미확인",
+    "cycling_use": "월악로에서 자전거를 세우고 걸어서 오르는 정차점. 탐방로는 계단이 있는 등산로라 자전거로 오를 수 없음. 자전거 거치대는 미확인이며, 걷기 편한 신발과 자물쇠 준비 필요",
+    "visual_value": "높음—전망대에서 충주호와 악어 떼 모양의 산자락을 한 화면에 담을 수 있음",
+    "story_value": "높음—호반 도로를 달린 뒤 짧고 가파른 산행 끝에 풍경이 열리는 구성이 가능함",
+    "route_checks_required": [
+     "탐방로 통제 여부(산불조심기간·호우)",
+     "국립공원 입산시간 적용 여부(관광공사 안내는 상시 개방)",
+     "자전거 거치대",
+     "월악로 교통량·갓길",
+     "주말 주차 혼잡",
+     "실제 도로망",
+     "누적 상승고도",
+     "보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DhR5A5GkrPH/",
+    "additional_source_urls": [
+     "https://travelmapjourney.com/chungju-ageobong-trail-open-section-448m/",
+     "https://news.sbs.co.kr/news/endPage.do?news_id=N1007800915"
+    ],
+    "official_source_urls": [
+     "https://www.knps.or.kr/front/portal/visit/visitCourseSubMain.do?parkId=121400&parkNavGb=guide&menuNo=7020097",
+     "https://www.knps.or.kr/front/portal/safe/acsCtrDtl.do?menuNo=8000340",
+     "https://tour.chungbuk.go.kr"
+    ],
+    "source_summary": "충주 악어봉에 오른 후기. 쉬운 코스로 알려졌지만 생각보다 힘들었다고 소개한 게시물",
+    "verification_status": "게시물 본문으로 장소 확인, 한국관광공사 정보로 주소·입장료·개방·주차, 국립공원공단 코스 목록으로 악어봉코스 확인. 거리·입구 위치·개방 구간은 언론·여행 기사 기준이며 산불기간 통제·자전거 보관은 미확인",
+    "added_on": "2026-12-23",
+    "review_state": "unverified",
+    "queue_issue": 16,
+    "photos": [
+     {
+      "src": "photos/KR-CB-Chungju-Ageobong-130/39c1f524d3.jpg",
+      "thumb": "photos/KR-CB-Chungju-Ageobong-130/39c1f524d3_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Chungju-Ageobong-130/1c64379f9b.jpg",
+      "thumb": "photos/KR-CB-Chungju-Ageobong-130/1c64379f9b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Chungju-Ageobong-130/db4ed8afaf.jpg",
+      "thumb": "photos/KR-CB-Chungju-Ageobong-130/db4ed8afaf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
