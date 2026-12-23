@@ -11863,7 +11863,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2cd507a4-63fc-46dd-8abe-00d73539136a",
     "source_summary": "전국 촬영후보지 마스터 #109 (2026-12-20 등록)",
     "added_on": "2026-12-20",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 109,
     "shooting_format": "ON·OFF 겸용",
@@ -11904,7 +11904,8 @@
       "credit": "안우석 · CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Suseongmot_TBC_Station_20150424_170901.jpg"
      }
-    ]
+    ],
+    "verified_on": "2026-12-23"
    }
   },
   {
