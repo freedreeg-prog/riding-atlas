@@ -11788,7 +11788,7 @@
     "source_summary": "충주 악어봉에 오른 후기. 쉬운 코스로 알려졌지만 생각보다 힘들었다고 소개한 게시물",
     "verification_status": "게시물 본문으로 장소 확인, 한국관광공사 정보로 주소·입장료·개방·주차, 국립공원공단 코스 목록으로 악어봉코스 확인. 거리·입구 위치·개방 구간은 언론·여행 기사 기준이며 산불기간 통제·자전거 보관은 미확인",
     "added_on": "2026-12-23",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 16,
     "photos": [
      {
@@ -11809,7 +11809,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-23"
    }
   },
   {
