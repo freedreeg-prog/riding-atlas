@@ -5666,7 +5666,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 노선별로 상이함 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GN-Geoje-Jisimdo-065/0f1a13f3eb.jpg",
@@ -5701,7 +5701,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/search/search_list.do?keyword=%EA%B1%B0%EC%A0%9C%20%EC%A7%80%EC%8B%AC%EB%8F%84",
     "visitkorea_label": "대한민국 구석구석 (거제 지심도·구조라성)",
     "youtube_url": "https://www.youtube.com/watch?v=SowmbuuF-B4",
-    "youtube_label": "유튜브 (거제 구조라성·해안 명소 모음)"
+    "youtube_label": "유튜브 (거제 구조라성·해안 명소 모음)",
+    "verified_on": "2026-12-23"
    }
   },
   {
