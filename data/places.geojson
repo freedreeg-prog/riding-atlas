@@ -9437,7 +9437,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 상시 개방 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GJ-Gwangsan-Wolbong-105/769656e033.jpg",
@@ -9472,7 +9472,8 @@
     "visitkorea_url": "https://www.gwangsan.go.kr/culture/clturTourView.do?pageId=culture7&directYn=Y&tourSn=362",
     "visitkorea_label": "광산구 문화관광 (황룡강 장록습지·월봉서원 공식)",
     "youtube_url": "https://www.youtube.com/watch?v=17dVcmzEUFk",
-    "youtube_label": "유튜브 (국가유산채널 월봉서원이 건네는 선비의 하루)"
+    "youtube_label": "유튜브 (국가유산채널 월봉서원이 건네는 선비의 하루)",
+    "verified_on": "2026-12-23"
    }
   },
   {
