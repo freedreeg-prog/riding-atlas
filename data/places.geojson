@@ -11303,7 +11303,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 09:00~17:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-CB-Goesan-Sanmagi-125/81803b9053.jpg",
@@ -11338,7 +11338,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dcf5582d-b2e2-417d-a08b-b9a96b504418",
     "visitkorea_label": "대한민국 구석구석 (괴산 산막이옛길 공식 특집)",
     "youtube_url": "https://www.youtube.com/watch?v=1Nl3TSO_5rA",
-    "youtube_label": "유튜브 4K (괴산 화양구곡 · 산막이옛길 역사 기행)"
+    "youtube_label": "유튜브 4K (괴산 화양구곡 · 산막이옛길 역사 기행)",
+    "verified_on": "2026-12-23"
    }
   },
   {
