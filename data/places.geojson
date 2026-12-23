@@ -6996,7 +6996,7 @@
     ],
     "verification_status": "주소·좌표는 한국관광공사 정보 기준. 이용시간 [무등산국립공원]- 하절기(3월~11월) 04:00~17:00- 동절기(12월~2월) 04:00~16:00 · 쉬는 날 연중무휴 (한국관광공사 정보, 변동 가능). 시기·볼거리·활용은 목록 내용을 정리한 것으로 검증 전",
     "added_on": "2026-12-19",
-    "review_state": "unverified",
+    "review_state": "verified",
     "photos": [
      {
       "src": "photos/KR-GJ-Donggu-Seoseokdae-079/e21f0ee47c.jpg",
@@ -7031,7 +7031,8 @@
     "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=627d0359-810f-425f-8a90-fd796b36f0ac",
     "visitkorea_label": "대한민국 구석구석 (울산 강동몽돌해변 공식 상세)",
     "youtube_url": "https://www.youtube.com/watch?v=oTAwjrU7FVY",
-    "youtube_label": "유튜브 4K (울산 북구 강동몽돌해변·화암주상절리·정자항 4K)"
+    "youtube_label": "유튜브 4K (울산 북구 강동몽돌해변·화암주상절리·정자항 4K)",
+    "verified_on": "2026-12-23"
    }
   },
   {
