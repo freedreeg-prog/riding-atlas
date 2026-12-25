@@ -13047,6 +13047,473 @@
     ],
     "verified_on": "2026-12-23"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Spot124-145",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.127182,
+     38.065123
+    ]
+   },
+   "properties": {
+    "name": "연천 재인폭포",
+    "short_name": "재인폭포",
+    "aliases": [
+     "연천 재인폭포(현무암 협곡 에메랄드 폭포) · 호로고루(임진강 절벽 고구려 성지) · 임진강 댑싸리정원",
+     "재인폭포",
+     "호로고루",
+     "연천 호로고루",
+     "임진강 댑싸리정원"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "연천군",
+    "address": "경기도 연천군 연천읍 현문로508번길 140",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "18m 현무암 주상절리 절벽 아래 에메랄드빛 소(沼)가 펼쳐지는 한탄강 유네스코 세계지질공원 '재인폭포' + 임진강 현무암 단애 위에 남은 고구려 강변 성곽 유적과 S자 성벽 계단·해바라기 평원 '호로고루' + DMZ 평화누리 자전거길과 이어지는 '임진강 댑싸리정원'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 여름 에메랄드 폭포·가을 호로고루 해바라기 & 붉은 댑싸리 정원",
+    "nearby_relationship": "같은 코스로 묶인 곳: 호로고루, 임진강 댑싸리정원",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "18m 현무암 주상절리 절벽 아래 에메랄드빛 소(沼)가 펼쳐지는 한탄강 유네스코 세계지질공원 '재인폭포' + 임진강 현무암 단애 위에 남은 고구려 강변 성곽 유적과 S자 성벽 계단·해바라기 평원 '호로고루' + DMZ 평화누리 자전거길과 이어지는 '임진강 댑싸리정원'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=88e97014-89a9-4cb2-82d6-71ca09319cbe",
+    "source_summary": "전국 촬영후보지 마스터 #124 (2026-12-25 등록)",
+    "added_on": "2026-12-25",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 124,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "18m Volcanic Basalt Waterfall & Ancient River Cliff Fortress Near Seoul, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "18m 현무암 주상절리 절벽 아래 에메랄드빛 소(沼)가 펼쳐지는 한탄강 유네스코 세계지질공원 '재인폭포' + 임진강 현무암 단애 위에 남은 고구려 강변 성곽 유적과 S자 성벽 계단·해바라기 평원 '호로고루' + DMZ 평화누리 자전거길과 이어지는 '임진강 댑싸리정원'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=88e97014-89a9-4cb2-82d6-71ca09319cbe",
+    "visitkorea_label": "대한민국 구석구석 (연천 재인폭포 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=88e97014-89a9-4cb2-82d6-71ca09319cbe"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=BUK7nUIcY3U",
+    "youtube_label": "유튜브 (연천 한탄강 재인폭포 주상절리길 뷰)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=BUK7nUIcY3U"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GG-Spot124-145/a2872aa09c.jpg",
+      "thumb": "photos/KR-GG-Spot124-145/a2872aa09c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot124-145/f029ff0cde.jpg",
+      "thumb": "photos/KR-GG-Spot124-145/f029ff0cde_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot124-145/8ea0403587.jpg",
+      "thumb": "photos/KR-GG-Spot124-145/8ea0403587_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Spot125-146",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.563694,
+     36.352237
+    ]
+   },
+   "properties": {
+    "name": "옥천 부소담악",
+    "short_name": "부소담악",
+    "aliases": [
+     "옥천 부소담악(대청호 병풍바위 추소정) · 향수호수길 · 구읍 정지용 생가",
+     "부소담악",
+     "추소정",
+     "향수호수길",
+     "정지용 생가",
+     "옥천 구읍"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "옥천군",
+    "address": "충청북도 옥천군 군북면 환산로 518",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "대청호 물 위로 700m 길이의 기암절벽 능선이 병풍처럼 솟아오른 한국 100대 명승 '부소담악'과 파노라마 정자 '추소정' + 대청호 수면을 따라 이어지는 '향수호수길' 및 금강 향수100리길 자전거 코스 + 시인 정지용의 초가 생가와 레트로 골목 '옥천 구읍'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄~가을 금강 향수100리길 라이딩 & 이른 아침 호수 물안개 병풍바위",
+    "nearby_relationship": "같은 코스로 묶인 곳: 향수호수길, 구읍 정지용 생가",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "대청호 물 위로 700m 길이의 기암절벽 능선이 병풍처럼 솟아오른 한국 100대 명승 '부소담악'과 파노라마 정자 '추소정' + 대청호 수면을 따라 이어지는 '향수호수길' 및 금강 향수100리길 자전거 코스 + 시인 정지용의 초가 생가와 레트로 골목 '옥천 구읍'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=7b29ecdd-154b-41d7-a79c-7dbadf3ddd1b",
+    "source_summary": "전국 촬영후보지 마스터 #125 (2026-12-25 등록)",
+    "added_on": "2026-12-25",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 125,
+    "shooting_format": "ON BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "700m Floating Cliff Ridge on Lake Daecheong & Nostalgic River Ride in Okcheon, Korea | ON BIKE [4K]",
+    "shooting_features": "대청호 물 위로 700m 길이의 기암절벽 능선이 병풍처럼 솟아오른 한국 100대 명승 '부소담악'과 파노라마 정자 '추소정' + 대청호 수면을 따라 이어지는 '향수호수길' 및 금강 향수100리길 자전거 코스 + 시인 정지용의 초가 생가와 레트로 골목 '옥천 구읍'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=7b29ecdd-154b-41d7-a79c-7dbadf3ddd1b",
+    "visitkorea_label": "대한민국 구석구석 (옥천 부소담악 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=7b29ecdd-154b-41d7-a79c-7dbadf3ddd1b"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=ehRUUfPk5Y0",
+    "youtube_label": "유튜브 (호수 위 병풍바위 옥천 부소담악·추소정)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ehRUUfPk5Y0"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CB-Spot125-146/f5716e5c1b.jpg",
+      "thumb": "photos/KR-CB-Spot125-146/f5716e5c1b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot125-146/70afa2aaaf.jpg",
+      "thumb": "photos/KR-CB-Spot125-146/70afa2aaaf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot125-146/5faa7d7bc6.jpg",
+      "thumb": "photos/KR-CB-Spot125-146/5faa7d7bc6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Spot126-147",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.252534,
+     36.202818
+    ]
+   },
+   "properties": {
+    "name": "논산 온빛자연휴양림",
+    "short_name": "온빛자연휴양림",
+    "aliases": [
+     "논산 온빛자연휴양림(호숫가 숲속 산장) · 돈암서원(조선 예학 서원) · 강경 근대역사거리",
+     "온빛자연휴양림",
+     "논산 온빛",
+     "돈암서원",
+     "강경 근대역사거리",
+     "강경포구"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "논산시",
+    "address": "충청남도 논산시 벌곡면 황룡재로 480-113",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "해안·물가",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "곧게 뻗은 메타세쿼이아 숲과 잔잔한 호수, 목조 산장이 동화 같은 수면 반영을 만들어내는 '온빛자연휴양림' + 조선 예학의 산실이자 유네스코 세계문화유산인 '돈암서원' 꽃담길 + 1920년대 근대 상업 건축물이 남은 '강경 근대역사거리' 슬로우 트래블.",
+    "best_season": [
+     "가을",
+     "겨울"
+    ],
+    "season_detail": "목록 기재: 가을 · 겨울 · 초록·주황빛 메타세쿼이아 숲 반영 & 고요한 유네스코 서원 산책",
+    "nearby_relationship": "같은 코스로 묶인 곳: 돈암서원, 강경 근대역사거리",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "곧게 뻗은 메타세쿼이아 숲과 잔잔한 호수, 목조 산장이 동화 같은 수면 반영을 만들어내는 '온빛자연휴양림' + 조선 예학의 산실이자 유네스코 세계문화유산인 '돈암서원' 꽃담길 + 1920년대 근대 상업 건축물이 남은 '강경 근대역사거리' 슬로우 트래블.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=89e1690c-69c2-4b54-be65-75ea2ee68210",
+    "source_summary": "전국 촬영후보지 마스터 #126 (2026-12-25 등록)",
+    "added_on": "2026-12-25",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 126,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Seasonal Color",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Misty Redwood Lake Forest, UNESCO Confucian Academy & 1920s Street in Nonsan, Korea | OFF BIKE [4K]",
+    "shooting_features": "곧게 뻗은 메타세쿼이아 숲과 잔잔한 호수, 목조 산장이 동화 같은 수면 반영을 만들어내는 '온빛자연휴양림' + 조선 예학의 산실이자 유네스코 세계문화유산인 '돈암서원' 꽃담길 + 1920년대 근대 상업 건축물이 남은 '강경 근대역사거리' 슬로우 트래블.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=89e1690c-69c2-4b54-be65-75ea2ee68210",
+    "visitkorea_label": "대한민국 구석구석 (논산 온빛자연휴양림 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=89e1690c-69c2-4b54-be65-75ea2ee68210"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=IXGFpXC3BpU",
+    "youtube_label": "유튜브 4K (논산 온빛자연휴양림 힐링 여행 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=IXGFpXC3BpU"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CN-Spot126-147/7c4252c347.jpg",
+      "thumb": "photos/KR-CN-Spot126-147/7c4252c347_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot126-147/59596e8882.jpg",
+      "thumb": "photos/KR-CN-Spot126-147/59596e8882_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot126-147/ed79cb153e.jpg",
+      "thumb": "photos/KR-CN-Spot126-147/ed79cb153e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Spot127-148",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.411185,
+     35.758459
+    ]
+   },
+   "properties": {
+    "name": "진안 마이산 탑사",
+    "short_name": "마이산 탑사",
+    "aliases": [
+     "진안 마이산 탑사(80여 개 돌탑 군락) · 은수사 · 용담호 호반도로",
+     "마이산 탑사",
+     "마이산",
+     "탑사",
+     "은수사",
+     "용담호",
+     "탑영제"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "진안군",
+    "address": "전북특별자치도 진안군 마령면 마이산남로 367",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "풍경 명소",
+     "촬영지"
+    ],
+    "main_attraction": "말의 귀 모양을 닮은 거대한 역암 쌍봉 아래, 접착제 없이 100년 넘게 태풍에도 무너지지 않고 서 있는 80여 개 신비로운 돌탑 군락 '마이산 탑사' + 고즈넉한 '은수사'와 '탑영제' 반영 + 전북 최고 호반 라이딩 코스 '용담호 순환도로'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄 탑영제 벚꽃길 & 가을 단풍 · 겨울 마이산 역고드름 신비",
+    "nearby_relationship": "같은 코스로 묶인 곳: 은수사, 용담호 호반도로",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "말의 귀 모양을 닮은 거대한 역암 쌍봉 아래, 접착제 없이 100년 넘게 태풍에도 무너지지 않고 서 있는 80여 개 신비로운 돌탑 군락 '마이산 탑사' + 고즈넉한 '은수사'와 '탑영제' 반영 + 전북 최고 호반 라이딩 코스 '용담호 순환도로'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f2cd576f-52cb-4065-a42e-c7f7d19a5c63",
+    "source_summary": "전국 촬영후보지 마스터 #127 (2026-12-25 등록)",
+    "added_on": "2026-12-25",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 127,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기 (1박 2일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "80 Mysterious Mortarless Stone Pagodas Under Horse-Ear Peaks in Jinan, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "말의 귀 모양을 닮은 거대한 역암 쌍봉 아래, 접착제 없이 100년 넘게 태풍에도 무너지지 않고 서 있는 80여 개 신비로운 돌탑 군락 '마이산 탑사' + 고즈넉한 '은수사'와 '탑영제' 반영 + 전북 최고 호반 라이딩 코스 '용담호 순환도로'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f2cd576f-52cb-4065-a42e-c7f7d19a5c63",
+    "visitkorea_label": "대한민국 구석구석 (진안 마이산 탑사 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f2cd576f-52cb-4065-a42e-c7f7d19a5c63"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=OHPbHSCmZds",
+    "youtube_label": "유튜브 4K (전북 진안 마이산 탑사 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=OHPbHSCmZds"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JB-Spot127-148/47ef99c941.jpg",
+      "thumb": "photos/KR-JB-Spot127-148/47ef99c941_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot127-148/83a6fd7108.jpg",
+      "thumb": "photos/KR-JB-Spot127-148/83a6fd7108_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot127-148/06618d39e5.jpg",
+      "thumb": "photos/KR-JB-Spot127-148/06618d39e5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot128-149",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.189822,
+     36.36272
+    ]
+   },
+   "properties": {
+    "name": "청송 주산지",
+    "short_name": "주산지",
+    "aliases": [
+     "청송 주산지(물속 왕버들 물안개) · 주왕산 주왕계곡(용추협곡) · 송소고택",
+     "주산지",
+     "주왕산",
+     "주왕계곡",
+     "송소고택",
+     "주왕산국립공원"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "청송군",
+    "address": "경상북도 청송군 주왕산면 주산지리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "역사·전통"
+    ],
+    "main_attraction": "1721년 완공 이래 물속에서 자라는 수백 년 된 왕버들과 새벽 물안개가 몽환적인 영화 같은 풍경을 빚어내는 '주산지' + 유네스코 세계지질공원 '주왕산 용추폭포' 기암 협곡 물소리 ASMR + 조선 시대 99칸 만석꾼 한옥 '송소고택' 고택 체험.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 새벽 물안개 피어오르는 수중 왕버들 & 주왕산 단풍 협곡 트레킹",
+    "nearby_relationship": "같은 코스로 묶인 곳: 주왕산 주왕계곡, 송소고택",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "1721년 완공 이래 물속에서 자라는 수백 년 된 왕버들과 새벽 물안개가 몽환적인 영화 같은 풍경을 빚어내는 '주산지' + 유네스코 세계지질공원 '주왕산 용추폭포' 기암 협곡 물소리 ASMR + 조선 시대 99칸 만석꾼 한옥 '송소고택' 고택 체험.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=efe9590a-a0ef-48d2-98c3-8959f5cded5b",
+    "source_summary": "전국 촬영후보지 마스터 #128 (2026-12-25 등록)",
+    "added_on": "2026-12-25",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 128,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일 (당일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Misty Submerged Willow Reservoir, Volcanic Gorge & 99-Room Hanok in Cheongsong, Korea | OFF BIKE [4K]",
+    "shooting_features": "1721년 완공 이래 물속에서 자라는 수백 년 된 왕버들과 새벽 물안개가 몽환적인 영화 같은 풍경을 빚어내는 '주산지' + 유네스코 세계지질공원 '주왕산 용추폭포' 기암 협곡 물소리 ASMR + 조선 시대 99칸 만석꾼 한옥 '송소고택' 고택 체험.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=efe9590a-a0ef-48d2-98c3-8959f5cded5b",
+    "visitkorea_label": "대한민국 구석구석 (청송 주산지 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=efe9590a-a0ef-48d2-98c3-8959f5cded5b"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=rILm4JaBKmk",
+    "youtube_label": "유튜브 4K (KBS WORLD 청송 주산지·주왕산 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=rILm4JaBKmk"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot128-149/a6b7115a87.jpg",
+      "thumb": "photos/KR-GB-Spot128-149/a6b7115a87_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot128-149/3be91644f0.jpg",
+      "thumb": "photos/KR-GB-Spot128-149/3be91644f0_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot128-149/66f3222956.jpg",
+      "thumb": "photos/KR-GB-Spot128-149/66f3222956_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
