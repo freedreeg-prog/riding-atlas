@@ -14023,7 +14023,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=69820e17-3850-4e3f-95d5-48b81973eeeb",
     "source_summary": "전국 촬영후보지 마스터 #133 (2026-12-26 등록)",
     "added_on": "2026-12-26",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 133,
     "shooting_format": "ON BIKE",
@@ -14064,7 +14064,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-26"
    }
   }
  ]
