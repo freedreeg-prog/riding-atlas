@@ -13582,7 +13582,7 @@
     "user_note": "다다미 가게 시절에 쓰던 기계가 전시되어 있어요. 1층에는 작은 기념품 코너도 있어요. / 카페 우치카와 롯카쿠도 (cafe uchikawa 六角堂) / 富山県射水市八幡町1-20-13 / 만요선 신마치구치역에서 도보 약 10분",
     "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
     "added_on": "2026-12-26",
-    "review_state": "unverified",
+    "review_state": "verified",
     "queue_issue": 17,
     "youtube_url": "https://www.youtube.com/watch?v=Cl0MxVld2OE",
     "youtube_label": "古民家カフェuchikawa六角堂 (공식 유튜브)",
@@ -13594,7 +13594,8 @@
       "source": "https://www.youtube.com/watch?v=Cl0MxVld2OE",
       "external": true
      }
-    ]
+    ],
+    "verified_on": "2026-12-26"
    }
   }
  ]
