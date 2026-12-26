@@ -13380,7 +13380,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f2cd576f-52cb-4065-a42e-c7f7d19a5c63",
     "source_summary": "전국 촬영후보지 마스터 #127 (2026-12-25 등록)",
     "added_on": "2026-12-25",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 127,
     "shooting_format": "ON·OFF 겸용",
@@ -13421,7 +13421,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-26"
    }
   },
   {
