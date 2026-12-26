@@ -13514,6 +13514,83 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "JP-Toyama-Imizu-Uchikawa-Rokkakudo-150",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.091232,
+     36.779728
+    ]
+   },
+   "properties": {
+    "name": "카페 우치카와 롯카쿠도",
+    "short_name": "우치카와 롯카쿠도",
+    "aliases": [
+     "cafe uchikawa 六角堂",
+     "カフェ uchikawa 六角堂",
+     "カフェウチカワ六角堂",
+     "신미나토 우치카와",
+     "新湊内川"
+    ],
+    "country": "일본",
+    "region_1": "도야마현",
+    "region_2": "이미즈시",
+    "locality": "하치만마치 (신미나토 우치카와)",
+    "address": "〒934-0025 富山県射水市八幡町1-20-13",
+    "coordinate_status": "일본 국토지리원(GSI) 공식 주소 기준 좌표",
+    "category": [
+     "전통·레트로 카페",
+     "항구·운하 마을",
+     "역사건축",
+     "보급·휴식"
+    ],
+    "main_attraction": "어선이 늘어선 신미나토 우치카와 운하(아즈마바시 옆) 모퉁이에 자리한 90년 넘은 옛 다다미 가게 개조 육각형 카페로, 다다미 제작 기계 전시와 1층 기념품 코너, 유기농 커피·샌드위치를 즐길 수 있는 수변 휴식처",
+    "best_season": [
+     "4월~6월",
+     "9월~11월"
+    ],
+    "season_detail": "해풍과 강설이 적은 4~6월 봄철과 9~11월 가을철이 도야마만안 사이클링 및 우치카와 수변 포타링에 가장 쾌적함 (한여름 폭염·겨울 호쿠리쿠 적설 및 해풍 주의)",
+    "other_seasons": "겨울철에는 눈 덮인 우치카와 운하와 계류 어선, 다테야마 연봉 설경이 어우러진 차분한 항구 정취를 실내 창가에서 감상 가능",
+    "terrain_context": "도야마만 해안과 우치카와 운하를 따라 이어지는 평탄한 지형으로, 좁은 옛 항구 골목과 보행자·자전거 전용 다리(아즈마바시 등)가 연결됨",
+    "nearby_relationship": "신미나토 우치카와 운하(아즈마바시·가구라바시 등 다리 순례), 신미나토 어항(킷토킷토 시장), 신미나토 대교(하층 보행자·자전거 통로 아이노카제 프롬나드), 카이오마루 파크 및 도야마만안 사이클링 코스와 연계 (만요선 신마치구치역 도보 약 10분)",
+    "cycling_use": "국가 지정 내셔널 사이클 루트(도야마만안 사이클링 코스) 이미즈 구간의 카페 보급·휴식 정차점. 영업 11:30~20:30(L.O. 20:00, 매주 월·화 정기휴무, 입장료 없음·메뉴 주문, 13세 미만 입점 불가). 도보 30초 거리에 차량 주차장(9대)은 있으나 전용 자전거 거치대(사이클 랙) 설치 여부는 미확인으로 자물쇠 지참 및 현장 거치 위치 확인 필요",
+    "visual_value": "높음—어선이 정박한 운하 수변과 붉은 지붕 아즈마바시, 육각형 목조 고택 외관과 옛 다다미 기계가 전시된 레트로 공간",
+    "story_value": "높음—90년 넘은 항구 마을 다다미 가게를 재생한 어른 전용 카페와 일본의 베니스 우치카와 수변 라이딩 서사",
+    "route_checks_required": [
+     "전용 자전거 거치대 유무(미확인)",
+     "월·화 정기휴무 및 영업시간 변동",
+     "사전 전화 예약 필요 여부",
+     "우치카와 수변 골목 보행자 서행",
+     "신미나토 대교 아이노카제 프롬나드 통행 시간·강풍 통제"
+    ],
+    "source_url": "https://www.instagram.com/reel/DhAlBrqB82J/?hvrq=MXBxYW85Yzgwc2RwcA==",
+    "source_summary": "신미나토 우치카와 운하변 옛 다다미 가게를 개조한 카페 우치카와 롯카쿠도 소개 릴스 (다다미 기계 전시·1층 기념품 코너)",
+    "official_source_urls": [
+     "https://inacafe.net/",
+     "https://inacafe.net/shop_info/",
+     "https://www.imizu-kanko.jp/spots/cafe-uchikawa-rokkakudou/",
+     "https://www.info-toyama.com/attractions/102812"
+    ],
+    "user_note": "다다미 가게 시절에 쓰던 기계가 전시되어 있어요. 1층에는 작은 기념품 코너도 있어요. / 카페 우치카와 롯카쿠도 (cafe uchikawa 六角堂) / 富山県射水市八幡町1-20-13 / 만요선 신마치구치역에서 도보 약 10분",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "queue_issue": 17,
+    "youtube_url": "https://www.youtube.com/watch?v=Cl0MxVld2OE",
+    "youtube_label": "古民家カフェuchikawa六角堂 (공식 유튜브)",
+    "photos": [
+     {
+      "src": "https://i.ytimg.com/vi/Cl0MxVld2OE/sddefault.jpg",
+      "thumb": "https://i.ytimg.com/vi/Cl0MxVld2OE/hqdefault.jpg",
+      "credit": "YouTube 대표 영상 썸네일",
+      "source": "https://www.youtube.com/watch?v=Cl0MxVld2OE",
+      "external": true
+     }
+    ]
+   }
   }
  ]
 }
