@@ -13475,7 +13475,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=efe9590a-a0ef-48d2-98c3-8959f5cded5b",
     "source_summary": "전국 촬영후보지 마스터 #128 (2026-12-25 등록)",
     "added_on": "2026-12-25",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 128,
     "shooting_format": "OFF BIKE",
@@ -13516,7 +13516,8 @@
       "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-26"
    }
   },
   {
