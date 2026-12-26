@@ -13597,6 +13597,471 @@
     ],
     "verified_on": "2026-12-26"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Spot129-151",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.9782,
+     37.1904
+    ]
+   },
+   "properties": {
+    "name": "인천 굴업도",
+    "short_name": "굴업도",
+    "aliases": [
+     "인천 굴업도(개머리언덕 억새 능선 · 코끼리바위 · 목기미해변)",
+     "굴업도",
+     "개머리언덕",
+     "목기미해변",
+     "굴업도 코끼리바위"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "옹진군",
+    "address": "인천광역시 옹진군 덕적면 굴업리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "단풍·억새",
+     "해안·물가"
+    ],
+    "main_attraction": "'한국의 갈라파고스'라 불리며 태초의 섬 원형이 보존된 '굴업도' 개머리언덕의 황금빛 억새·수크령 초원 능선과 야생 꽃사슴 실루엣 + 중생대 화산암 해식 침식이 빚은 기암 '코끼리바위' + 썰물 때 양쪽 바다가 열리는 모래톱 '목기미해변' 파도·바람 ASMR.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 초원 위 은빛 수크령 능선 & 은하수 백패킹 · 파도 해안 트레킹",
+    "nearby_relationship": "",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "'한국의 갈라파고스'라 불리며 태초의 섬 원형이 보존된 '굴업도' 개머리언덕의 황금빛 억새·수크령 초원 능선과 야생 꽃사슴 실루엣 + 중생대 화산암 해식 침식이 빚은 기암 '코끼리바위' + 썰물 때 양쪽 바다가 열리는 모래톱 '목기미해변' 파도·바람 ASMR.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f6c8e3b9-335d-485a-a156-eef70bbb856c",
+    "source_summary": "전국 촬영후보지 마스터 #129 (2026-12-26 등록)",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 129,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Korea's Untouched Galapagos Island, Wild Deer Ridge & Sea Cave Walk on Gureopdo | OFF BIKE [4K]",
+    "shooting_features": "'한국의 갈라파고스'라 불리며 태초의 섬 원형이 보존된 '굴업도' 개머리언덕의 황금빛 억새·수크령 초원 능선과 야생 꽃사슴 실루엣 + 중생대 화산암 해식 침식이 빚은 기암 '코끼리바위' + 썰물 때 양쪽 바다가 열리는 모래톱 '목기미해변' 파도·바람 ASMR.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f6c8e3b9-335d-485a-a156-eef70bbb856c",
+    "visitkorea_label": "대한민국 구석구석 (인천 굴업도 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f6c8e3b9-335d-485a-a156-eef70bbb856c"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=9n5rHXKderE",
+    "youtube_label": "유튜브 4K (나홀로 굴업도 개머리언덕 백패킹 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=9n5rHXKderE"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-IC-Spot129-151/9696989d38.jpg",
+      "thumb": "photos/KR-IC-Spot129-151/9696989d38_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Spot129-151/1ad85067a1.jpg",
+      "thumb": "photos/KR-IC-Spot129-151/1ad85067a1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Spot129-151/55749a723c.jpg",
+      "thumb": "photos/KR-IC-Spot129-151/55749a723c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Spot130-152",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.26211,
+     33.41542
+    ]
+   },
+   "properties": {
+    "name": "제주 비양도",
+    "short_name": "비양도",
+    "aliases": [
+     "제주 비양도(화산섬 펄랑못) · 금오름(정상 분화구) · 금능·협재 해안도로",
+     "비양도",
+     "금오름",
+     "펄랑못",
+     "금능해변",
+     "협재해변"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 한림읍 한림해안로 146",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "한림항에서 배로 15분 만에 닿는 천년 화산섬 '비양도'의 바닷물 드나드는 염습지 '펄랑못'·기암 '애기 업은 돌'·비양봉 등대 순환 라이딩 + 서부 능선 위 거대한 원형 분화구가 하늘을 비추는 '금오름' + 비양도를 정면으로 바라보며 달리는 '금능·협재 해안도로'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄~가을 에메랄드 해안 라이딩 & 비양도 도항선 섬 일주 · 금오름 일몰",
+    "nearby_relationship": "같은 코스로 묶인 곳: 금오름, 금능, 협재 해안도로",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "한림항에서 배로 15분 만에 닿는 천년 화산섬 '비양도'의 바닷물 드나드는 염습지 '펄랑못'·기암 '애기 업은 돌'·비양봉 등대 순환 라이딩 + 서부 능선 위 거대한 원형 분화구가 하늘을 비추는 '금오름' + 비양도를 정면으로 바라보며 달리는 '금능·협재 해안도로'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a648c6c0-b213-4b2a-afb8-07191c4e2eb6",
+    "source_summary": "전국 촬영후보지 마스터 #130 (2026-12-26 등록)",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 130,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기 (1박 2일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "15-Min Ferry to a Volcanic Island & Crater Rim Cycling in Jeju, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "한림항에서 배로 15분 만에 닿는 천년 화산섬 '비양도'의 바닷물 드나드는 염습지 '펄랑못'·기암 '애기 업은 돌'·비양봉 등대 순환 라이딩 + 서부 능선 위 거대한 원형 분화구가 하늘을 비추는 '금오름' + 비양도를 정면으로 바라보며 달리는 '금능·협재 해안도로'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a648c6c0-b213-4b2a-afb8-07191c4e2eb6",
+    "visitkorea_label": "대한민국 구석구석 (제주 비양도 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a648c6c0-b213-4b2a-afb8-07191c4e2eb6"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=97j0w1fwqdM",
+    "youtube_label": "유튜브 4K (나홀로 제주 비양도 여행 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=97j0w1fwqdM"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Spot130-152/697ee4d043.jpg",
+      "thumb": "photos/KR-JJ-Spot130-152/697ee4d043_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot130-152/63f852514b.jpg",
+      "thumb": "photos/KR-JJ-Spot130-152/63f852514b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot130-152/5dbbed0fa8.jpg",
+      "thumb": "photos/KR-JJ-Spot130-152/5dbbed0fa8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Spot131-153",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.033043,
+     37.475956
+    ]
+   },
+   "properties": {
+    "name": "동해 무릉별유천지",
+    "short_name": "무릉별유천지",
+    "aliases": [
+     "동해 무릉별유천지(청옥호·금곡호) · 무릉계곡(베틀바위·쌍폭포) · 묵호 논골담길 · 추암 촛대바위",
+     "무릉별유천지",
+     "무릉계곡",
+     "베틀바위",
+     "묵호 논골담길",
+     "추암 촛대바위"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "동해시",
+    "address": "강원특별자치도 동해시 이기로 97 (삼화동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "50년 된 석회석 폐광산이 청록빛 호수 '청옥호·금곡호'와 쇄석장 산업유산 카페로 재탄생한 '무릉별유천지' + 두타산 기암 절벽과 '베틀바위·쌍폭포' 계곡 물소리 ASMR + 묵호항 언덕 위 어촌 골목 '논골담길'과 동해 해안 자전거길 '추암 촛대바위' 일출.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 6월 라벤더 정원 & 청옥호 · 가을 두타산 무릉계곡 단풍 · 겨울 추암 해돋이",
+    "nearby_relationship": "같은 코스로 묶인 곳: 무릉계곡, 묵호 논골담길, 추암 촛대바위",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "50년 된 석회석 폐광산이 청록빛 호수 '청옥호·금곡호'와 쇄석장 산업유산 카페로 재탄생한 '무릉별유천지' + 두타산 기암 절벽과 '베틀바위·쌍폭포' 계곡 물소리 ASMR + 묵호항 언덕 위 어촌 골목 '논골담길'과 동해 해안 자전거길 '추암 촛대바위' 일출.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=06b6dc54-143a-4fb3-84fa-fd2a99d5091a",
+    "source_summary": "전국 촬영후보지 마스터 #131 (2026-12-26 등록)",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 131,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일 (당일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Living Heritage"
+    ],
+    "eng_title_hook": "Turquoise Quarry Lakes, Granite Canyon Falls & Hillside Fishing Village in Donghae, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "50년 된 석회석 폐광산이 청록빛 호수 '청옥호·금곡호'와 쇄석장 산업유산 카페로 재탄생한 '무릉별유천지' + 두타산 기암 절벽과 '베틀바위·쌍폭포' 계곡 물소리 ASMR + 묵호항 언덕 위 어촌 골목 '논골담길'과 동해 해안 자전거길 '추암 촛대바위' 일출.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=06b6dc54-143a-4fb3-84fa-fd2a99d5091a",
+    "visitkorea_label": "대한민국 구석구석 (동해 무릉별유천지 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=06b6dc54-143a-4fb3-84fa-fd2a99d5091a"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=dtFuj3eNo9E",
+    "youtube_label": "유튜브 (동해 무릉계곡 쌍폭포·베틀바위 풍경)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=dtFuj3eNo9E"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GW-Spot131-153/e9296cbaf1.jpg",
+      "thumb": "photos/KR-GW-Spot131-153/e9296cbaf1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot131-153/cf5ba9547c.jpg",
+      "thumb": "photos/KR-GW-Spot131-153/cf5ba9547c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot131-153/4864aa2236.jpg",
+      "thumb": "photos/KR-GW-Spot131-153/4864aa2236_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot132-154",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.6871,
+     36.9984
+    ]
+   },
+   "properties": {
+    "name": "영주 부석사",
+    "short_name": "부석사",
+    "aliases": [
+     "영주 부석사(천년 목조 무량수전) · 무섬마을(외나무다리 물안개) · 소수서원",
+     "부석사",
+     "무섬마을",
+     "무섬마을 외나무다리",
+     "소수서원"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "영주시",
+    "address": "경상북도 영주시 부석면 부석사로 345",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "676년 창건된 화엄 사찰이자 배흘림기둥의 백미 '부석사 무량수전'과 안양루에서 굽어보는 첩첩산중 소백산 능선 + 내성천 물돌이 모래톱 위로 150m 길이 전통 외나무다리가 이어진 '무섬마을'의 몽환적 아침 물안개 + 한국 최초 사액서원 '소수서원' 솔숲 산책·자전거 연계.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 부석사 황금빛 은행나무길 & 안양루 백두대간 노을 · 무섬마을 새벽 물안개",
+    "nearby_relationship": "같은 코스로 묶인 곳: 무섬마을, 소수서원",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "676년 창건된 화엄 사찰이자 배흘림기둥의 백미 '부석사 무량수전'과 안양루에서 굽어보는 첩첩산중 소백산 능선 + 내성천 물돌이 모래톱 위로 150m 길이 전통 외나무다리가 이어진 '무섬마을'의 몽환적 아침 물안개 + 한국 최초 사액서원 '소수서원' 솔숲 산책·자전거 연계.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=cb420683-215e-4a5c-89ec-b626e5df6612",
+    "source_summary": "전국 촬영후보지 마스터 #132 (2026-12-26 등록)",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 132,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일 (당일 가능)",
+    "global_hook_type": [
+     "Living Heritage",
+     "Visual Mystery",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "1,300-Year-Old Mountain Temple, Misty Wooden Log Bridge & First Confucian Academy in Yeongju, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "676년 창건된 화엄 사찰이자 배흘림기둥의 백미 '부석사 무량수전'과 안양루에서 굽어보는 첩첩산중 소백산 능선 + 내성천 물돌이 모래톱 위로 150m 길이 전통 외나무다리가 이어진 '무섬마을'의 몽환적 아침 물안개 + 한국 최초 사액서원 '소수서원' 솔숲 산책·자전거 연계.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=cb420683-215e-4a5c-89ec-b626e5df6612",
+    "visitkorea_label": "대한민국 구석구석 (영주 부석사 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=cb420683-215e-4a5c-89ec-b626e5df6612"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=NhPY7uO9VlQ",
+    "youtube_label": "유튜브 4K (KBS WORLD 영주 부석사·무섬마을 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=NhPY7uO9VlQ"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot132-154/4f67c14553.jpg",
+      "thumb": "photos/KR-GB-Spot132-154/4f67c14553_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot132-154/ccd282e0c7.jpg",
+      "thumb": "photos/KR-GB-Spot132-154/ccd282e0c7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot132-154/70c74703c4.jpg",
+      "thumb": "photos/KR-GB-Spot132-154/70c74703c4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Spot133-155",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.01443,
+     36.730992
+    ]
+   },
+   "properties": {
+    "name": "아산 외암민속마을",
+    "short_name": "외암민속마을",
+    "aliases": [
+     "아산 외암민속마을(전통 초가 돌담길) · 공세리 성당 · 곡교천 은행나무길",
+     "외암민속마을",
+     "공세리 성당",
+     "공세리성당",
+     "곡교천 은행나무길"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "아산시",
+    "address": "충청남도 아산시 송악면 외암민속길9번길 13-2",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "실제 주민이 거주하며 5.3km 자연석 돌담길과 초가·양반고택·물레방아 물길(반룡수)이 그대로 살아 숨 쉬는 500년 역사 '외암민속마을' + 350년 된 팽나무 숲 언덕 위 130년 역사의 고딕 양식 '공세리 성당' + 아산 곡교천 자전거길을 따라 이어지는 황금빛 '은행나무길'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 곡교천 2km 황금 은행나무 자전거길 & 고즈넉한 초가 돌담길 사계절 산책",
+    "nearby_relationship": "같은 코스로 묶인 곳: 공세리 성당, 곡교천 은행나무길",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "실제 주민이 거주하며 5.3km 자연석 돌담길과 초가·양반고택·물레방아 물길(반룡수)이 그대로 살아 숨 쉬는 500년 역사 '외암민속마을' + 350년 된 팽나무 숲 언덕 위 130년 역사의 고딕 양식 '공세리 성당' + 아산 곡교천 자전거길을 따라 이어지는 황금빛 '은행나무길'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=69820e17-3850-4e3f-95d5-48b81973eeeb",
+    "source_summary": "전국 촬영후보지 마스터 #133 (2026-12-26 등록)",
+    "added_on": "2026-12-26",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 133,
+    "shooting_format": "ON BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Living Heritage",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "500-Year-Old Living Stone-Wall Folk Village, Historic Hilltop Church & Ginkgo River Ride in Asan, Korea | ON BIKE [4K]",
+    "shooting_features": "실제 주민이 거주하며 5.3km 자연석 돌담길과 초가·양반고택·물레방아 물길(반룡수)이 그대로 살아 숨 쉬는 500년 역사 '외암민속마을' + 350년 된 팽나무 숲 언덕 위 130년 역사의 고딕 양식 '공세리 성당' + 아산 곡교천 자전거길을 따라 이어지는 황금빛 '은행나무길'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=69820e17-3850-4e3f-95d5-48b81973eeeb",
+    "visitkorea_label": "대한민국 구석구석 (아산 외암민속마을 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=69820e17-3850-4e3f-95d5-48b81973eeeb"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=X0AsX0KO5v4",
+    "youtube_label": "유튜브 (국가유산채널 아산 외암민속마을 ASMR)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=X0AsX0KO5v4"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CN-Spot133-155/886377de66.jpg",
+      "thumb": "photos/KR-CN-Spot133-155/886377de66_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot133-155/9373b88fb8.jpg",
+      "thumb": "photos/KR-CN-Spot133-155/9373b88fb8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot133-155/27a9257270.jpg",
+      "thumb": "photos/KR-CN-Spot133-155/27a9257270_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
