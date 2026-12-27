@@ -638,5 +638,30 @@
   "TourAPI:646f6bc100d2",
   "TourAPI:08cb2de71eff",
   "TourAPI:195f6a784ac3"
+ ],
+ "KR-GG-Spot134-156": [
+  "TourAPI:d962c96f4f88",
+  "TourAPI:8e0ea3eb3db7",
+  "TourAPI:a7027394c2bc"
+ ],
+ "KR-GW-Spot135-157": [
+  "TourAPI:9ea3d69eef51",
+  "TourAPI:20c0bf131c90",
+  "TourAPI:c23f73d4db70"
+ ],
+ "KR-CB-Spot136-158": [
+  "TourAPI:e6af42034468",
+  "TourAPI:0002942a57ae",
+  "TourAPI:10a52e94ac79"
+ ],
+ "KR-JN-Spot137-159": [
+  "TourAPI:a4de6a16b57a",
+  "TourAPI:b278687e50d4",
+  "TourAPI:7eacc407d849"
+ ],
+ "KR-GB-Spot138-160": [
+  "TourAPI:a35d8ff04037",
+  "TourAPI:93f004845011",
+  "TourAPI:a0b51b26edd7"
  ]
 }

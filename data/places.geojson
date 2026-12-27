@@ -14067,6 +14067,479 @@
     ],
     "verified_on": "2026-12-26"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Spot134-156",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6318,
+     37.1875
+    ]
+   },
+   "properties": {
+    "name": "안산 대부도 탄도항",
+    "short_name": "대부도 탄도항",
+    "aliases": [
+     "안산 대부도 탄도항(누에섬 바닷길) · 구봉도 해솔길(낙조전망대)",
+     "대부도 탄도항",
+     "탄도항",
+     "누에섬",
+     "누에섬 등대전망대",
+     "구봉도 해솔길",
+     "구봉도 낙조전망대"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "안산시",
+    "address": "경기도 안산시 단원구 대부황금로 17-156 (선감동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "하루 두 번 썰물 때마다 갯벌 위로 1.2km 길이의 바닷길이 열려 무인도 '누에섬' 등대전망대로 걸어 들어가는 '탄도항'의 거대한 해상 풍력발전기 낙조 실루엣 + 대부도 북단 해송 숲과 기암괴석을 따라 이어지며 개미허리 아치교와 붉은 노을을 품는 '구봉도 해솔길' 트레킹·라이딩.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 봄~가을 시화방조제 해안 라이딩 & 썰물 바닷길 풍력발전기 붉은 낙조",
+    "nearby_relationship": "같은 코스로 묶인 곳: 구봉도 해솔길",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "하루 두 번 썰물 때마다 갯벌 위로 1.2km 길이의 바닷길이 열려 무인도 '누에섬' 등대전망대로 걸어 들어가는 '탄도항'의 거대한 해상 풍력발전기 낙조 실루엣 + 대부도 북단 해송 숲과 기암괴석을 따라 이어지며 개미허리 아치교와 붉은 노을을 품는 '구봉도 해솔길' 트레킹·라이딩.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04ffbeec-351c-47a6-a7f0-a89b64a9edd5",
+    "source_summary": "전국 촬영후보지 마스터 #134 (2026-12-27 등록)",
+    "added_on": "2026-12-27",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 134,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Tidal Sea Road to Nue Island, Wind Turbines & West Sea Sunset in Daebudo, Near Seoul | ON·OFF BIKE [4K]",
+    "shooting_features": "하루 두 번 썰물 때마다 갯벌 위로 1.2km 길이의 바닷길이 열려 무인도 '누에섬' 등대전망대로 걸어 들어가는 '탄도항'의 거대한 해상 풍력발전기 낙조 실루엣 + 대부도 북단 해송 숲과 기암괴석을 따라 이어지며 개미허리 아치교와 붉은 노을을 품는 '구봉도 해솔길' 트레킹·라이딩.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04ffbeec-351c-47a6-a7f0-a89b64a9edd5",
+    "visitkorea_label": "대한민국 구석구석 (안산 탄도항·누에섬 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04ffbeec-351c-47a6-a7f0-a89b64a9edd5"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=FDipQ0oco1A",
+    "youtube_label": "유튜브 4K (안산 대부도 탄도항과 누에섬 풍경 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=FDipQ0oco1A"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GG-Spot134-156/941b419a02.jpg",
+      "thumb": "photos/KR-GG-Spot134-156/941b419a02_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot134-156/3ea5a302af.jpg",
+      "thumb": "photos/KR-GG-Spot134-156/3ea5a302af_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot134-156/48fb9bf0d3.jpg",
+      "thumb": "photos/KR-GG-Spot134-156/48fb9bf0d3_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Spot135-157",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.634806,
+     37.363383
+    ]
+   },
+   "properties": {
+    "name": "정선 병방치 전망대",
+    "short_name": "병방치 전망대",
+    "aliases": [
+     "정선 병방치 전망대(아리힐스 · 한반도 물돌이) · 아우라지 · 정선 5일장",
+     "병방치 전망대",
+     "정선 병방치",
+     "아리힐스",
+     "아우라지",
+     "정선 아우라지",
+     "정선 5일장",
+     "정선아리랑시장"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "정선군",
+    "address": "강원특별자치도 정선군 정선읍 병방치길 235",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "해발 583m 절벽 끝 유리 전망대 아래로 물줄기가 180도 휘감아 도는 한반도 지형 밤섬이 내려다보이는 '병방치 스카이워크' + 송천과 골지천 두 물줄기가 만나 정선아리랑의 정취와 전통 나룻배·출렁다리를 품은 '아우라지' + 매월 2·7일 열려 강원 산나물과 곤드레밥 정취가 살아있는 '정선 5일장'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 여름~가을 아우라지 산안개 & 나룻배 · 2일·7일 정선 5일장 로컬 장터 여행",
+    "nearby_relationship": "같은 코스로 묶인 곳: 아우라지, 정선 5일장",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "해발 583m 절벽 끝 유리 전망대 아래로 물줄기가 180도 휘감아 도는 한반도 지형 밤섬이 내려다보이는 '병방치 스카이워크' + 송천과 골지천 두 물줄기가 만나 정선아리랑의 정취와 전통 나룻배·출렁다리를 품은 '아우라지' + 매월 2·7일 열려 강원 산나물과 곤드레밥 정취가 살아있는 '정선 5일장'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e86530fd-71a9-4418-b14c-1ae02d5d7274",
+    "source_summary": "전국 촬영후보지 마스터 #135 (2026-12-27 등록)",
+    "added_on": "2026-12-27",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 135,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일 (당일 가능)",
+    "global_hook_type": [
+     "Living Heritage",
+     "Visual Mystery",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "5-Day Mountain Market, Cliff Skywalk Over a River Peninsula & Riverside Crossing in Jeongseon, Korea | OFF BIKE [4K]",
+    "shooting_features": "해발 583m 절벽 끝 유리 전망대 아래로 물줄기가 180도 휘감아 도는 한반도 지형 밤섬이 내려다보이는 '병방치 스카이워크' + 송천과 골지천 두 물줄기가 만나 정선아리랑의 정취와 전통 나룻배·출렁다리를 품은 '아우라지' + 매월 2·7일 열려 강원 산나물과 곤드레밥 정취가 살아있는 '정선 5일장'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e86530fd-71a9-4418-b14c-1ae02d5d7274",
+    "visitkorea_label": "대한민국 구석구석 (정선 아우라지·정선 5일장 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e86530fd-71a9-4418-b14c-1ae02d5d7274"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=Kn9066bV4TU",
+    "youtube_label": "유튜브 4K (정선 드라이브·정선장·병방치·아우라지 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=Kn9066bV4TU"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GW-Spot135-157/a83c53657e.jpg",
+      "thumb": "photos/KR-GW-Spot135-157/a83c53657e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot135-157/5ee56b53c7.jpg",
+      "thumb": "photos/KR-GW-Spot135-157/5ee56b53c7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot135-157/2fe7bf7dda.jpg",
+      "thumb": "photos/KR-GW-Spot135-157/2fe7bf7dda_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Spot136-158",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.891696,
+     36.234269
+    ]
+   },
+   "properties": {
+    "name": "영동 월류봉",
+    "short_name": "월류봉",
+    "aliases": [
+     "영동 월류봉(초강천 달빛 절벽) · 반야사(백화산 천년 고찰) · 옥계폭포",
+     "월류봉",
+     "월류봉 둘레길",
+     "반야사",
+     "영동 반야사",
+     "옥계폭포"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "영동군",
+    "address": "충청북도 영동군 황간면 원촌리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "'달도 머물다 간다'는 수직 기암 절벽과 정자 '월류정' 아래로 맑은 초강천이 휘감아 흐르는 한천팔경 제1경 '월류봉' + 여울소리길·편백숲을 따라 이어져 산허리에 자연 호랑이 형상 바위가 깃든 천년 고찰 '반야사' 및 문수전 조망 + 깊은 숲속 물소리 ASMR이 청량한 '옥계폭포'.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 초강천 아침 물안개 피는 월류정 & 백화산 단풍·징검다리 둘레길 트레킹",
+    "nearby_relationship": "같은 코스로 묶인 곳: 반야사, 옥계폭포",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "'달도 머물다 간다'는 수직 기암 절벽과 정자 '월류정' 아래로 맑은 초강천이 휘감아 흐르는 한천팔경 제1경 '월류봉' + 여울소리길·편백숲을 따라 이어져 산허리에 자연 호랑이 형상 바위가 깃든 천년 고찰 '반야사' 및 문수전 조망 + 깊은 숲속 물소리 ASMR이 청량한 '옥계폭포'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1bea1b9c-6af4-40b2-80b8-141711a1e5ef",
+    "source_summary": "전국 촬영후보지 마스터 #136 (2026-12-27 등록)",
+    "added_on": "2026-12-27",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 136,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기 (1박 2일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Moonlit Cliff Pavilion, Mountain Temple & Quiet River Trail in Yeongdong, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "'달도 머물다 간다'는 수직 기암 절벽과 정자 '월류정' 아래로 맑은 초강천이 휘감아 흐르는 한천팔경 제1경 '월류봉' + 여울소리길·편백숲을 따라 이어져 산허리에 자연 호랑이 형상 바위가 깃든 천년 고찰 '반야사' 및 문수전 조망 + 깊은 숲속 물소리 ASMR이 청량한 '옥계폭포'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1bea1b9c-6af4-40b2-80b8-141711a1e5ef",
+    "visitkorea_label": "대한민국 구석구석 (영동 월류봉 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1bea1b9c-6af4-40b2-80b8-141711a1e5ef"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=ETHA_4dc1WY",
+    "youtube_label": "유튜브 (영동 월류봉·반야사 문수전·월류봉 둘레길)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=ETHA_4dc1WY"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CB-Spot136-158/8ab6aa982d.jpg",
+      "thumb": "photos/KR-CB-Spot136-158/8ab6aa982d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot136-158/106f5b55c5.jpg",
+      "thumb": "photos/KR-CB-Spot136-158/106f5b55c5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot136-158/ba912fb08f.jpg",
+      "thumb": "photos/KR-CB-Spot136-158/ba912fb08f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Spot137-159",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.111813,
+     34.710178
+    ]
+   },
+   "properties": {
+    "name": "신안 퍼플섬",
+    "short_name": "퍼플섬",
+    "aliases": [
+     "신안 퍼플섬(반월도·박지도) · 증도 태평염전 · 짱뚱어다리",
+     "퍼플섬",
+     "반월도",
+     "박지도",
+     "증도 태평염전",
+     "태평염전",
+     "짱뚱어다리"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "신안군",
+    "address": "전남광주통합특별시 신안군 안좌면",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "일출·야경",
+     "해안·물가",
+     "역사·전통"
+    ],
+    "main_attraction": "UNWTO 세계 최우수 관광마을로 선정되어 다리·지붕·꽃까지 온통 보랏빛으로 물든 '퍼플섬(반월도·박지도)' 해상 목교 섬 일주 라이딩 + 국내 최대 규모 갯벌 염전과 소금창고 풍경이 이국적인 슬로시티 '증도 태평염전' + 끝없는 서남해 갯벌 위로 길게 뻗은 '우전해변 짱뚱어다리' 낙조.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 라벤더·아스타국화 개화기 보랏빛 섬 라이딩 & 유네스코 갯벌 노을",
+    "nearby_relationship": "같은 코스로 묶인 곳: 증도 태평염전, 짱뚱어다리",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "UNWTO 세계 최우수 관광마을로 선정되어 다리·지붕·꽃까지 온통 보랏빛으로 물든 '퍼플섬(반월도·박지도)' 해상 목교 섬 일주 라이딩 + 국내 최대 규모 갯벌 염전과 소금창고 풍경이 이국적인 슬로시티 '증도 태평염전' + 끝없는 서남해 갯벌 위로 길게 뻗은 '우전해변 짱뚱어다리' 낙조.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ddc82528-0629-4e64-8385-0fb65f3b463a",
+    "source_summary": "전국 촬영후보지 마스터 #137 (2026-12-27 등록)",
+    "added_on": "2026-12-27",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 137,
+    "shooting_format": "ON BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Seasonal Color",
+     "Visual Mystery",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Purple Island Bridges, Endless Tidal Salt Fields & Slow City Island Cycling in Sinan, Korea | ON BIKE [4K]",
+    "shooting_features": "UNWTO 세계 최우수 관광마을로 선정되어 다리·지붕·꽃까지 온통 보랏빛으로 물든 '퍼플섬(반월도·박지도)' 해상 목교 섬 일주 라이딩 + 국내 최대 규모 갯벌 염전과 소금창고 풍경이 이국적인 슬로시티 '증도 태평염전' + 끝없는 서남해 갯벌 위로 길게 뻗은 '우전해변 짱뚱어다리' 낙조.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ddc82528-0629-4e64-8385-0fb65f3b463a",
+    "visitkorea_label": "대한민국 구석구석 (신안 퍼플섬 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ddc82528-0629-4e64-8385-0fb65f3b463a"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=0YFU62Y2tHA",
+    "youtube_label": "유튜브 4K (신안 퍼플섬·자은도 섬 여행 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=0YFU62Y2tHA"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JN-Spot137-159/8c80fb01e1.jpg",
+      "thumb": "photos/KR-JN-Spot137-159/8c80fb01e1_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot137-159/85d6814e21.jpg",
+      "thumb": "photos/KR-JN-Spot137-159/85d6814e21_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot137-159/d84f96cd7d.jpg",
+      "thumb": "photos/KR-JN-Spot137-159/d84f96cd7d_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot138-160",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.9207,
+     37.5429
+    ]
+   },
+   "properties": {
+    "name": "울릉도 관음도",
+    "short_name": "관음도",
+    "aliases": [
+     "울릉도 관음도 · 행남해안산책로 · 나리분지 · 내수전 전망대",
+     "관음도",
+     "울릉도",
+     "행남해안산책로",
+     "나리분지",
+     "내수전 일출전망대"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "울릉군",
+    "address": "경상북도 울릉군 북면 천부리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "동해 한가운데 솟은 화산섬 '울릉도'에서 연도교를 건너 주상절리 '관음쌍굴'과 바다 절벽을 걷는 '관음도' + 용암 절벽과 파도 동굴 사이를 잇는 해안 데크길 '행남해안산책로' + 유일한 칼데라 평지 속 전통 너와집·투막집과 원시림이 공존하는 '나리분지' + 동해 수평선 조망 '내수전 전망대'.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 에메랄드빛 동해 해식절벽 트레킹 & 나리분지 울창한 원시림 · 너와집·투막집",
+    "nearby_relationship": "같은 코스로 묶인 곳: 행남해안산책로, 나리분지, 내수전 전망대",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "동해 한가운데 솟은 화산섬 '울릉도'에서 연도교를 건너 주상절리 '관음쌍굴'과 바다 절벽을 걷는 '관음도' + 용암 절벽과 파도 동굴 사이를 잇는 해안 데크길 '행남해안산책로' + 유일한 칼데라 평지 속 전통 너와집·투막집과 원시림이 공존하는 '나리분지' + 동해 수평선 조망 '내수전 전망대'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8cee706e-3a29-4170-bb69-bb91ebb3514f",
+    "source_summary": "전국 촬영후보지 마스터 #138 (2026-12-27 등록)",
+    "added_on": "2026-12-27",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 138,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일 (2박 3일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Living Heritage"
+    ],
+    "eng_title_hook": "Ferry to a Volcanic Island, Sea Cliff Trail & Caldera Forest in Ulleungdo, Korea | OFF BIKE [4K]",
+    "shooting_features": "동해 한가운데 솟은 화산섬 '울릉도'에서 연도교를 건너 주상절리 '관음쌍굴'과 바다 절벽을 걷는 '관음도' + 용암 절벽과 파도 동굴 사이를 잇는 해안 데크길 '행남해안산책로' + 유일한 칼데라 평지 속 전통 너와집·투막집과 원시림이 공존하는 '나리분지' + 동해 수평선 조망 '내수전 전망대'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8cee706e-3a29-4170-bb69-bb91ebb3514f",
+    "visitkorea_label": "대한민국 구석구석 (울릉도 관음도 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8cee706e-3a29-4170-bb69-bb91ebb3514f"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=QLHIEj1KS20",
+    "youtube_label": "유튜브 4K (한국의 가장 아름다운 아침, 울릉도 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=QLHIEj1KS20"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot138-160/af4af4bb7d.jpg",
+      "thumb": "photos/KR-GB-Spot138-160/af4af4bb7d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot138-160/6ea2934f05.jpg",
+      "thumb": "photos/KR-GB-Spot138-160/6ea2934f05_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot138-160/70eb18cad3.jpg",
+      "thumb": "photos/KR-GB-Spot138-160/70eb18cad3_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
