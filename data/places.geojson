@@ -14545,6 +14545,473 @@
     ],
     "verified_on": "2026-12-28"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-SE-Spot139-161",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.993943,
+     37.598545
+    ]
+   },
+   "properties": {
+    "name": "서울 성북동 길상사",
+    "short_name": "성북동 길상사",
+    "aliases": [
+     "서울 성북동 길상사(산속 사찰 정원) · 심우장 · 최순우 옛집",
+     "성북동 길상사",
+     "길상사",
+     "서울 길상사",
+     "심우장",
+     "최순우 옛집"
+    ],
+    "country": "대한민국",
+    "region_1": "서울특별시",
+    "region_2": "성북구",
+    "address": "서울특별시 성북구 선잠로5길 68 (성북동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "고급 요정 '대원각'이 법정 스님의 무소유 정신으로 시주되어 숲속 사찰로 거듭난 '길상사'의 고즈넉한 경내 정원·풍경 소리 ASMR + 성북동 언덕 북향 목조 고택 '심우장(만해 한용운 거처)' + 한국 미학을 전한 혜곡 최순우 선생의 단아한 1930년대 전통 한옥 '최순우 옛집'과 인접 성북동 로컬 찻집 페어링.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 삼각산 자락 고요한 단풍 사찰 산책 & 아침 햇살 드는 백년 한옥 마당",
+    "nearby_relationship": "같은 코스로 묶인 곳: 심우장, 최순우 옛집",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "고급 요정 '대원각'이 법정 스님의 무소유 정신으로 시주되어 숲속 사찰로 거듭난 '길상사'의 고즈넉한 경내 정원·풍경 소리 ASMR + 성북동 언덕 북향 목조 고택 '심우장(만해 한용운 거처)' + 한국 미학을 전한 혜곡 최순우 선생의 단아한 1930년대 전통 한옥 '최순우 옛집'과 인접 성북동 로컬 찻집 페어링.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1a007b60-c892-46c3-94dc-c7051ac9fa4f",
+    "source_summary": "전국 촬영후보지 마스터 #139 (2026-12-28 등록)",
+    "added_on": "2026-12-28",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 139,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Living Heritage",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Quiet Mountain Temple Garden & Hidden Hanok Alley in Seongbuk-dong, Seoul | OFF BIKE [4K]",
+    "shooting_features": "고급 요정 '대원각'이 법정 스님의 무소유 정신으로 시주되어 숲속 사찰로 거듭난 '길상사'의 고즈넉한 경내 정원·풍경 소리 ASMR + 성북동 언덕 북향 목조 고택 '심우장(만해 한용운 거처)' + 한국 미학을 전한 혜곡 최순우 선생의 단아한 1930년대 전통 한옥 '최순우 옛집'과 인접 성북동 로컬 찻집 페어링.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1a007b60-c892-46c3-94dc-c7051ac9fa4f",
+    "visitkorea_label": "대한민국 구석구석 (서울 길상사 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1a007b60-c892-46c3-94dc-c7051ac9fa4f"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=arEAQFLrjFc",
+    "youtube_label": "유튜브 4K (서울 성북동 길상사 사찰 산책 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=arEAQFLrjFc"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-SE-Spot139-161/8eb1ee80d5.jpg",
+      "thumb": "photos/KR-SE-Spot139-161/8eb1ee80d5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Spot139-161/06641b988e.jpg",
+      "thumb": "photos/KR-SE-Spot139-161/06641b988e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-SE-Spot139-161/bfb7855f34.jpg",
+      "thumb": "photos/KR-SE-Spot139-161/bfb7855f34_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DG-Spot140-162",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.371897,
+     35.701187
+    ]
+   },
+   "properties": {
+    "name": "대구 달성 도동서원",
+    "short_name": "달성 도동서원",
+    "aliases": [
+     "대구 달성 도동서원(보물 토석담 · 400년 은행나무) · 남평문씨 본리세거지(인흥마을)",
+     "달성 도동서원",
+     "도동서원",
+     "대구 도동서원",
+     "남평문씨 본리세거지",
+     "인흥마을"
+    ],
+    "country": "대한민국",
+    "region_1": "대구광역시",
+    "region_2": "달성군",
+    "address": "대구광역시 달성군 구지면 도동서원로 1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "유네스코 세계유산 '한국의 서원' 중 낙동강 절벽을 굽어보는 압도적 배치와 전국 유일 보물 지정 토석담장·수령 400년 은행나무가 어우러진 '도동서원'(국토종주 낙동강자전거길 다람재 직결) + 고풍스러운 기와 담장과 전통 한옥 9채·수빈헌·광거당이 살아 숨 쉬는 '남평문씨 본리세거지(인흥마을)' 연계.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 400년 김굉필 은행나무 황금빛 절정 & 낙동강 다람재 업힐 라이딩 · 한옥 토석담 산책",
+    "nearby_relationship": "같은 코스로 묶인 곳: 남평문씨 본리세거지",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "유네스코 세계유산 '한국의 서원' 중 낙동강 절벽을 굽어보는 압도적 배치와 전국 유일 보물 지정 토석담장·수령 400년 은행나무가 어우러진 '도동서원'(국토종주 낙동강자전거길 다람재 직결) + 고풍스러운 기와 담장과 전통 한옥 9채·수빈헌·광거당이 살아 숨 쉬는 '남평문씨 본리세거지(인흥마을)' 연계.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4ff21364-50b2-4e9e-a3d4-b4fd32044d24",
+    "source_summary": "전국 촬영후보지 마스터 #140 (2026-12-28 등록)",
+    "added_on": "2026-12-28",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 140,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기 (1박 2일 가능)",
+    "global_hook_type": [
+     "Living Heritage",
+     "Seasonal Color",
+     "Visual Mystery"
+    ],
+    "eng_title_hook": "UNESCO Confucian Academy, 400-Year Ginkgo & Quiet Hanok Alley in Daegu, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "유네스코 세계유산 '한국의 서원' 중 낙동강 절벽을 굽어보는 압도적 배치와 전국 유일 보물 지정 토석담장·수령 400년 은행나무가 어우러진 '도동서원'(국토종주 낙동강자전거길 다람재 직결) + 고풍스러운 기와 담장과 전통 한옥 9채·수빈헌·광거당이 살아 숨 쉬는 '남평문씨 본리세거지(인흥마을)' 연계.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4ff21364-50b2-4e9e-a3d4-b4fd32044d24",
+    "visitkorea_label": "대한민국 구석구석 (대구 도동서원 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4ff21364-50b2-4e9e-a3d4-b4fd32044d24"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=2GLbzRkC8CQ",
+    "youtube_label": "유튜브 (400년 세월 도동서원 은행나무 황금빛)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=2GLbzRkC8CQ"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-DG-Spot140-162/deabf972c3.jpg",
+      "thumb": "photos/KR-DG-Spot140-162/deabf972c3_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Spot140-162/a5bef18056.jpg",
+      "thumb": "photos/KR-DG-Spot140-162/a5bef18056_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DG-Spot140-162/11f5e6c845.jpg",
+      "thumb": "photos/KR-DG-Spot140-162/11f5e6c845_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-IC-Spot141-163",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.619457,
+     37.974211
+    ]
+   },
+   "properties": {
+    "name": "인천 백령도 두무진",
+    "short_name": "백령도 두무진",
+    "aliases": [
+     "인천 백령도 두무진(규암 바다절벽) · 콩돌해변(오색 자갈 파도) · 사곶해변",
+     "백령도 두무진",
+     "백령도",
+     "두무진",
+     "콩돌해변",
+     "사곶해변"
+    ],
+    "country": "대한민국",
+    "region_1": "인천광역시",
+    "region_2": "옹진군",
+    "address": "인천광역시 옹진군 백령면 연화리 1026-9",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "'늙은 신의 마지막 작품'이라 불리는 10억 년 규암 수직 해상 기암절벽 명승 '백령도 두무진' 선대암 트레킹·유람선 뷰 + 파도가 밀려오고 빠질 때마다 오색 둥근 규암 자갈이 부딪혀 환상적인 자연 음향을 만드는 천연기념물 '콩돌해변' + 세계 단 두 곳뿐인 단단한 규조토 천연비행장 '사곶해변' 섬 라이딩.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 서해 최북단 10억 년 규암 해상 절벽 일몰 & 콩돌 파도 ASMR · 해안 일주",
+    "nearby_relationship": "같은 코스로 묶인 곳: 콩돌해변, 사곶해변",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "'늙은 신의 마지막 작품'이라 불리는 10억 년 규암 수직 해상 기암절벽 명승 '백령도 두무진' 선대암 트레킹·유람선 뷰 + 파도가 밀려오고 빠질 때마다 오색 둥근 규암 자갈이 부딪혀 환상적인 자연 음향을 만드는 천연기념물 '콩돌해변' + 세계 단 두 곳뿐인 단단한 규조토 천연비행장 '사곶해변' 섬 라이딩.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f958901-237c-4462-9edd-ee38b3b33120",
+    "source_summary": "전국 촬영후보지 마스터 #141 (2026-12-28 등록)",
+    "added_on": "2026-12-28",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 141,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일 (2박 3일 가능)",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Ferry to Korea's Northernmost Island: Sea Cliffs & Pebble Wave ASMR in Baengnyeongdo | ON·OFF BIKE [4K]",
+    "shooting_features": "'늙은 신의 마지막 작품'이라 불리는 10억 년 규암 수직 해상 기암절벽 명승 '백령도 두무진' 선대암 트레킹·유람선 뷰 + 파도가 밀려오고 빠질 때마다 오색 둥근 규암 자갈이 부딪혀 환상적인 자연 음향을 만드는 천연기념물 '콩돌해변' + 세계 단 두 곳뿐인 단단한 규조토 천연비행장 '사곶해변' 섬 라이딩.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f958901-237c-4462-9edd-ee38b3b33120",
+    "visitkorea_label": "대한민국 구석구석 (백령도 두무진 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f958901-237c-4462-9edd-ee38b3b33120"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=_YHHRo90JxI",
+    "youtube_label": "유튜브 4K (신이 빚어 낸 섬 백령도 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=_YHHRo90JxI"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-IC-Spot141-163/2969b9ed65.jpg",
+      "thumb": "photos/KR-IC-Spot141-163/2969b9ed65_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Spot141-163/a2a85d3542.jpg",
+      "thumb": "photos/KR-IC-Spot141-163/a2a85d3542_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-IC-Spot141-163/f76d9f11b9.jpg",
+      "thumb": "photos/KR-IC-Spot141-163/f76d9f11b9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Spot142-164",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6227,
+     33.253
+    ]
+   },
+   "properties": {
+    "name": "제주 쇠소깍",
+    "short_name": "쇠소깍",
+    "aliases": [
+     "제주 쇠소깍(용암 협곡 하구) · 외돌개(황우지 올레 7코스) · 서귀포 치유의 숲",
+     "쇠소깍",
+     "외돌개",
+     "황우지해안",
+     "서귀포 치유의 숲"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "서귀포시",
+    "address": "제주특별자치도 서귀포시 쇠소깍로 104 (하효동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "한라산 효돈천 담수와 바닷물이 짙은 회색 현무암 기암 협곡 사이에서 만나 에메랄드빛 웅덩이를 이루는 '쇠소깍' + 화산 해안 절벽과 천연 바위 웅덩이(황우지)를 따라 걷는 올레 7코스 '외돌개' + 수령 60년 이상 편백·삼나무 원시림을 하루 한정 인원만 고요하게 거니는 '서귀포 치유의 숲'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 (봄·초여름·비 오는 날 추천) · 현무암 협곡 에메랄드 물빛 & 편백·삼나무 숲 빗소리 ASMR",
+    "nearby_relationship": "같은 코스로 묶인 곳: 외돌개, 서귀포 치유의 숲",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "한라산 효돈천 담수와 바닷물이 짙은 회색 현무암 기암 협곡 사이에서 만나 에메랄드빛 웅덩이를 이루는 '쇠소깍' + 화산 해안 절벽과 천연 바위 웅덩이(황우지)를 따라 걷는 올레 7코스 '외돌개' + 수령 60년 이상 편백·삼나무 원시림을 하루 한정 인원만 고요하게 거니는 '서귀포 치유의 숲'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=70758fe8-0d30-4d24-bdac-ff3189d3f1ab",
+    "source_summary": "전국 촬영후보지 마스터 #142 (2026-12-28 등록)",
+    "added_on": "2026-12-28",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 142,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Emerald Lava Gorge, Volcanic Sea Cliff & Quiet Cedar Forest in Seogwipo, Jeju | OFF BIKE [4K]",
+    "shooting_features": "한라산 효돈천 담수와 바닷물이 짙은 회색 현무암 기암 협곡 사이에서 만나 에메랄드빛 웅덩이를 이루는 '쇠소깍' + 화산 해안 절벽과 천연 바위 웅덩이(황우지)를 따라 걷는 올레 7코스 '외돌개' + 수령 60년 이상 편백·삼나무 원시림을 하루 한정 인원만 고요하게 거니는 '서귀포 치유의 숲'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=70758fe8-0d30-4d24-bdac-ff3189d3f1ab",
+    "visitkorea_label": "대한민국 구석구석 (제주 쇠소깍 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=70758fe8-0d30-4d24-bdac-ff3189d3f1ab"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=FI_GNAX8j4U",
+    "youtube_label": "유튜브 4K (제주 쇠소깍 조각배·하효해변 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=FI_GNAX8j4U"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Spot142-164/928ec284d7.jpg",
+      "thumb": "photos/KR-JJ-Spot142-164/928ec284d7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot142-164/bd97366ecc.jpg",
+      "thumb": "photos/KR-JJ-Spot142-164/bd97366ecc_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot142-164/b9eb85a9ff.jpg",
+      "thumb": "photos/KR-JJ-Spot142-164/b9eb85a9ff_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Spot143-165",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.587562,
+     35.617811
+    ]
+   },
+   "properties": {
+    "name": "부안 내소사",
+    "short_name": "내소사",
+    "aliases": [
+     "부안 내소사(전나무 산책로 · 꽃살문) · 채석강·적벽강(격포 퇴적암 단애) · 곰소염전",
+     "내소사",
+     "채석강",
+     "적벽강",
+     "곰소염전"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "부안군",
+    "address": "전북특별자치도 부안군 진서면 내소사로 243",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "일출·야경",
+     "해안·물가",
+     "역사·전통"
+    ],
+    "main_attraction": "백제 633년 창건 천년 고찰로 600m 일주문 전나무 산책로와 국보급 목공예 대웅보전 꽃살문이 압권인 '내소사' + 7,000만 년 백악기 퇴적층이 수만 권의 책처럼 쌓인 해식단애 '채석강·적벽강' 간조 낙조 + 변산반도 해안도로 라이딩으로 이어지는 전통 목조 소금창고 '곰소염전' 반영.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 일주문 600m 전나무 숲 산책 & 간조 시 퇴적암 해식동굴 황금빛 서해 일몰 라이딩",
+    "nearby_relationship": "같은 코스로 묶인 곳: 채석강, 적벽강, 곰소염전",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "백제 633년 창건 천년 고찰로 600m 일주문 전나무 산책로와 국보급 목공예 대웅보전 꽃살문이 압권인 '내소사' + 7,000만 년 백악기 퇴적층이 수만 권의 책처럼 쌓인 해식단애 '채석강·적벽강' 간조 낙조 + 변산반도 해안도로 라이딩으로 이어지는 전통 목조 소금창고 '곰소염전' 반영.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=55203855-c891-4a23-83a4-1729ca70652b",
+    "source_summary": "전국 촬영후보지 마스터 #143 (2026-12-28 등록)",
+    "added_on": "2026-12-28",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 143,
+    "shooting_format": "ON BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Living Heritage",
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Fir Tree Temple Path, Layered Sea Cliffs & Traditional Salt Pans in Buan, Korea | ON BIKE [4K]",
+    "shooting_features": "백제 633년 창건 천년 고찰로 600m 일주문 전나무 산책로와 국보급 목공예 대웅보전 꽃살문이 압권인 '내소사' + 7,000만 년 백악기 퇴적층이 수만 권의 책처럼 쌓인 해식단애 '채석강·적벽강' 간조 낙조 + 변산반도 해안도로 라이딩으로 이어지는 전통 목조 소금창고 '곰소염전' 반영.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=55203855-c891-4a23-83a4-1729ca70652b",
+    "visitkorea_label": "대한민국 구석구석 (부안 내소사 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=55203855-c891-4a23-83a4-1729ca70652b"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=F0RcNQb3_Es",
+    "youtube_label": "유튜브 (전북 부안 내소사 · 채석강 · 적벽강)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=F0RcNQb3_Es"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JB-Spot143-165/b0b589e233.jpg",
+      "thumb": "photos/KR-JB-Spot143-165/b0b589e233_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot143-165/bb58cc7b42.jpg",
+      "thumb": "photos/KR-JB-Spot143-165/bb58cc7b42_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot143-165/e3cfaf29c7.jpg",
+      "thumb": "photos/KR-JB-Spot143-165/e3cfaf29c7_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
