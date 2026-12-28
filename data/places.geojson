@@ -14119,7 +14119,7 @@
     "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04ffbeec-351c-47a6-a7f0-a89b64a9edd5",
     "source_summary": "전국 촬영후보지 마스터 #134 (2026-12-27 등록)",
     "added_on": "2026-12-27",
-    "review_state": "unverified",
+    "review_state": "verified",
     "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
     "master_no": 134,
     "shooting_format": "ON·OFF 겸용",
@@ -14160,7 +14160,8 @@
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }
-    ]
+    ],
+    "verified_on": "2026-12-28"
    }
   },
   {
