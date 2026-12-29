@@ -15017,6 +15017,476 @@
     ],
     "verified_on": "2026-12-29"
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Spot144-166",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.33655,
+     37.770713
+    ]
+   },
+   "properties": {
+    "name": "가평 잣향기푸른숲",
+    "short_name": "잣향기푸른숲",
+    "aliases": [
+     "가평 잣향기푸른숲(축령산 잣나무숲) · 호명호수(산정 하늘호수) · 청평호반길",
+     "잣향기푸른숲",
+     "경기도잣향기푸른숲",
+     "호명호수",
+     "청평호반길"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "가평군",
+    "address": "경기도 가평군 상면 축령로 289-146",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "해발 450~600m 축령산·서리산 자락에 수령 80년 이상 잣나무가 국내 최대 규모로 뻗어 오른 '가평 잣향기푸른숲'의 숲 바람·목재 데크 발걸음 ASMR + 화전민마을 터·출렁다리 숲길 + 산꼭대기에 백두산 천지처럼 고요히 펼쳐진 '호명호수'의 물안개 반영과 북한강·청평호반 라이딩 연계.",
+    "best_season": [
+     "여름",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 여름 · 비 오는 날 · 아침 안개 낀 수령 80년 잣나무 원시림 & 청평호 산정 호수 반영",
+    "nearby_relationship": "같은 코스로 묶인 곳: 호명호수, 청평호반길",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "해발 450~600m 축령산·서리산 자락에 수령 80년 이상 잣나무가 국내 최대 규모로 뻗어 오른 '가평 잣향기푸른숲'의 숲 바람·목재 데크 발걸음 ASMR + 화전민마을 터·출렁다리 숲길 + 산꼭대기에 백두산 천지처럼 고요히 펼쳐진 '호명호수'의 물안개 반영과 북한강·청평호반 라이딩 연계.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=50a1b7e5-f5cd-4586-8839-fbca3ff177c1",
+    "source_summary": "전국 촬영후보지 마스터 #144 (2026-12-29 등록)",
+    "added_on": "2026-12-29",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 144,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Pure Nature ASMR",
+     "Visual Mystery",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Silent Korean Pine Forest & Sky Lake Above Cheongpyeong in Gapyeong, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "해발 450~600m 축령산·서리산 자락에 수령 80년 이상 잣나무가 국내 최대 규모로 뻗어 오른 '가평 잣향기푸른숲'의 숲 바람·목재 데크 발걸음 ASMR + 화전민마을 터·출렁다리 숲길 + 산꼭대기에 백두산 천지처럼 고요히 펼쳐진 '호명호수'의 물안개 반영과 북한강·청평호반 라이딩 연계.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=50a1b7e5-f5cd-4586-8839-fbca3ff177c1",
+    "visitkorea_label": "대한민국 구석구석 (가평 경기도잣향기푸른숲)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=50a1b7e5-f5cd-4586-8839-fbca3ff177c1"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=nKQTJ9Qwvcw",
+    "youtube_label": "유튜브 4K (가평 잣향기푸른숲 자연 ASMR 걷기 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=nKQTJ9Qwvcw"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GG-Spot144-166/f32150afc6.jpg",
+      "thumb": "photos/KR-GG-Spot144-166/f32150afc6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot144-166/bb38f78684.jpg",
+      "thumb": "photos/KR-GG-Spot144-166/bb38f78684_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot144-166/48775090b5.jpg",
+      "thumb": "photos/KR-GG-Spot144-166/48775090b5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CB-Spot145-167",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.493167,
+     36.826945
+    ]
+   },
+   "properties": {
+    "name": "진천 농다리",
+    "short_name": "농다리",
+    "aliases": [
+     "진천 농다리(천년 지네형 돌다리 · 미호강 물안개) · 초평호 미르309(초롱길) · 보탑사",
+     "농다리",
+     "초평호",
+     "초평호 미르309",
+     "초롱길",
+     "진천 보탑사"
+    ],
+    "country": "대한민국",
+    "region_1": "충청북도",
+    "region_2": "진천군",
+    "address": "충청북도 진천군 문백면 구산동리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "숲길·자연"
+    ],
+    "main_attraction": "고려 초기에 붉은 사암을 지네 모양으로 쌓아 올려 천 년 세월 홍수를 버텨낸 국내 최장·최고령 돌다리 '진천 농다리'와 여울물 흐르는 소리 ASMR + 미르숲 수변 데크를 따라 이어지는 국내 최장 309m 무주탑 현수교 '초평호 미르309' + 못 없이 전통 목조건축 기법으로 세운 백련산 '보탑사' 3층 목탑.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 이른 아침 미호강 물안개 피어오르는 천년 돌다리 & 309m 무주탑 호수 현수교",
+    "nearby_relationship": "같은 코스로 묶인 곳: 초평호 미르309, 보탑사",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "고려 초기에 붉은 사암을 지네 모양으로 쌓아 올려 천 년 세월 홍수를 버텨낸 국내 최장·최고령 돌다리 '진천 농다리'와 여울물 흐르는 소리 ASMR + 미르숲 수변 데크를 따라 이어지는 국내 최장 309m 무주탑 현수교 '초평호 미르309' + 못 없이 전통 목조건축 기법으로 세운 백련산 '보탑사' 3층 목탑.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d1bb88f3-c242-4979-95d1-e430a8dea0b5",
+    "source_summary": "전국 촬영후보지 마스터 #145 (2026-12-29 등록)",
+    "added_on": "2026-12-29",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 145,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Living Heritage",
+     "Visual Mystery",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "1,000-Year-Old Stone Bridge in Morning Mist & Lake Suspension Trail in Jincheon, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "고려 초기에 붉은 사암을 지네 모양으로 쌓아 올려 천 년 세월 홍수를 버텨낸 국내 최장·최고령 돌다리 '진천 농다리'와 여울물 흐르는 소리 ASMR + 미르숲 수변 데크를 따라 이어지는 국내 최장 309m 무주탑 현수교 '초평호 미르309' + 못 없이 전통 목조건축 기법으로 세운 백련산 '보탑사' 3층 목탑.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d1bb88f3-c242-4979-95d1-e430a8dea0b5",
+    "visitkorea_label": "대한민국 구석구석 (진천 농다리·초평호 여행)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d1bb88f3-c242-4979-95d1-e430a8dea0b5"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=fwz7CWi7JIA",
+    "youtube_label": "유튜브 (진천 농다리 & 초평호 미르309 출렁다리)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=fwz7CWi7JIA"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CB-Spot145-167/7cbf670145.jpg",
+      "thumb": "photos/KR-CB-Spot145-167/7cbf670145_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot145-167/fed6485807.jpg",
+      "thumb": "photos/KR-CB-Spot145-167/fed6485807_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CB-Spot145-167/446b6d0f91.jpg",
+      "thumb": "photos/KR-CB-Spot145-167/446b6d0f91_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Spot146-168",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.039574,
+     37.094875
+    ]
+   },
+   "properties": {
+    "name": "태백 구문소",
+    "short_name": "구문소",
+    "aliases": [
+     "태백 구문소(고생대 암석 동굴) · 검룡소(한강 발원지 이끼 계곡) · 함백산 만항재(1,330m 고원길)",
+     "구문소",
+     "태백 검룡소",
+     "검룡소",
+     "함백산 만항재"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "태백시",
+    "address": "강원특별자치도 태백시 동점동 498-123",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "강물이 산을 뚫고 지나가며 5억 년 전 고생대 퇴적암 절벽에 거대한 천연 돌문을 만든 국가지질공원 '구문소' + 514km 한강이 사계절 9℃ 지하수로 솟구쳐 오르며 용트림 이끼 암반을 흐르는 명승 '검룡소' 원시 계곡 ASMR + 국내에서 자전거나 차로 오를 수 있는 가장 높은 포장도로 고갯길(해발 1,330m) '함백산 만항재' 야생화·설경 능선 라이딩.",
+    "best_season": [
+     "여름",
+     "가을",
+     "겨울"
+    ],
+    "season_detail": "목록 기재: 여름 · 가을 · 겨울 · 한여름 야생화·겨울 설국 해발 1,330m 고원 업힐 & 원시 이끼 계곡물 ASMR",
+    "nearby_relationship": "같은 코스로 묶인 곳: 검룡소, 함백산 만항재",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "강물이 산을 뚫고 지나가며 5억 년 전 고생대 퇴적암 절벽에 거대한 천연 돌문을 만든 국가지질공원 '구문소' + 514km 한강이 사계절 9℃ 지하수로 솟구쳐 오르며 용트림 이끼 암반을 흐르는 명승 '검룡소' 원시 계곡 ASMR + 국내에서 자전거나 차로 오를 수 있는 가장 높은 포장도로 고갯길(해발 1,330m) '함백산 만항재' 야생화·설경 능선 라이딩.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8fb66ff6-505d-4227-9808-23491f95835a",
+    "source_summary": "전국 촬영후보지 마스터 #146 (2026-12-29 등록)",
+    "added_on": "2026-12-29",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 146,
+    "shooting_format": "ON BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Ancient Limestone Cave, Han River Source & Highest Paved Pass in Taebaek, Korea | ON BIKE [4K]",
+    "shooting_features": "강물이 산을 뚫고 지나가며 5억 년 전 고생대 퇴적암 절벽에 거대한 천연 돌문을 만든 국가지질공원 '구문소' + 514km 한강이 사계절 9℃ 지하수로 솟구쳐 오르며 용트림 이끼 암반을 흐르는 명승 '검룡소' 원시 계곡 ASMR + 국내에서 자전거나 차로 오를 수 있는 가장 높은 포장도로 고갯길(해발 1,330m) '함백산 만항재' 야생화·설경 능선 라이딩.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8fb66ff6-505d-4227-9808-23491f95835a",
+    "visitkorea_label": "대한민국 구석구석 (태백 구문소 공식 상세)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8fb66ff6-505d-4227-9808-23491f95835a"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=WUDMCp8YBeQ",
+    "youtube_label": "유튜브 4K (태백 검룡소·구문소 4K 여행)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=WUDMCp8YBeQ"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GW-Spot146-168/9326657a66.jpg",
+      "thumb": "photos/KR-GW-Spot146-168/9326657a66_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot146-168/1bb6bb5779.jpg",
+      "thumb": "photos/KR-GW-Spot146-168/1bb6bb5779_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot146-168/128a326db5.jpg",
+      "thumb": "photos/KR-GW-Spot146-168/128a326db5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-BS-Spot147-169",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.0158,
+     35.0589
+    ]
+   },
+   "properties": {
+    "name": "부산 암남공원 해안볼레길",
+    "short_name": "암남공원 해안볼레길",
+    "aliases": [
+     "부산 암남공원 해안볼레길 · 송도 용궁구름다리 · 두도전망대",
+     "암남공원 해안볼레길",
+     "암남공원",
+     "부산 암남공원",
+     "송도 용궁구름다리",
+     "두도전망대",
+     "송도 해안볼레길"
+    ],
+    "country": "대한민국",
+    "region_1": "부산광역시",
+    "region_2": "서구",
+    "address": "부산광역시 서구 암남공원로 185",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "부산 갈맷길 중 가장 원시적인 해안 기암절벽과 울창한 해송 숲이 어우러진 '암남공원 해안볼레길' + 바다 건너 무인도 동섬 상부를 잇는 길이 127m 해상 교량 '송도 용궁구름다리' 아래 철석이는 파도 ASMR + 공룡알 화석지대와 남항 외해 수평선을 180도로 조망하는 '두도전망대' 도보 트레킹.",
+    "best_season": [
+     "봄",
+     "가을",
+     "겨울"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 겨울 · 해운대·광안리 인파를 벗어난 붉은 기암절벽 파도 ASMR & 낙조 전망",
+    "nearby_relationship": "같은 코스로 묶인 곳: 송도 용궁구름다리, 두도전망대",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "부산 갈맷길 중 가장 원시적인 해안 기암절벽과 울창한 해송 숲이 어우러진 '암남공원 해안볼레길' + 바다 건너 무인도 동섬 상부를 잇는 길이 127m 해상 교량 '송도 용궁구름다리' 아래 철석이는 파도 ASMR + 공룡알 화석지대와 남항 외해 수평선을 180도로 조망하는 '두도전망대' 도보 트레킹.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=304cef06-6cda-49ca-8eaa-31404fbe8b38",
+    "source_summary": "전국 촬영후보지 마스터 #147 (2026-12-29 등록)",
+    "added_on": "2026-12-29",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 147,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Pure Nature ASMR",
+     "Visual Mystery"
+    ],
+    "eng_title_hook": "Quiet Pine Cliff Trail, Ocean Suspension Bridge & Sea Cave Views in Songdo, Busan | OFF BIKE [4K]",
+    "shooting_features": "부산 갈맷길 중 가장 원시적인 해안 기암절벽과 울창한 해송 숲이 어우러진 '암남공원 해안볼레길' + 바다 건너 무인도 동섬 상부를 잇는 길이 127m 해상 교량 '송도 용궁구름다리' 아래 철석이는 파도 ASMR + 공룡알 화석지대와 남항 외해 수평선을 180도로 조망하는 '두도전망대' 도보 트레킹.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=304cef06-6cda-49ca-8eaa-31404fbe8b38",
+    "visitkorea_label": "대한민국 구석구석 (부산 송도 용궁구름다리)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=304cef06-6cda-49ca-8eaa-31404fbe8b38"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=2jYXDG6YRvQ",
+    "youtube_label": "유튜브 4K (부산 송도 암남공원·용궁구름다리 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=2jYXDG6YRvQ"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-BS-Spot147-169/363188c6b9.jpg",
+      "thumb": "photos/KR-BS-Spot147-169/363188c6b9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Spot147-169/c3fd7f9a8e.jpg",
+      "thumb": "photos/KR-BS-Spot147-169/c3fd7f9a8e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-BS-Spot147-169/4dc89d3149.jpg",
+      "thumb": "photos/KR-BS-Spot147-169/4dc89d3149_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Spot148-170",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.509283,
+     34.885802
+    ]
+   },
+   "properties": {
+    "name": "순천만습지",
+    "short_name": "순천만습지",
+    "aliases": [
+     "순천만습지(S자 갯벌 물길 · 갈대밭 일몰) · 낙안읍성(조선 초가 성곽마을) · 선암사(승선교 아치 돌다리)",
+     "순천만",
+     "낙안읍성",
+     "순천 선암사",
+     "승선교"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "순천시",
+    "address": "전남광주통합특별시 순천시 순천만길 513-25",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "용산전망대에서 내려다보는 S자 갯벌 수로 황금 일몰과 30만 평 갈대숲 바람 소리 ASMR이 압권인 '순천만습지'(자전거 수변도로 직결) + 실제 주민들이 초가집에 거주하며 500년 조선 성곽의 숨결을 지키는 살아있는 민속마을 '낙안읍성' + 유네스코 세계유산으로 보물 '승선교' 무지개 돌다리와 전통 야생 다원이 어우러진 천년 고찰 '선암사'.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 가을 · 봄 · 황금빛 갈대밭 S자 갯벌 낙조 & 매화·단풍 물드는 유네스코 산사 아침",
+    "nearby_relationship": "같은 코스로 묶인 곳: 낙안읍성, 선암사",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "용산전망대에서 내려다보는 S자 갯벌 수로 황금 일몰과 30만 평 갈대숲 바람 소리 ASMR이 압권인 '순천만습지'(자전거 수변도로 직결) + 실제 주민들이 초가집에 거주하며 500년 조선 성곽의 숨결을 지키는 살아있는 민속마을 '낙안읍성' + 유네스코 세계유산으로 보물 '승선교' 무지개 돌다리와 전통 야생 다원이 어우러진 천년 고찰 '선암사'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a1e61c58-9cd2-4e6b-8147-c37f8b994e80",
+    "source_summary": "전국 촬영후보지 마스터 #148 (2026-12-29 등록)",
+    "added_on": "2026-12-29",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 148,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "S-Curve Tidal Flats Sunset, Living Joseon Village & Arched Temple Bridge in Suncheon | ON·OFF BIKE [4K]",
+    "shooting_features": "용산전망대에서 내려다보는 S자 갯벌 수로 황금 일몰과 30만 평 갈대숲 바람 소리 ASMR이 압권인 '순천만습지'(자전거 수변도로 직결) + 실제 주민들이 초가집에 거주하며 500년 조선 성곽의 숨결을 지키는 살아있는 민속마을 '낙안읍성' + 유네스코 세계유산으로 보물 '승선교' 무지개 돌다리와 전통 야생 다원이 어우러진 천년 고찰 '선암사'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a1e61c58-9cd2-4e6b-8147-c37f8b994e80",
+    "visitkorea_label": "대한민국 구석구석 (순천만·낙안읍성·선암사)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a1e61c58-9cd2-4e6b-8147-c37f8b994e80"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=GavTw4ey3W8",
+    "youtube_label": "유튜브 (순천 순천만습지·낙안읍성·선암사 여행)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=GavTw4ey3W8"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JN-Spot148-170/3d6763be36.jpg",
+      "thumb": "photos/KR-JN-Spot148-170/3d6763be36_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot148-170/11b8e2c939.jpg",
+      "thumb": "photos/KR-JN-Spot148-170/11b8e2c939_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot148-170/cf5d5800a1.jpg",
+      "thumb": "photos/KR-JN-Spot148-170/cf5d5800a1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
