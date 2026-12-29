@@ -4,7 +4,7 @@
 
 ## 구조
 - `index.html` `style.css` `app.js` — 지도(MapLibre + OpenFreeMap), 필터, 목록, 상세 카드, GPX 코스
-- `admin.js` — GitHub 연동: 링크 대기열(Issue), 미검증 장소 검증·삭제, GPX 업로드. 토큰은 기기 localStorage에만.
+- `admin.js` — GitHub 연동: 링크 대기열(Issue), 장소 삭제, GPX 업로드. 토큰은 기기 localStorage에만.
 - `data/places.geojson` — **마스터 데이터**. 엑셀·옛 HTML(`../자전거_여행지도/.atlas/manage_atlas.py`)도 이 파일을 읽는다.
 - `data/courses/` — GPX를 줄인 코스 데이터(`scripts/sync_gpx.py`가 생성). `uploads/`는 앱에서 올린 원본 GPX.
 - `photos/<장소ID>/` — 사진(1200px)과 썸네일(`_t`, 240px). `scripts/photos.py`가 관리.
@@ -74,7 +74,7 @@
 - `category`의 단어가 앱의 테마 아이콘(꽃·단풍·업힐·뷰포인트·일몰·물가·역사문화)을 정한다. 전망대는 '전망대', 업힐은 '업힐' 같은 단어를 넣는다.
 - `best_season`은 '5월 중순', '9월 하순~10월 중순'처럼 월을 숫자로 쓴다(앱의 월별 필터가 읽는다).
 - 확인하지 못한 정보는 추측하지 말고 `route_checks_required`나 `verification_status`에 '미확인'으로 남긴다.
-- `review_state`는 queue.py가 `unverified`로 넣는다. 사용자가 앱에서 '검증 완료'를 누르면 `verified`가 된다.
+- 앱에서는 별도 검증 절차를 거치지 않고 추가된 장소를 바로 표시한다.
 
 ## 개발
 - 미리보기: `python3 -m http.server 8765` (로컬에서는 서비스워커가 꺼진다)

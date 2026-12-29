@@ -89,8 +89,6 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .chip .ic { width: 15px; height: 15px; stroke-width: 1.8; }
 .chip.on { background: var(--text); color: var(--bg); border-color: var(--text); }
 .chip.now { font-weight: 600; }
-.chip.warn-chip { border-color: var(--warn); color: var(--warn); font-weight: 600; }
-.chip.warn-chip.on { background: var(--warn); color: #fff; border-color: var(--warn); }
 .chip.fmt-chip { font-weight: 600; }
 .chip-sep { flex: none; width: 1px; height: 18px; align-self: center; background: var(--line); margin: 0 2px; }
 
@@ -153,7 +151,6 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .mk:hover { transform: scale(1.12); }
 .mk.sel { transform: scale(1.35); border-color: var(--text); z-index: 2; }
 .mk.dim { opacity: .35; }
-.mk.new::after { content: ""; position: absolute; top: -3px; right: -3px; width: 11px; height: 11px; border-radius: 50%; background: var(--warn); border: 2px solid #fff; }
 
 /* ---------- detail ---------- */
 .detail, .courses {
@@ -267,11 +264,6 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .queue a { color: var(--text); word-break: break-all; }
 .queue .when { color: var(--muted); font-size: 12px; }
 .queue .memo { color: var(--muted); margin-top: 2px; }
-.review { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 10px 12px; margin: 0 0 12px; border-radius: 12px; background: var(--warn-soft); color: var(--warn); font-size: 13.5px; }
-.review b { flex: 1 1 100%; }
-.review button { border: 0; border-radius: 9px; padding: 7px 12px; font-weight: 700; font-size: 13px; }
-.review .ok { background: var(--accent); color: var(--surface); }
-.review .del { background: transparent; color: var(--warn); border: 1px solid currentColor; }
 .d-foot { padding: 14px 0 0; border-top: 1px solid var(--line); }
 
 /* ---------- 오늘의 추천 ---------- */

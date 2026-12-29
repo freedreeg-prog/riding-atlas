@@ -1,4 +1,4 @@
-/* 라이딩 아틀라스 — GitHub 연동 (링크 대기열, 미검증 장소 검증·삭제, GPX 업로드)
+/* 라이딩 아틀라스 — GitHub 연동 (링크 대기열, 장소 삭제, GPX 업로드)
  * 토큰은 이 기기 localStorage 에만 저장한다. 저장소에는 절대 들어가지 않는다. */
 'use strict';
 
@@ -175,7 +175,7 @@ async function submitLink(ev) {
   }
 }
 
-// ---------- places.geojson 직접 수정 (검증 완료·삭제) ----------
+// ---------- places.geojson 직접 수정 (삭제) ----------
 async function editPlaces(message, mutate) {
   const meta = await gh(`/contents/${PLACES_PATH}`);
   const text = meta.content ? b64decode(meta.content) : b64decode((await gh(`/git/blobs/${meta.sha}`)).content);
@@ -188,26 +188,6 @@ async function editPlaces(message, mutate) {
 }
 
 const today = () => new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD
-
-async function verifyPlace(id, btn) {
-  if (!hasToken()) { openPanel('settingsPanel'); return; }
-  btn.disabled = true; btn.textContent = '저장 중…';
-  try {
-    await editPlaces(`검증 완료: ${id}`, (data) => {
-      const f = data.features.find((x) => x.id === id);
-      if (!f) throw new Error('장소를 찾지 못했습니다');
-      f.properties.review_state = 'verified';
-      f.properties.verified_on = today();
-    });
-    const pl = state.places.find((x) => x.id === id);
-    pl.p.review_state = 'verified'; pl.p.verified_on = today(); pl.isNew = false;
-    state.markers.get(id)?.el.classList.remove('new');
-    openDetail(pl); renderChips(); render();
-  } catch (e) {
-    btn.disabled = false; btn.textContent = '검증 완료';
-    alert(e.status ? ghErrorText(e) : e.message);
-  }
-}
 
 async function deletePlace(id, btn) {
   if (!hasToken()) { openPanel('settingsPanel'); return; }
@@ -227,15 +207,7 @@ async function deletePlace(id, btn) {
 }
 
 // 상세 카드에 들어가는 부분 (app.js 의 openDetail 이 호출)
-function adminDetailHTML(pl) {
-  if (!pl.isNew) return '';
-  return `<div class="review"><b>미검증 — 자동으로 정리·추가된 장소입니다</b>
-    <span>내용을 확인한 뒤 표시를 바꿔주세요.</span>
-    <button class="ok" data-verify="${esc(pl.id)}">검증 완료</button>
-    <button class="del" data-delete="${esc(pl.id)}">삭제</button></div>`;
-}
 function adminFooterHTML(pl) {
-  if (pl.isNew) return '';
   return `<div class="d-foot"><button class="link-btn danger" data-delete="${esc(pl.id)}">이 장소 삭제</button></div>`;
 }
 
@@ -313,7 +285,6 @@ function bindAdmin() {
   });
   $('#gpxFile').addEventListener('change', (e) => { const f = e.target.files[0]; if (f) uploadGpx(f); e.target.value = ''; });
   $('#detail').addEventListener('click', (e) => {
-    const v = e.target.closest('[data-verify]'); if (v) verifyPlace(v.dataset.verify, v);
     const d = e.target.closest('[data-delete]'); if (d) deletePlace(d.dataset.delete, d);
   });
 }
