@@ -15487,6 +15487,480 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-DJ-Spot149-171",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.343908,
+     36.27308
+    ]
+   },
+   "properties": {
+    "name": "대전 노루벌 적십자생태원",
+    "short_name": "노루벌 적십자생태원",
+    "aliases": [
+     "대전 노루벌 적십자생태원(갑천 물돌이) · 구봉산 구봉정(신선봉 전망대) · 상보안유원지",
+     "노루벌 적십자생태원",
+     "노루벌",
+     "대전 노루벌",
+     "대전 구봉산",
+     "구봉정",
+     "상보안유원지"
+    ],
+    "country": "대한민국",
+    "region_1": "대전광역시",
+    "region_2": "서구",
+    "address": "대전광역시 서구 흑석동 산95-1 (노루벌 적십자생태원)",
+    "coordinate_status": "Nominatim 지명 기준 좌표 — 정확한 입구 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "대전 도심에서 20분 거리에 숨겨진 한반도형 갑천 180도 물돌이 지형을 구봉산 구봉정 능선에서 한눈에 조망하는 새벽 운해 절경 + 강변 평야를 따라 병풍처럼 늘어선 메타세쿼이아 숲길과 반딧불이 서식지 '노루벌 적십자생태원'의 강물 여울·풀벌레 ASMR(갑천 수변 자전거길 직결).",
+    "best_season": [
+     "여름",
+     "가을",
+     "겨울"
+    ],
+    "season_detail": "목록 기재: 여름 · 가을 · 겨울 · 갑천 180도 물돌이 새벽 운해 & 메타세쿼이아 수변 반영",
+    "nearby_relationship": "같은 코스로 묶인 곳: 구봉산 구봉정, 상보안유원지",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "대전 도심에서 20분 거리에 숨겨진 한반도형 갑천 180도 물돌이 지형을 구봉산 구봉정 능선에서 한눈에 조망하는 새벽 운해 절경 + 강변 평야를 따라 병풍처럼 늘어선 메타세쿼이아 숲길과 반딧불이 서식지 '노루벌 적십자생태원'의 강물 여울·풀벌레 ASMR(갑천 수변 자전거길 직결).",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=355b3ee9-f517-4ca2-8dbc-fa1a7d971301",
+    "source_summary": "전국 촬영후보지 마스터 #149 (2026-12-30 등록)",
+    "added_on": "2026-12-30",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 149,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Hidden 180° River Bend & Misty Dawn Forest 20 Mins from Daejeon, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "대전 도심에서 20분 거리에 숨겨진 한반도형 갑천 180도 물돌이 지형을 구봉산 구봉정 능선에서 한눈에 조망하는 새벽 운해 절경 + 강변 평야를 따라 병풍처럼 늘어선 메타세쿼이아 숲길과 반딧불이 서식지 '노루벌 적십자생태원'의 강물 여울·풀벌레 ASMR(갑천 수변 자전거길 직결).",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=355b3ee9-f517-4ca2-8dbc-fa1a7d971301",
+    "visitkorea_label": "대한민국 구석구석 (대전 노루벌 생태·유원지)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=355b3ee9-f517-4ca2-8dbc-fa1a7d971301"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=2RsZceAwLmQ",
+    "youtube_label": "유튜브 4K (대전 구봉산 노루벌 4K 드론·풍경)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=2RsZceAwLmQ"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-DJ-Spot149-171/f202bbb3a2.jpg",
+      "thumb": "photos/KR-DJ-Spot149-171/f202bbb3a2_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Spot149-171/4588c8032f.jpg",
+      "thumb": "photos/KR-DJ-Spot149-171/4588c8032f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-DJ-Spot149-171/789f60bd9e.jpg",
+      "thumb": "photos/KR-DJ-Spot149-171/789f60bd9e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ],
+    "coordinate_source": "Nominatim 지명(노루벌) 기준 좌표 — 정확한 입구 위치 재확인 필요"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot150-172",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.297862,
+     36.562798
+    ]
+   },
+   "properties": {
+    "name": "예천 회룡포",
+    "short_name": "회룡포",
+    "aliases": [
+     "예천 회룡포(내성천 350도 물돌이 · 뿅뿅다리) · 삼강주막 · 금당실 전통마을",
+     "회룡포",
+     "뿅뿅다리",
+     "회룡대",
+     "삼강주막",
+     "금당실마을"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "예천군",
+    "address": "경상북도 예천군",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "은빛 백사장을 두른 내성천이 마을을 350도 휘감아 돌아 만든 육지 속 섬 '회룡포'를 비룡산 장안사 회룡대 전망대에서 내려다보는 압도적 지형 + 타공 철판 다리 아래로 물결이 비치며 걷는 '뿅뿅다리' 발걸음·강물 ASMR + 1900년 세워져 세 물줄기 나루터를 지킨 마지막 전통 주막 '삼강주막'과 500년 송림 '금당실마을'(낙동강 자전거길 연계).",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄 · 가을 · 아침 안개 걷히는 350도 물돌이 모래섬 & 낙동강 자전거길 강변 라이딩",
+    "nearby_relationship": "같은 코스로 묶인 곳: 삼강주막, 금당실 전통마을",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "은빛 백사장을 두른 내성천이 마을을 350도 휘감아 돌아 만든 육지 속 섬 '회룡포'를 비룡산 장안사 회룡대 전망대에서 내려다보는 압도적 지형 + 타공 철판 다리 아래로 물결이 비치며 걷는 '뿅뿅다리' 발걸음·강물 ASMR + 1900년 세워져 세 물줄기 나루터를 지킨 마지막 전통 주막 '삼강주막'과 500년 송림 '금당실마을'(낙동강 자전거길 연계).",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=b5dc07b1-d639-4c04-b409-c548683fa2d6",
+    "source_summary": "전국 촬영후보지 마스터 #150 (2026-12-30 등록)",
+    "added_on": "2026-12-30",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 150,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일~1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "A 350° River-Locked Village, Perforated Steel Bridge & Last Ferry Tavern in Yecheon, Korea | ON·OFF BIKE [4K]",
+    "shooting_features": "은빛 백사장을 두른 내성천이 마을을 350도 휘감아 돌아 만든 육지 속 섬 '회룡포'를 비룡산 장안사 회룡대 전망대에서 내려다보는 압도적 지형 + 타공 철판 다리 아래로 물결이 비치며 걷는 '뿅뿅다리' 발걸음·강물 ASMR + 1900년 세워져 세 물줄기 나루터를 지킨 마지막 전통 주막 '삼강주막'과 500년 송림 '금당실마을'(낙동강 자전거길 연계).",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=b5dc07b1-d639-4c04-b409-c548683fa2d6",
+    "visitkorea_label": "대한민국 구석구석 (예천 회룡포 350° 물돌이)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=b5dc07b1-d639-4c04-b409-c548683fa2d6"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=Uz2BVsDiWEc",
+    "youtube_label": "유튜브 (예천 회룡포 · 뿅뿅다리 · 삼강주막)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=Uz2BVsDiWEc"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot150-172/2ee69d6bfb.jpg",
+      "thumb": "photos/KR-GB-Spot150-172/2ee69d6bfb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot150-172/43223c9382.jpg",
+      "thumb": "photos/KR-GB-Spot150-172/43223c9382_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot150-172/836608a802.jpg",
+      "thumb": "photos/KR-GB-Spot150-172/836608a802_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Spot151-173",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.243284,
+     35.90307
+    ]
+   },
+   "properties": {
+    "name": "완주 아원고택",
+    "short_name": "아원고택",
+    "aliases": [
+     "완주 아원고택(오성한옥마을 · 오성제 저수지) · 위봉산성 · 위봉폭포",
+     "아원고택",
+     "오성한옥마을",
+     "오성제",
+     "위봉산성",
+     "위봉폭포"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "완주군",
+    "address": "전북특별자치도 완주군 소양면 송광수만로 472-23",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "종남산 품에 안긴 250년 한옥과 노출콘크리트 현대 갤러리가 공존하는 '아원고택'(대청마루 수묵화 산수 액자 뷰) + 외나무 소나무가 수면 위에 거울처럼 비치는 새벽 '오성제 저수지'와 예술인들의 돌담길 '오성한옥마을' + 조선시대 산성 너머 60m 기암절벽에서 쏟아지는 2단 폭포 '위봉폭포'의 웅장한 물소리 ASMR.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 사계절 · 새벽 물안개 피어오르는 한옥 대청마루 액자 뷰 & 여름·가을 60m 위봉폭포 수량",
+    "nearby_relationship": "같은 코스로 묶인 곳: 위봉산성, 위봉폭포",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "종남산 품에 안긴 250년 한옥과 노출콘크리트 현대 갤러리가 공존하는 '아원고택'(대청마루 수묵화 산수 액자 뷰) + 외나무 소나무가 수면 위에 거울처럼 비치는 새벽 '오성제 저수지'와 예술인들의 돌담길 '오성한옥마을' + 조선시대 산성 너머 60m 기암절벽에서 쏟아지는 2단 폭포 '위봉폭포'의 웅장한 물소리 ASMR.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7f616212-8b00-4a45-88bb-d1d7aec466ef",
+    "source_summary": "전국 촬영후보지 마스터 #151 (2026-12-30 등록)",
+    "added_on": "2026-12-30",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 151,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Living Heritage",
+     "Visual Mystery",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "250-Year-Old Hanok Framed by Misty Mountains & a 60m Cliff Waterfall in Wanju, Korea | OFF BIKE [4K]",
+    "shooting_features": "종남산 품에 안긴 250년 한옥과 노출콘크리트 현대 갤러리가 공존하는 '아원고택'(대청마루 수묵화 산수 액자 뷰) + 외나무 소나무가 수면 위에 거울처럼 비치는 새벽 '오성제 저수지'와 예술인들의 돌담길 '오성한옥마을' + 조선시대 산성 너머 60m 기암절벽에서 쏟아지는 2단 폭포 '위봉폭포'의 웅장한 물소리 ASMR.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7f616212-8b00-4a45-88bb-d1d7aec466ef",
+    "visitkorea_label": "대한민국 구석구석 (완주 아원고택과 오성한옥마을)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=7f616212-8b00-4a45-88bb-d1d7aec466ef"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=N_xYAcNHeBg",
+    "youtube_label": "유튜브 4K (완주 오성한옥마을 · 오성제 · 아원고택 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=N_xYAcNHeBg"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JB-Spot151-173/1d3588db35.jpg",
+      "thumb": "photos/KR-JB-Spot151-173/1d3588db35_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot151-173/ec87c37b88.jpg",
+      "thumb": "photos/KR-JB-Spot151-173/ec87c37b88_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot151-173/d32135e14a.jpg",
+      "thumb": "photos/KR-JB-Spot151-173/d32135e14a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Spot152-174",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.665566,
+     36.018522
+    ]
+   },
+   "properties": {
+    "name": "서천 장항 송림산림욕장",
+    "short_name": "장항 송림산림욕장",
+    "aliases": [
+     "서천 장항 송림산림욕장(기벌포해전전망대 · 맥문동 해송숲) · 신성리 갈대밭 · 문헌서원",
+     "장항 송림산림욕장",
+     "장항송림산림욕장",
+     "기벌포해전전망대",
+     "신성리 갈대밭",
+     "서천 문헌서원"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "서천군",
+    "address": "충청남도 서천군 장항읍 장항산단로34번길 122-16",
+    "coordinate_status": "Nominatim 지명 기준 좌표 — 정확한 입구 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "1.5km 해안을 따라 1만 3천여 그루 곰솔 숲 아래 8월 보랏빛 맥문동 물결이 깔리는 '장항 송림산림욕장' + 해송 우듬지 15m 위를 걸으며 유네스코 서천갯벌 낙조를 마주하는 '장항 스카이워크' 파도·솔바람 ASMR + 금강자전거길 종착지 인근에서 끝없는 바람 소리를 들려주는 국내 4대 갈대 군락지 '신성리 갈대밭'과 고즈넉한 '문헌서원'.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 8월(보랏빛 맥문동) · 가을·겨울(황금 갈대밭 철새 일몰) · 사계절 평탄한 금강·서해 해송 라이딩",
+    "nearby_relationship": "같은 코스로 묶인 곳: 신성리 갈대밭, 문헌서원",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "1.5km 해안을 따라 1만 3천여 그루 곰솔 숲 아래 8월 보랏빛 맥문동 물결이 깔리는 '장항 송림산림욕장' + 해송 우듬지 15m 위를 걸으며 유네스코 서천갯벌 낙조를 마주하는 '장항 스카이워크' 파도·솔바람 ASMR + 금강자전거길 종착지 인근에서 끝없는 바람 소리를 들려주는 국내 4대 갈대 군락지 '신성리 갈대밭'과 고즈넉한 '문헌서원'.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=660c6a06-a2cf-4ed6-af45-9bf6c83adecf",
+    "source_summary": "전국 촬영후보지 마스터 #152 (2026-12-30 등록)",
+    "added_on": "2026-12-30",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 152,
+    "shooting_format": "ON BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Pure Nature ASMR",
+     "Seasonal Color",
+     "Living Heritage"
+    ],
+    "eng_title_hook": "Purple Coastal Pine Forest, Ocean Skywalk & Endless River Reeds in Seocheon, Korea | ON BIKE [4K]",
+    "shooting_features": "1.5km 해안을 따라 1만 3천여 그루 곰솔 숲 아래 8월 보랏빛 맥문동 물결이 깔리는 '장항 송림산림욕장' + 해송 우듬지 15m 위를 걸으며 유네스코 서천갯벌 낙조를 마주하는 '장항 스카이워크' 파도·솔바람 ASMR + 금강자전거길 종착지 인근에서 끝없는 바람 소리를 들려주는 국내 4대 갈대 군락지 '신성리 갈대밭'과 고즈넉한 '문헌서원'.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=660c6a06-a2cf-4ed6-af45-9bf6c83adecf",
+    "visitkorea_label": "대한민국 구석구석 (서천 장항송림산림욕장)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=660c6a06-a2cf-4ed6-af45-9bf6c83adecf"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=BNNzGgY9t6o",
+    "youtube_label": "유튜브 (서천 장항스카이워크 · 송림산림욕장 · 신성리갈대밭)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=BNNzGgY9t6o"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CN-Spot152-174/f4ee60b35c.jpg",
+      "thumb": "photos/KR-CN-Spot152-174/f4ee60b35c_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot152-174/c64b8965b1.jpg",
+      "thumb": "photos/KR-CN-Spot152-174/c64b8965b1_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot152-174/dba9027e8d.jpg",
+      "thumb": "photos/KR-CN-Spot152-174/dba9027e8d_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ],
+    "coordinate_source": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Spot153-175",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.663993,
+     33.446621
+    ]
+   },
+   "properties": {
+    "name": "제주 돌문화공원",
+    "short_name": "돌문화공원",
+    "aliases": [
+     "제주 돌문화공원(하늘연못 · 오백장군 돌탑) · 산굼부리(은빛 억새밭 · 마르화구) · 교래 곶자왈 숲길",
+     "돌문화공원",
+     "하늘연못",
+     "산굼부리",
+     "교래 곶자왈"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 조천읍 남조로 2023",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "숲길·자연"
+    ],
+    "main_attraction": "제주시 조천읍 중산간 100만 평 대지 위에 화산 현무암 거석과 전통 초가, 수면을 하늘 거울처럼 비추는 원형 '하늘연못(하늘못)'이 신화적 미장센을 자아내는 '제주 돌문화공원' + 용암 없이 폭발해 2km 둘레의 깊은 구멍만 남긴 국내 유일 마르형 분화구 '산굼부리' 은빛 억새 파도 + 원시 화산 용암지대 '교래 곶자왈' 숲바람·새소리 ASMR.",
+    "best_season": [
+     "가을",
+     "겨울"
+    ],
+    "season_detail": "목록 기재: 가을(산굼부리 은빛 억새) · 겨울·비 오는 날(돌문화공원 안개 낀 하늘연못 & 곶자왈 이끼 숲)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 산굼부리, 교래 곶자왈 숲길",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "제주시 조천읍 중산간 100만 평 대지 위에 화산 현무암 거석과 전통 초가, 수면을 하늘 거울처럼 비추는 원형 '하늘연못(하늘못)'이 신화적 미장센을 자아내는 '제주 돌문화공원' + 용암 없이 폭발해 2km 둘레의 깊은 구멍만 남긴 국내 유일 마르형 분화구 '산굼부리' 은빛 억새 파도 + 원시 화산 용암지대 '교래 곶자왈' 숲바람·새소리 ASMR.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=884fda46-55ac-4eb5-946c-1b747771a8a2",
+    "source_summary": "전국 촬영후보지 마스터 #153 (2026-12-30 등록)",
+    "added_on": "2026-12-30",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 153,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Sky Mirror Pond, Basalt Monoliths & Ancient Volcanic Crater Grasslands in Jeju, Korea | OFF BIKE [4K]",
+    "shooting_features": "제주시 조천읍 중산간 100만 평 대지 위에 화산 현무암 거석과 전통 초가, 수면을 하늘 거울처럼 비추는 원형 '하늘연못(하늘못)'이 신화적 미장센을 자아내는 '제주 돌문화공원' + 용암 없이 폭발해 2km 둘레의 깊은 구멍만 남긴 국내 유일 마르형 분화구 '산굼부리' 은빛 억새 파도 + 원시 화산 용암지대 '교래 곶자왈' 숲바람·새소리 ASMR.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=884fda46-55ac-4eb5-946c-1b747771a8a2",
+    "visitkorea_label": "대한민국 구석구석 (제주 돌문화공원 깊은 시간 산책)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=884fda46-55ac-4eb5-946c-1b747771a8a2"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=y_FiMpuBDDs",
+    "youtube_label": "유튜브 (제주 돌문화공원 신화의 정원 & 하늘연못)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=y_FiMpuBDDs"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Spot153-175/074774226f.jpg",
+      "thumb": "photos/KR-JJ-Spot153-175/074774226f_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot153-175/fec9cd2176.jpg",
+      "thumb": "photos/KR-JJ-Spot153-175/fec9cd2176_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot153-175/90b9382c96.jpg",
+      "thumb": "photos/KR-JJ-Spot153-175/90b9382c96_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
