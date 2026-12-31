@@ -16751,6 +16751,476 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-100-186",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.739021,
+     38.083431
+    ]
+   },
+   "properties": {
+    "name": "화천 파로호 산소100리길",
+    "short_name": "파로호 산소100리길",
+    "aliases": [
+     "화천 파로호 산소100리길(숲으로다리 수상 부교) · 비수구미 생태마을 · 꺼먹다리",
+     "파로호 산소100리길",
+     "산소100리길",
+     "숲으로다리",
+     "비수구미",
+     "꺼먹다리",
+     "파로호"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "화천군",
+    "address": "강원특별자치도 화천군 간동면 구만리 산58",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "북한강 파로호 물 위를 1.2km 수상 폰툰 부교('숲으로다리')로 가로지르는 초현실적 수면 자전거길 '산소100리길' + 육로가 끊겨 '육지 속 섬'이라 불리는 민통선 인접 원시 계곡 '비수구미'의 청정 물소리 ASMR + 1945년 가설되어 6·25 탄흔까지 간직한 등록문화유산 '꺼먹다리' 목조 트러스 감성.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄·가을 · 물안개 피어오르는 이른 아침 수상 부교 라이딩 & 단풍 계곡",
+    "nearby_relationship": "같은 코스로 묶인 곳: 비수구미 생태마을, 꺼먹다리",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "북한강 파로호 물 위를 1.2km 수상 폰툰 부교('숲으로다리')로 가로지르는 초현실적 수면 자전거길 '산소100리길' + 육로가 끊겨 '육지 속 섬'이라 불리는 민통선 인접 원시 계곡 '비수구미'의 청정 물소리 ASMR + 1945년 가설되어 6·25 탄흔까지 간직한 등록문화유산 '꺼먹다리' 목조 트러스 감성.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1e4f0ef5-b352-4604-b1b8-01b0ec39e011",
+    "source_summary": "전국 촬영후보지 마스터 #154 (2026-12-31 등록)",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 154,
+    "shooting_format": "ON BIKE",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Living Heritage"
+    ],
+    "eng_title_hook": "Cycling Across a Floating Bridge Through Morning Mist on Paroho Lake, Korea | ON BIKE [4K]",
+    "shooting_features": "북한강 파로호 물 위를 1.2km 수상 폰툰 부교('숲으로다리')로 가로지르는 초현실적 수면 자전거길 '산소100리길' + 육로가 끊겨 '육지 속 섬'이라 불리는 민통선 인접 원시 계곡 '비수구미'의 청정 물소리 ASMR + 1945년 가설되어 6·25 탄흔까지 간직한 등록문화유산 '꺼먹다리' 목조 트러스 감성.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1e4f0ef5-b352-4604-b1b8-01b0ec39e011",
+    "visitkorea_label": "대한민국 구석구석 (화천 파로호 산소 100리길)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1e4f0ef5-b352-4604-b1b8-01b0ec39e011"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=3kX9P5b_qzw",
+    "youtube_label": "유튜브 (화천 산소100리길 라이딩)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=3kX9P5b_qzw"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GW-100-186/98ec11131b.jpg",
+      "thumb": "photos/KR-GW-100-186/98ec11131b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-100-186/d9b0014755.jpg",
+      "thumb": "photos/KR-GW-100-186/d9b0014755_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-100-186/2d4089af8a.jpg",
+      "thumb": "photos/KR-GW-100-186/2d4089af8a_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Spot155-187",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.012177,
+     35.184337
+    ]
+   },
+   "properties": {
+    "name": "담양 소쇄원",
+    "short_name": "소쇄원",
+    "aliases": [
+     "담양 소쇄원(광풍각 · 제월당 대숲 계곡) · 명옥헌 원림(연못 정자) · 관방제림",
+     "소쇄원",
+     "명옥헌 원림",
+     "명옥헌",
+     "관방제림"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "담양군",
+    "address": "전남광주통합특별시 담양군 가사문학면 소쇄원길 17",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "해안·물가",
+     "숲길·자연",
+     "역사·전통"
+    ],
+    "main_attraction": "16세기 조선 선비 양산보가 자연에 순응해 가꾼 한국 최고 민간 별서 정원 '소쇄원'의 대나무 바람과 계곡 물소리 ASMR + 사각 연못 위로 진분홍 배롱나무가 수면 반영을 이루는 '명옥헌 원림' + 300년 넘은 느티·푸조나무가 1.2km 제방을 덮은 천연기념물 풍치림 '관방제림' 산책.",
+    "best_season": [
+     "8월"
+    ],
+    "season_detail": "목록 기재: 여름(7~8월 명옥헌 붉은 배롱나무 & 대숲 계곡) · 가을 단풍(관방제림 고목 터널)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 명옥헌 원림, 관방제림",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "16세기 조선 선비 양산보가 자연에 순응해 가꾼 한국 최고 민간 별서 정원 '소쇄원'의 대나무 바람과 계곡 물소리 ASMR + 사각 연못 위로 진분홍 배롱나무가 수면 반영을 이루는 '명옥헌 원림' + 300년 넘은 느티·푸조나무가 1.2km 제방을 덮은 천연기념물 풍치림 '관방제림' 산책.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4e04c10c-a47b-4fac-b4d2-337ac28efff0",
+    "source_summary": "전국 촬영후보지 마스터 #155 (2026-12-31 등록)",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 155,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Living Heritage",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "16th-Century Bamboo Garden, Crape Myrtle Pond & 300-Year-Old Forest in Damyang, Korea | OFF BIKE [4K]",
+    "shooting_features": "16세기 조선 선비 양산보가 자연에 순응해 가꾼 한국 최고 민간 별서 정원 '소쇄원'의 대나무 바람과 계곡 물소리 ASMR + 사각 연못 위로 진분홍 배롱나무가 수면 반영을 이루는 '명옥헌 원림' + 300년 넘은 느티·푸조나무가 1.2km 제방을 덮은 천연기념물 풍치림 '관방제림' 산책.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4e04c10c-a47b-4fac-b4d2-337ac28efff0",
+    "visitkorea_label": "대한민국 구석구석 (담양 소쇄원)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4e04c10c-a47b-4fac-b4d2-337ac28efff0"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=wSCvTHq-Q10",
+    "youtube_label": "유튜브 4K (명승 제40호 담양 소쇄원)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=wSCvTHq-Q10"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JN-Spot155-187/1d74ca1bfe.jpg",
+      "thumb": "photos/KR-JN-Spot155-187/1d74ca1bfe_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot155-187/b69902b921.jpg",
+      "thumb": "photos/KR-JN-Spot155-187/b69902b921_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Spot155-187/cf3b27bb07.jpg",
+      "thumb": "photos/KR-JN-Spot155-187/cf3b27bb07_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot156-188",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.255061,
+     36.453228
+    ]
+   },
+   "properties": {
+    "name": "상주 경천섬",
+    "short_name": "경천섬",
+    "aliases": [
+     "상주 경천섬(범월교 강 위 생태섬) · 경천대 전망대(낙동강 제1경) · 상주보 자전거길",
+     "경천섬",
+     "상주 경천대",
+     "경천대",
+     "범월교",
+     "상주보"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "상주시",
+    "address": "경상북도 상주시 용마로 415 (도남동)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "낙동강 상주보 위 거대한 하중도 '경천섬'과 수면 위를 길게 잇는 목조 보도교 '범월교'의 황금빛 노을 실루엣 + '낙동강 제1경'으로 꼽히는 기암절벽 위 정자 무우정과 '경천대 전망대'에서 굽어보는 압도적 강물 굽이 파노라마 + 국토종주 낙동강 자전거길의 광활한 바람·강물 ASMR.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄(유채꽃) · 가을(황금 코스모스·메밀꽃 & 낙동강 억새 노을) 평탄한 강변 라이딩",
+    "nearby_relationship": "같은 코스로 묶인 곳: 경천대 전망대, 상주보 자전거길",
+    "cycling_use": "자전거 라이딩(ON BIKE) 중심 촬영 코스. 누적 상승고도·차량 통행·보급 지점은 출발 전 확인 필요",
+    "visual_value": "낙동강 상주보 위 거대한 하중도 '경천섬'과 수면 위를 길게 잇는 목조 보도교 '범월교'의 황금빛 노을 실루엣 + '낙동강 제1경'으로 꼽히는 기암절벽 위 정자 무우정과 '경천대 전망대'에서 굽어보는 압도적 강물 굽이 파노라마 + 국토종주 낙동강 자전거길의 광활한 바람·강물 ASMR.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1ddeef8e-9f6b-49ac-8084-7457933a1d4c",
+    "source_summary": "전국 촬영후보지 마스터 #156 (2026-12-31 등록)",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 156,
+    "shooting_format": "ON BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Sunset Bridge Across a River Island & Nakdong River Cliff Panorama in Sangju, Korea | ON BIKE [4K]",
+    "shooting_features": "낙동강 상주보 위 거대한 하중도 '경천섬'과 수면 위를 길게 잇는 목조 보도교 '범월교'의 황금빛 노을 실루엣 + '낙동강 제1경'으로 꼽히는 기암절벽 위 정자 무우정과 '경천대 전망대'에서 굽어보는 압도적 강물 굽이 파노라마 + 국토종주 낙동강 자전거길의 광활한 바람·강물 ASMR.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1ddeef8e-9f6b-49ac-8084-7457933a1d4c",
+    "visitkorea_label": "대한민국 구석구석 (상주 경천대)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=1ddeef8e-9f6b-49ac-8084-7457933a1d4c"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=MFSX_bUN8rc",
+    "youtube_label": "유튜브 (상주 경천섬 · 경천대 여행)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=MFSX_bUN8rc"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot156-188/c88c440ac6.jpg",
+      "thumb": "photos/KR-GB-Spot156-188/c88c440ac6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot156-188/8bdfb2b8a1.jpg",
+      "thumb": "photos/KR-GB-Spot156-188/8bdfb2b8a1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot156-188/e0e94b798e.jpg",
+      "thumb": "photos/KR-GB-Spot156-188/e0e94b798e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Spot157-189",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.538554,
+     36.277274
+    ]
+   },
+   "properties": {
+    "name": "보령 죽도 상화원",
+    "short_name": "죽도 상화원",
+    "aliases": [
+     "보령 죽도 상화원(바다 위 한국식 회랑 정원) · 충청수영성(오천항 서해 절벽 성곽)",
+     "죽도 상화원",
+     "상화원",
+     "보령 충청수영성",
+     "충청수영성",
+     "오천항"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "보령시",
+    "address": "충청남도 보령시 남포면 남포방조제로 408-52",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "섬 전체를 감싸며 바다와 맞닿은 약 1km 지붕형 한옥 회랑이 서해 수평선과 몽환적 기하학 구도를 이루는 비밀 정원 '죽도 상화원'(파도 소리 ASMR) + 조선 수군 사령부가 자리했던 천수만 오천항 절벽 위 성곽 '충청수영성' 영보정에서 내려다보는 포구 낙조.",
+    "best_season": [
+     "봄",
+     "가을"
+    ],
+    "season_detail": "목록 기재: 봄~가을(금·토·일·공휴일 개방 시즌 · 해질녘 지붕 회랑 서해 낙조 & 오천항 고요한 새벽)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 충청수영성",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "섬 전체를 감싸며 바다와 맞닿은 약 1km 지붕형 한옥 회랑이 서해 수평선과 몽환적 기하학 구도를 이루는 비밀 정원 '죽도 상화원'(파도 소리 ASMR) + 조선 수군 사령부가 자리했던 천수만 오천항 절벽 위 성곽 '충청수영성' 영보정에서 내려다보는 포구 낙조.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4a7734b-9606-4708-9148-d4efd547e807",
+    "source_summary": "전국 촬영후보지 마스터 #157 (2026-12-31 등록)",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 157,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Hidden Sea Island Wrapped in a 1km Hanok Corridor & Cliff Fortress in Boryeong, Korea | [4K]",
+    "shooting_features": "섬 전체를 감싸며 바다와 맞닿은 약 1km 지붕형 한옥 회랑이 서해 수평선과 몽환적 기하학 구도를 이루는 비밀 정원 '죽도 상화원'(파도 소리 ASMR) + 조선 수군 사령부가 자리했던 천수만 오천항 절벽 위 성곽 '충청수영성' 영보정에서 내려다보는 포구 낙조.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4a7734b-9606-4708-9148-d4efd547e807",
+    "visitkorea_label": "대한민국 구석구석 (보령 죽도)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4a7734b-9606-4708-9148-d4efd547e807"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=-aDCJQtlVvU",
+    "youtube_label": "유튜브 4K (보령 죽도 상화원 한국식 전통 정원)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=-aDCJQtlVvU"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CN-Spot157-189/03f8fb8728.jpg",
+      "thumb": "photos/KR-CN-Spot157-189/03f8fb8728_t.jpg",
+      "credit": "한국관광공사 · 최현호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot157-189/697ca8bc69.jpg",
+      "thumb": "photos/KR-CN-Spot157-189/697ca8bc69_t.jpg",
+      "credit": "한국관광공사 · 최현호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot157-189/a55ac56508.jpg",
+      "thumb": "photos/KR-CN-Spot157-189/a55ac56508_t.jpg",
+      "credit": "한국관광공사 · 최현호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GG-Spot158-190",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.2821,
+     37.082
+    ]
+   },
+   "properties": {
+    "name": "안성 고삼호수",
+    "short_name": "고삼호수",
+    "aliases": [
+     "안성 고삼호수(물안개 수상 좌대 실루엣) · 안성팜랜드(호밀밭 · 코스모스 초원)",
+     "고삼호수",
+     "고삼저수지",
+     "안성팜랜드"
+    ],
+    "country": "대한민국",
+    "region_1": "경기도",
+    "region_2": "안성시",
+    "address": "경기도 안성시 고삼면 봉산리",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "일출·야경",
+     "해안·물가"
+    ],
+    "main_attraction": "새벽 짙은 물안개 사이로 호수 위에 점처럼 떠 있는 목조 수상 좌대들이 초현실적인 수묵화 실루엣을 만들어내는 영화 <섬> 촬영지 '고삼호수'의 적막한 물결 ASMR + 끝없는 지평선처럼 펼쳐진 초록 호밀밭과 가을 꽃 능선을 걷는 '안성팜랜드' 초원 뷰.",
+    "best_season": [
+     "5월",
+     "11월"
+    ],
+    "season_detail": "목록 기재: 봄(4~5월 푸른 호밀밭) · 가을(9~11월 고삼호수 짙은 새벽 물안개 & 코스모스 초원)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 안성팜랜드",
+    "cycling_use": "도보·전망 위주(OFF BIKE) 촬영 코스. 차량·대중교통 접근 후 도보 이동 권장, 자전거 진입·보관 가능 여부는 현장 확인 필요",
+    "visual_value": "새벽 짙은 물안개 사이로 호수 위에 점처럼 떠 있는 목조 수상 좌대들이 초현실적인 수묵화 실루엣을 만들어내는 영화 <섬> 촬영지 '고삼호수'의 적막한 물결 ASMR + 끝없는 지평선처럼 펼쳐진 초록 호밀밭과 가을 꽃 능선을 걷는 '안성팜랜드' 초원 뷰.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ffdbe6d9-7019-4bb1-8a34-c63846d0dac4",
+    "source_summary": "전국 촬영후보지 마스터 #158 (2026-12-31 등록)",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 158,
+    "shooting_format": "OFF BIKE",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Seasonal Color",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Floating Cabins in Morning Lake Fog & Endless Rye Meadows in Anseong, Korea | OFF BIKE [4K]",
+    "shooting_features": "새벽 짙은 물안개 사이로 호수 위에 점처럼 떠 있는 목조 수상 좌대들이 초현실적인 수묵화 실루엣을 만들어내는 영화 <섬> 촬영지 '고삼호수'의 적막한 물결 ASMR + 끝없는 지평선처럼 펼쳐진 초록 호밀밭과 가을 꽃 능선을 걷는 '안성팜랜드' 초원 뷰.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ffdbe6d9-7019-4bb1-8a34-c63846d0dac4",
+    "visitkorea_label": "대한민국 구석구석 (안성 고삼호수)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ffdbe6d9-7019-4bb1-8a34-c63846d0dac4"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=fDt2T67MNfk",
+    "youtube_label": "유튜브 4K (안성 고삼저수지 힐링 드론 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=fDt2T67MNfk"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GG-Spot158-190/5226262998.jpg",
+      "thumb": "photos/KR-GG-Spot158-190/5226262998_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot158-190/1fce9b8780.jpg",
+      "thumb": "photos/KR-GG-Spot158-190/1fce9b8780_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GG-Spot158-190/15207b4ae1.jpg",
+      "thumb": "photos/KR-GG-Spot158-190/15207b4ae1_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
