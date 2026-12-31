@@ -4913,7 +4913,7 @@
      "1월~12월"
     ],
     "season_detail": "연중무휴. 링크는 눈 내린 날의 설경을 소개하며, 설경은 눈이 온 직후에만 볼 수 있어 당일 적설 확인 필요. 계절별 꽃의 정확한 시기는 미확인",
-    "other_seasons": "2026년 5월 기사에 노란 금작화가 핀 맞이정원 소개. 2026년 12월에는 금~일요일 야간 행사 기사가 있음(일정·요금 확인 필요)",
+    "other_seasons": "2026년 5월 기사에 노란 금작화가 핀 맞이정원 소개. 2026년 12월에는 금~일요일 야간 행사 기사가 있음(일정·요금 확인 필요) / 전남 월별 추천(#19)에서 1월(설경)·10월(가을 정원) 명소로 소개",
     "terrain_context": "바다를 메운 간척지 위에 만든 정원. 주변 도로의 경사·바람 조건은 미확인",
     "nearby_relationship": "영암금호방조제(약 2km), 솔라시도 태양광발전소, 목포 방면 연계",
     "cycling_use": "영암금호방조제와 묶는 목적지 후보. 정원 내 자전거 반입·입구 보관 가능 여부는 미확인. 근처 솔라시도로는 OSM에 자동차 중심 간선도로(expressway)로 표시돼 자전거 통행 가능 여부 확인 필요",
@@ -4935,7 +4935,8 @@
     ],
     "additional_source_urls": [
      "https://info.koreacharts.com/tour/3336621/contents.html",
-     "https://v.daum.net/v/20260505192700940"
+     "https://v.daum.net/v/20260505192700940",
+     "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ=="
     ],
     "verification_status": "주소·좌표·운영시간은 한국관광공사 정보로 확인. 11~2월 09:00~17:00(입장 마감 16:00), 3~10월 09:00~18:00(입장 마감 17:00). 성인 입장료 주중 10,000원·주말 12,000원은 한국관광공사 정보를 옮긴 사이트 기준",
     "added_on": "2026-12-19",
@@ -15956,6 +15957,795 @@
      {
       "src": "photos/KR-JJ-Spot153-175/90b9382c96.jpg",
       "thumb": "photos/KR-JJ-Spot153-175/90b9382c96_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Gunsan-Oknyeo-176",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.6199,
+     35.9538
+    ]
+   },
+   "properties": {
+    "name": "군산 옥녀교차로 청보리밭",
+    "short_name": "옥녀교차로",
+    "aliases": [
+     "군산 내초동 옥녀교차로",
+     "옥녀교차로 메타세쿼이아"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "군산시",
+    "locality": "내초동",
+    "address": "전북특별자치도 군산시 옥녀로 102 (내초동 212-19 일대)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 진입로·촬영 포인트 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "숲길·자연",
+     "전망",
+     "설경"
+    ],
+    "main_attraction": "약 10만 평의 탁 트인 평야 한가운데 메타세쿼이아 군락이 우뚝 선 청보리밭·설경 사진 명소",
+    "best_season": [
+     "4월 하순",
+     "5월 초",
+     "5월 중순",
+     "1월~2월"
+    ],
+    "season_detail": "4월 말~5월 중순 청보리밭이 가장 유명하며, 겨울철 눈이 쌓인 날에는 메타세쿼이아 설경 명소로 인기. 연중 개방·무료(농경지 출입 주의)",
+    "other_seasons": "여름 녹음과 가을 들판 풍경도 개방감이 뛰어남",
+    "terrain_context": "평탄한 간척 평야 지대. 인근 자동차 전용도로·산업단지 도로에 대형 화물차 통행이 잦아 주의 필요",
+    "nearby_relationship": "새만금 방조제, 비응항, 군산 은파호수공원·근대역사박물관 방면 연계",
+    "cycling_use": "군산 해안·새만금 방면 라이딩 정차·포토 스팟. 사유지·농경지 내부 자전거 진입 금지, 안전한 갓길·공터 정차 후 촬영 권장",
+    "visual_value": "높음—건물 없는 지평선과 메타세쿼이아 군락의 이국적인 구도",
+    "story_value": "보통—농업용 간척지에 조성된 들판과 가로수 군락이 SNS 출사지로 알려짐",
+    "route_checks_required": [
+     "주변 도로 대형 화물차 통행량",
+     "안전한 자전거 정차 공간",
+     "작황·개화·적설 상황",
+     "보급·화장실(현장 편의시설 없음)"
+    ],
+    "source_url": "https://www.instagram.com/p/DhiJUHCoIGc/?img_index=3&fqnt=MW1kZzM5am9lMWVnZA==",
+    "source_summary": "인스타그램 게시물(#18): 전북특별자치도 군산시 내초동 옥녀교차로",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2724127"
+    ],
+    "user_note": "전북특별자치도 군산시 내초동(지도에 '옥녀교차로' 검색하면 나와요!)",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 18,
+    "photos": [
+     {
+      "src": "photos/KR-JB-Gunsan-Oknyeo-176/3982a6af0f.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Oknyeo-176/3982a6af0f_t.jpg",
+      "credit": "한국관광공사 · 유영주 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Gunsan-Oknyeo-176/00417865b6.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Oknyeo-176/00417865b6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Gunsan-Oknyeo-176/d3d4f94267.jpg",
+      "thumb": "photos/KR-JB-Gunsan-Oknyeo-176/d3d4f94267_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Mokpo-Yudalsan-177",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.372467,
+     34.790336
+    ]
+   },
+   "properties": {
+    "name": "목포 유달산",
+    "short_name": "유달산",
+    "aliases": [
+     "유달산 일주도로",
+     "유달산 노적봉",
+     "유달산 조각공원"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "목포시",
+    "locality": "죽교동",
+    "address": "전라남도 목포시 유달로 122 (죽교동 산27-3 일원)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 일주도로·주차장 위치 재확인 필요",
+    "category": [
+     "전망",
+     "업힐",
+     "꽃 명소",
+     "해안·물가"
+    ],
+    "main_attraction": "목포 시내와 다도해·목포대교를 한눈에 내려다보는 기암괴석 명산과 약 2.7km 유달산 일주도로",
+    "best_season": [
+     "2월",
+     "4월",
+     "5월"
+    ],
+    "season_detail": "상시 개방·무료. 사용자 추천 2월·5월(겨울 맑은 바다 조망 및 5월 신록), 3월 말~4월 초 개나리·벚꽃 봄꽃 시즌도 유명",
+    "other_seasons": "사계절 일몰·야경 조망 가능하며 해상케이블카와 연계 관광 가능",
+    "terrain_context": "해발 228m 암산. 산 허리를 감싸는 약 2.7km 유달산 일주도로는 구불구불하고 경사가 있는 언덕길",
+    "nearby_relationship": "목포 근대역사관, 목포 해상케이블카, 목포대교·고하도, 영산강 자전거길 종주 끝점 연계",
+    "cycling_use": "유달산 일주도로(차도) 업힐·조망 라이딩 코스로 활용 가능. 등산로·계단 구간은 자전거 불가, 봄축제 기간 차량·진입 통제 여부 확인 필요",
+    "visual_value": "높음—노적봉·일등바위 암봉과 목포항·다도해 파노라마 전망",
+    "story_value": "높음—임진왜란 이순신 장군 노적봉 일화와 목포 근대사가 깃든 상징적 명산",
+    "route_checks_required": [
+     "유달산 일주도로 경사·노면",
+     "축제 기간 통제 여부",
+     "자전거 거치·보관 위치(미확인)",
+     "보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 2월·5월 목포 유달산",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=126257"
+    ],
+    "user_note": "2월 목포 유달산, 5월 목포 유달산",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Mokpo-Yudalsan-177/3dfed2b5db.jpg",
+      "thumb": "photos/KR-JN-Mokpo-Yudalsan-177/3dfed2b5db_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Mokpo-Yudalsan-177/f1d628df4d.jpg",
+      "thumb": "photos/KR-JN-Mokpo-Yudalsan-177/f1d628df4d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Mokpo-Yudalsan-177/fc0751d119.jpg",
+      "thumb": "photos/KR-JN-Mokpo-Yudalsan-177/fc0751d119_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gwangyang-Maehwa-178",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.715305,
+     35.080349
+    ]
+   },
+   "properties": {
+    "name": "광양 매화마을",
+    "short_name": "매화마을",
+    "aliases": [
+     "섬진마을",
+     "청매실농원"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "광양시",
+    "locality": "다압면",
+    "address": "전라남도 광양시 다압면 섬진강매화로 1563-1 (지목1길 55 일원)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 마을 입구·인증센터 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "해안·물가",
+     "전망"
+    ],
+    "main_attraction": "섬진강 변 산자락을 하얗게 뒤덮는 대규모 매화 군락지와 장독대 풍경",
+    "best_season": [
+     "3월 초",
+     "3월 중순"
+    ],
+    "season_detail": "3월 초~중순 매화 개화 절정. 축제 기간(보통 3월 중) 07:00~17:00 매표, 입장료 성인 6,000원(전액 지역상품권 환급)·비축제 기간 무료(변동 확인 필요)",
+    "other_seasons": "5~6월 매실 수확기 및 사계절 섬진강 강변 라이딩 경유지",
+    "terrain_context": "섬진강변 평탄한 자전거길에서 마을 언덕(청매실농원)으로 올라가는 경사 구간 존재",
+    "nearby_relationship": "섬진강 자전거길 매화마을 인증센터, 구례 산수유마을, 하동 화개장터·십리벚꽃길 연계",
+    "cycling_use": "국토종주 섬진강 자전거길 핵심 경유지이자 인증센터 인접. 축제 성수기에는 마을 내 차 없는 거리·보행자 혼잡으로 자전거 끌바·입구 거치 권장",
+    "visual_value": "높음—섬진강 물줄기와 백매·홍매·전통 장독대가 어우러진 봄 대표 풍경",
+    "story_value": "높음—청매실농원 홍쌍리 명인과 섬진강 매화문화의 발상지",
+    "route_checks_required": [
+     "매화 개화 시기",
+     "축제 기간 교통 통제 및 자전거 보관",
+     "마을 언덕 경사",
+     "보급·화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 3월 광양 매화마을",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=126669"
+    ],
+    "user_note": "3월 광양 매화마을",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Gwangyang-Maehwa-178/34f0266fc9.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Maehwa-178/34f0266fc9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gwangyang-Maehwa-178/32645a938b.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Maehwa-178/32645a938b_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gwangyang-Maehwa-178/c852c0ea68.jpg",
+      "thumb": "photos/KR-JN-Gwangyang-Maehwa-178/c852c0ea68_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Gangjin-Nammireuksa-179",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.855455,
+     34.65315
+    ]
+   },
+   "properties": {
+    "name": "강진 남미륵사",
+    "short_name": "남미륵사",
+    "aliases": [
+     "세계불교미륵대종 남미륵사"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "강진군",
+    "locality": "군동면",
+    "address": "전라남도 강진군 군동면 풍동1길 24-13",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 사찰 입구·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "역사·전통"
+    ],
+    "main_attraction": "약 21만 평 경내를 수놓는 서부해당화·철쭉 터널과 높이 36m 황동 아미타대불",
+    "best_season": [
+     "4월 초",
+     "4월 중순",
+     "4월 하순"
+    ],
+    "season_detail": "매일 08:00~17:00(입장 마감 16:30경), 입장료·주차료 무료. 4월 초~중순 서부해당화, 4월 중순~하순 붉은 철쭉이 절정",
+    "other_seasons": "여름 연꽃(빅토리아연 등), 가을 국화 등 계절별 꽃 경관",
+    "terrain_context": "강진 평야와 나지막한 구릉지. 사찰 진입로는 완만한 편이나 봄꽃 주말 차량 정체 심함",
+    "nearby_relationship": "강진만 생태공원, 다산초당, 강진 가우도·백운동 원림 연계",
+    "cycling_use": "강진 봄꽃 투어 목적지. 사찰 경내는 도보 관람 구역이므로 입구 주차장 부근 보관(전용 거치대 유무 미확인) 후 도보 이동 권장",
+    "visual_value": "높음—분홍빛 서부해당화·붉은 철쭉 군락과 초대형 불상의 이국적 대비",
+    "story_value": "보통—1980년 법흥 스님이 창건해 40여 년간 가꾼 대규모 사찰 꽃 정원",
+    "route_checks_required": [
+     "서부해당화·철쭉 개화 상황",
+     "봄 성수기 진입로 차량 혼잡",
+     "자전거 보관 가능 여부(미확인)",
+     "보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 4월 강진 남미륵사",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2714792"
+    ],
+    "user_note": "4월 강진 남미륵사",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Gangjin-Nammireuksa-179/7ea7a978eb.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Nammireuksa-179/7ea7a978eb_t.jpg",
+      "credit": "한국관광공사 · 심성영 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gangjin-Nammireuksa-179/7a7a805af8.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Nammireuksa-179/7a7a805af8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Gangjin-Nammireuksa-179/c7771729ee.jpg",
+      "thumb": "photos/KR-JN-Gangjin-Nammireuksa-179/c7771729ee_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Muan-Hoesan-180",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.5254,
+     34.8627
+    ]
+   },
+   "properties": {
+    "name": "무안 회산백련지",
+    "short_name": "회산백련지",
+    "aliases": [
+     "무안회산백련지",
+     "동양 최대 백련 자생지"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "무안군",
+    "locality": "일로읍",
+    "address": "전라남도 무안군 일로읍 백련로 333",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 정문·주차장 위치 재확인 필요",
+    "category": [
+     "꽃 명소",
+     "해안·물가"
+    ],
+    "main_attraction": "약 10만 평 규모 저수지를 가득 채우는 동양 최대 백련 자생지와 수변 생태탐방로",
+    "best_season": [
+     "6월 하순",
+     "7월",
+     "8월"
+    ],
+    "season_detail": "관람시간 09:00~18:00(연중무휴, 산책로 상시 개방), 입장료 무료(보트·물놀이장·캠핑장 별도 유료). 6월 하순 개화를 시작해 7~8월 백련 절정",
+    "other_seasons": "봄·가을 평탄한 수변 산책 및 영산강변 라이딩 휴식지",
+    "terrain_context": "영산강 인근 평탄한 저수지·평야 지형으로 자전거 접근성이 매우 우수함",
+    "nearby_relationship": "영산강 자전거길, 무안 황토갯벌랜드, 목포 방면 연계",
+    "cycling_use": "영산강 자전거길과 바로 연계되는 대표 정차·휴식지. 공원 내부 생태데크·산책로는 보행자 우선이므로 입구 거치 후 도보 관람 권장",
+    "visual_value": "높음—끝없이 펼쳐진 초록 연잎과 순백의 백련, 수변 데크 풍경",
+    "story_value": "보통—일제강점기 축조된 저수지가 자연 백련 군락지로 자리 잡은 생태 명소",
+    "route_checks_required": [
+     "백련 개화 시기",
+     "공원 내 자전거 출입·거치 구역",
+     "여름철 그늘·보급",
+     "화장실"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 6월 무안 회산백련지",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=127603"
+    ],
+    "user_note": "6월 무안 회산백련지",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Muan-Hoesan-180/de2af58468.jpg",
+      "thumb": "photos/KR-JN-Muan-Hoesan-180/de2af58468_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Muan-Hoesan-180/34179b30f4.jpg",
+      "thumb": "photos/KR-JN-Muan-Hoesan-180/34179b30f4_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Muan-Hoesan-180/5b00be358d.jpg",
+      "thumb": "photos/KR-JN-Muan-Hoesan-180/5b00be358d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Suncheon-Nagan-181",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.341728,
+     34.906062
+    ]
+   },
+   "properties": {
+    "name": "순천 낙안읍성",
+    "short_name": "낙안읍성",
+    "aliases": [
+     "낙안읍성민속마을"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "순천시",
+    "locality": "낙안면",
+    "address": "전라남도 순천시 낙안면 충민길 30",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 매표소·주차장 위치 재확인 필요",
+    "category": [
+     "역사·전통",
+     "전망"
+    ],
+    "main_attraction": "조선시대 성곽과 실제 주민이 거주하는 초가마을이 온전히 보존된 민속읍성, 성곽 위 파노라마 전망",
+    "best_season": [
+     "4월~5월",
+     "7월",
+     "10월~11월"
+    ],
+    "season_detail": "연중무휴. 5~9월 08:30~18:30, 2~4월·10월 09:00~18:00, 1월·11~12월 09:00~17:30. 입장료 성인 4,000원·청소년 2,500원·어린이 1,500원. 7월 푸른 녹음과 초가·성곽 풍경 추천",
+    "other_seasons": "봄 매화·벚꽃, 가을 억새·단풍 및 남도음식문화큰잔치, 겨울 설경까지 사계절 매력적",
+    "terrain_context": "금전산 아래 분지형 평야. 순천 시내·벌교 방면에서 국도·지방도로 접근하며 약간의 구릉 존재",
+    "nearby_relationship": "순천만습지, 순천만국가정원, 선암사, 보성 녹차밭 연계",
+    "cycling_use": "순천·보성 권역 장거리 투어 경유지. 실제 주민 거주 전통마을·성곽 특성상 성내 자전거 탑승 제한되므로 매표소 앞 주차장·거치대 보관 후 도보 관람",
+    "visual_value": "높음—성곽 위 전망대에서 내려다보는 수백 채 초가지붕과 돌담길의 장관",
+    "story_value": "높음—사적 지정 조선시대 대표 계획도시 읍성이자 판소리·가야금병창의 고장",
+    "route_checks_required": [
+     "매표소 앞 자전거 거치대 유무(미확인)",
+     "접근 지방도 갓길·차량 통행",
+     "운영시간 변동",
+     "보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 7월 순천 낙안읍성",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=127931"
+    ],
+    "user_note": "7월 순천 낙안읍성",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Suncheon-Nagan-181/6d52135e0d.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Nagan-181/6d52135e0d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Suncheon-Nagan-181/8292a067c9.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Nagan-181/8292a067c9_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Suncheon-Nagan-181/c1f0a1edd8.jpg",
+      "thumb": "photos/KR-JN-Suncheon-Nagan-181/c1f0a1edd8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Yeongam-Dogapsa-182",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.662904,
+     34.752954
+    ]
+   },
+   "properties": {
+    "name": "영암 도갑사",
+    "short_name": "도갑사",
+    "aliases": [
+     "월출산 도갑사"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "영암군",
+    "locality": "군서면",
+    "address": "전라남도 영암군 군서면 도갑사로 306",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 일주문·주차장 위치 재확인 필요",
+    "category": [
+     "역사·전통",
+     "숲길·자연",
+     "단풍·억새"
+    ],
+    "main_attraction": "월출산 남서쪽 기슭 깊은 숲과 계곡을 품은 천년고찰, 국보 해탈문과 고즈넉한 경내 풍경",
+    "best_season": [
+     "8월",
+     "10월 하순",
+     "11월 초"
+    ],
+    "season_detail": "사찰 상시 개방(연중무휴), 입장료·주차료 무료(도선국사 성보관은 금~일 10:00~17:00). 8월 울창한 숲·계곡 피서지 및 가을 단풍 명소",
+    "other_seasons": "봄 구림마을 벚꽃(100리 벚꽃길) 연계 및 겨울 고요한 산사 풍경",
+    "terrain_context": "월출산 자락 계곡부로 들어가는 완만한 오르막 진입도로",
+    "nearby_relationship": "영암 구림전통마을, 왕인박사유적지, 월출산국립공원 천황지구 연계",
+    "cycling_use": "영암 구림마을·월출산 둘레 라이딩 목적지. 사찰 일주문 안쪽은 도보 구역이므로 주차장 부근 거치(전용 거치대 유무 미확인) 후 도보 관람",
+    "visual_value": "높음—국보 해탈문과 울창한 노거수·계곡이 어우러진 깊은 산사 분위기",
+    "story_value": "높음—통일신라 도선국사가 창건한 호남 대표 명찰",
+    "route_checks_required": [
+     "진입로 경사",
+     "자전거 보관 공간(미확인)",
+     "보급·식당(구림마을 인근 활용)",
+     "성보관 운영시간"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 8월 영암 도갑사",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=126361"
+    ],
+    "user_note": "8월 영암 도갑사",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Yeongam-Dogapsa-182/8e0ee5c244.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Dogapsa-182/8e0ee5c244_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeongam-Dogapsa-182/7ce01c5463.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Dogapsa-182/7ce01c5463_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeongam-Dogapsa-182/0b5dee80b5.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Dogapsa-182/0b5dee80b5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Yeonggwang-Metasequoia-183",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.515501,
+     35.222368
+    ]
+   },
+   "properties": {
+    "name": "영광 불갑저수지 메타세쿼이아길",
+    "short_name": "영광 메타세쿼이아길",
+    "aliases": [
+     "영광 메타세콰이어길",
+     "불갑저수지 수변도로",
+     "불갑저수지 수변공원"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "영광군",
+    "locality": "불갑면",
+    "address": "전라남도 영광군 불갑면 방마로 151 (녹산로 183 수변도로 일대)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표(불갑저수지 수변공원) — S자 메타세쿼이아 촬영 구간 재확인 필요",
+    "category": [
+     "숲길·자연",
+     "해안·물가",
+     "단풍·억새"
+    ],
+    "main_attraction": "불갑저수지를 따라 S자 곡선으로 약 4.2km 이어지는 수변 메타세쿼이아 가로수길",
+    "best_season": [
+     "9월",
+     "10월",
+     "11월"
+    ],
+    "season_detail": "상시 개방·무료. 9월 초록빛 S자 수변 가로수길(인근 불갑사 상사화 축제 9월 중~하순 연계)과 11월 붉은 단풍 시기 추천",
+    "other_seasons": "봄~여름 신록 드라이브·라이딩 및 겨울 고요한 저수지 풍경",
+    "terrain_context": "저수지 호반을 따라 완만하게 굽이치는 2차선 수변 포장도로(약 4.2km)",
+    "nearby_relationship": "영광 불갑사(상사화 군락지), 불갑테마공원, 영광 백수해안도로 연계",
+    "cycling_use": "자전거로 직접 달리기 좋은 호반 가로수길(ON BIKE). 일반 차량과 공용하는 2차선 도로이므로 S자 커브 시야·차량 통행에 유의",
+    "visual_value": "높음—저수지 수면과 S자 곡선 메타세쿼이아 터널이 만드는 리듬감 있는 풍경",
+    "story_value": "보통—1998년 공공근로 사업으로 식재된 나무들이 자라 지역 대표 명소로 성장",
+    "route_checks_required": [
+     "수변도로 갓길 폭·차량 통행량",
+     "불갑사 상사화 축제 기간 정체",
+     "보급·화장실(수변공원 이용)",
+     "촬영 시 안전 공간"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 9월 영광 메타세쿼이아길",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1623859"
+    ],
+    "user_note": "9월 영광 메타세쿼이아길",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Yeonggwang-Metasequoia-183/9d6f1a6538.jpg",
+      "thumb": "photos/KR-JN-Yeonggwang-Metasequoia-183/9d6f1a6538_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeonggwang-Metasequoia-183/01bfe18d3c.jpg",
+      "thumb": "photos/KR-JN-Yeonggwang-Metasequoia-183/01bfe18d3c_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeonggwang-Metasequoia-183/bdc3927a23.jpg",
+      "thumb": "photos/KR-JN-Yeonggwang-Metasequoia-183/bdc3927a23_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Naju-ForestResearch-184",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.82579,
+     35.005767
+    ]
+   },
+   "properties": {
+    "name": "나주 전라남도 산림자원연구소",
+    "short_name": "나주 산림자원연구소",
+    "aliases": [
+     "전라남도 산림연구원",
+     "전남산림자원연구소",
+     "나주 메타세쿼이아길"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "나주시",
+    "locality": "산포면",
+    "address": "전라남도 나주시 산포면 다도로 7",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 정문·주차장 위치 재확인 필요",
+    "category": [
+     "숲길·자연",
+     "단풍·억새"
+    ],
+    "main_attraction": "곧게 뻗은 메타세쿼이아 가로수길과 1,000여 종 수목이 어우러진 치유의 숲·단풍 명소",
+    "best_season": [
+     "11월 초",
+     "11월 중순"
+    ],
+    "season_detail": "연중무휴, 입장료·주차료 무료. 하절기(3~10월) 09:00~18:00(입장마감 17:00), 동절기(11~2월) 09:00~17:00(입장마감 16:00). 11월 메타세쿼이아·단풍 절정",
+    "other_seasons": "봄~여름 울창한 초록 메타세쿼이아 터널과 치유의 숲 산책",
+    "terrain_context": "나주 빛가람혁신도시 인근 완만한 구릉지 수목원",
+    "nearby_relationship": "나주 빛가람호수공원, 영산강 자전거길(나주 영산포), 나주 은행나무길 연계",
+    "cycling_use": "원내 자전거·킥보드 등 바퀴 달린 이동수단 반입 및 탑승 엄격 금지. 정문 주차장 외부 보관(전용 거치대 유무 미확인) 후 도보 산책 전용",
+    "visual_value": "높음—붉게 물드는 직선 메타세쿼이아 가로수길과 호젓한 숲길",
+    "story_value": "보통—전라남도 산림 연구기관이자 도민에게 무료 개방된 대표 치유 수목원",
+    "route_checks_required": [
+     "정문 자전거 거치·보관 위치(원내 반입 금지)",
+     "가을 주말 주차장 혼잡",
+     "단풍 절정 시기",
+     "보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 11월 나주 산림자원연구소",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2768883"
+    ],
+    "user_note": "11월 나주 산림자원연구소",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Naju-ForestResearch-184/b0e2331abf.jpg",
+      "thumb": "photos/KR-JN-Naju-ForestResearch-184/b0e2331abf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Naju-ForestResearch-184/28f0cd767e.jpg",
+      "thumb": "photos/KR-JN-Naju-ForestResearch-184/28f0cd767e_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Naju-ForestResearch-184/6fbf393c0d.jpg",
+      "thumb": "photos/KR-JN-Naju-ForestResearch-184/6fbf393c0d_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JN-Yeongam-Wolchulsan-185",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.72172,
+     34.775219
+    ]
+   },
+   "properties": {
+    "name": "영암 월출산",
+    "short_name": "월출산",
+    "aliases": [
+     "월출산국립공원",
+     "월출산 구름다리",
+     "천황탐방지원센터"
+    ],
+    "country": "대한민국",
+    "region_1": "전라남도",
+    "region_2": "영암군",
+    "locality": "영암읍",
+    "address": "전라남도 영암군 영암읍 천황사로 280-43 (천황탐방지원센터)",
+    "coordinate_status": "한국관광공사 TourAPI 좌표(천황탐방지원센터) — 주차장·탐방로 입구 재확인 필요",
+    "category": [
+     "전망",
+     "설경",
+     "단풍·억새",
+     "숲길·자연"
+    ],
+    "main_attraction": "'호남의 소금강'으로 불리는 기암괴석 화강암 암봉과 해발 510m 허공을 잇는 월출산 구름다리",
+    "best_season": [
+     "12월",
+     "10월 하순",
+     "11월 초"
+    ],
+    "season_detail": "국립공원 입장료 무료(입산 통제 시간 계절별 상이, 동절기 조기 통제·산불조심기간 확인 필요). 12월 설경·상고대와 10~11월 가을 단풍 절정",
+    "other_seasons": "봄 진달래·신록, 사계절 암릉 산행 및 영암 평야 조망",
+    "terrain_context": "평야에서 우뚝 솟은 해발 809m 화강암 산악 지형. 천황탐방지원센터~구름다리 왕복 약 2~2.5시간 도보 등산 코스",
+    "nearby_relationship": "영암 도갑사, 구림전통마을, 영암 기찬랜드, 강진 경포대지구 연계",
+    "cycling_use": "도보 산행(OFF BIKE) 중심 명소. 천황탐방지원센터까지 자전거 접근 가능하나 국립공원 탐방로 자전거 진입 금지, 센터 부근 보관(미확인) 후 등산화 착용 도보 산행 필요",
+    "visual_value": "높음—거친 화강암 봉우리 사이 아찔한 구름다리와 영암 들녘·겨울 설경 파노라마",
+    "story_value": "높음—호남의 소금강이자 통일신라·고려 불교유적이 곳곳에 남은 국립공원",
+    "route_checks_required": [
+     "국립공원 입산 가능 시간 및 산불·기상 통제",
+     "동절기 아이젠·등산화 준비",
+     "천황지구 자전거 보관 가능 여부(미확인)",
+     "보급"
+    ],
+    "source_url": "https://www.instagram.com/p/DhkVizSGOPG/?img_index=12&fqnt=MWowaWZtNG80ejJjbQ==",
+    "source_summary": "인스타그램 게시물(#19/#20): 전남 월별 여행지 — 12월 영암 월출산",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=127672"
+    ],
+    "user_note": "12월 영암 월출산",
+    "verification_status": "Antigravity 자동 조사 — 사용자 검증 전",
+    "added_on": "2026-12-31",
+    "review_state": "unverified",
+    "queue_issue": 19,
+    "photos": [
+     {
+      "src": "photos/KR-JN-Yeongam-Wolchulsan-185/c1a0e37245.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Wolchulsan-185/c1a0e37245_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeongam-Wolchulsan-185/ff14b87072.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Wolchulsan-185/ff14b87072_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JN-Yeongam-Wolchulsan-185/c99328c826.jpg",
+      "thumb": "photos/KR-JN-Yeongam-Wolchulsan-185/c99328c826_t.jpg",
       "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
       "source": "https://api.visitkorea.or.kr"
      }

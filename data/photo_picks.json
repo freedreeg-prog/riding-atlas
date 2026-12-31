@@ -738,5 +738,55 @@
   "TourAPI:c10ad891d752",
   "TourAPI:2f7095d2c5a8",
   "TourAPI:c989a99bf9c8"
+ ],
+ "KR-JB-Gunsan-Oknyeo-176": [
+  "TourAPI:8d77e8598c0b",
+  "TourAPI:d07c255131d5",
+  "TourAPI:4210b112bb14"
+ ],
+ "KR-JN-Mokpo-Yudalsan-177": [
+  "TourAPI:1d4a95e7360c",
+  "TourAPI:195676fbbdc0",
+  "TourAPI:44e656e1a3ba"
+ ],
+ "KR-JN-Gwangyang-Maehwa-178": [
+  "TourAPI:f9e44d1bfaae",
+  "TourAPI:2586c86d7227",
+  "TourAPI:e8dbd58c6e3d"
+ ],
+ "KR-JN-Gangjin-Nammireuksa-179": [
+  "TourAPI:098d1c52396d",
+  "TourAPI:0abb707d2d88",
+  "TourAPI:8009697cc61c"
+ ],
+ "KR-JN-Muan-Hoesan-180": [
+  "TourAPI:9df3f99fa53c",
+  "TourAPI:afa7b9ed1dc7",
+  "TourAPI:fd141df8c02f"
+ ],
+ "KR-JN-Suncheon-Nagan-181": [
+  "TourAPI:f131d3e7c6b4",
+  "TourAPI:8342df9c1213",
+  "TourAPI:8f9836710b83"
+ ],
+ "KR-JN-Yeongam-Dogapsa-182": [
+  "TourAPI:d798ac5b3fe1",
+  "TourAPI:ee15e59be745",
+  "TourAPI:b54dde234674"
+ ],
+ "KR-JN-Yeonggwang-Metasequoia-183": [
+  "TourAPI:88dccefc1835",
+  "TourAPI:d0696643f6c9",
+  "TourAPI:74c2dce39102"
+ ],
+ "KR-JN-Naju-ForestResearch-184": [
+  "TourAPI:ec4efa0b618d",
+  "TourAPI:3162eac838f3",
+  "TourAPI:056ce538ff93"
+ ],
+ "KR-JN-Yeongam-Wolchulsan-185": [
+  "TourAPI:c5d0c18e6c39",
+  "TourAPI:91ef766966d6",
+  "TourAPI:f7c1b012e325"
  ]
 }
