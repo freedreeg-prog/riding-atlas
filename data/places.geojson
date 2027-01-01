@@ -17221,6 +17221,469 @@
      }
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GW-Spot159-191",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.821616,
+     37.365064
+    ]
+   },
+   "properties": {
+    "name": "원주 소금산 그랜드밸리",
+    "short_name": "소금산 그랜드밸리",
+    "aliases": [
+     "원주 소금산 그랜드밸리(소금잔도 · 울렁다리) · 반계리 은행나무(1,300년 천연기념물)",
+     "소금산 그랜드밸리",
+     "소금산 울렁다리",
+     "소금잔도",
+     "원주 반계리 은행나무",
+     "반계리 은행나무"
+    ],
+    "country": "대한민국",
+    "region_1": "강원특별자치도",
+    "region_2": "원주시",
+    "address": "강원특별자치도 원주시 지정면 소금산길 165-1",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "수직 암벽 허리를 360m 길이로 휘감는 아찔한 절벽 잔도 '소금잔도'와 404m '울렁다리' 아래로 섬강 협곡이 펼쳐지는 압도적 3D 입체 미장센 + 수령 1,300년 이상으로 추정되는 거대한 단일 거목 '반계리 은행나무'가 시골 들판 위에서 홀로 황금빛 구름처럼 솟아오른 초현실적 색감 + 섬강 자전거길 라이딩 연동 가능.",
+    "best_season": [
+     "사계절"
+    ],
+    "season_detail": "목록 기재: 가을(10월 하순~11월 초 반계리 은행나무 황금 절정) · 사계절 맑은 날 협곡 트레킹 & 섬강 라이딩",
+    "nearby_relationship": "같은 코스로 묶인 곳: 반계리 은행나무",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "수직 암벽 허리를 360m 길이로 휘감는 아찔한 절벽 잔도 '소금잔도'와 404m '울렁다리' 아래로 섬강 협곡이 펼쳐지는 압도적 3D 입체 미장센 + 수령 1,300년 이상으로 추정되는 거대한 단일 거목 '반계리 은행나무'가 시골 들판 위에서 홀로 황금빛 구름처럼 솟아오른 초현실적 색감 + 섬강 자전거길 라이딩 연동 가능.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f4d9774-cac4-473c-9a1e-17b25c9c3799",
+    "source_summary": "전국 촬영후보지 마스터 #159 (2027-01-02 등록)",
+    "added_on": "2027-01-02",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 159,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Seasonal Color",
+     "Living Heritage"
+    ],
+    "eng_title_hook": "Cliffside Skywalk Canyon & A 1,300-Year-Old Golden Ginkgo Tree in Wonju, Korea | [4K]",
+    "shooting_features": "수직 암벽 허리를 360m 길이로 휘감는 아찔한 절벽 잔도 '소금잔도'와 404m '울렁다리' 아래로 섬강 협곡이 펼쳐지는 압도적 3D 입체 미장센 + 수령 1,300년 이상으로 추정되는 거대한 단일 거목 '반계리 은행나무'가 시골 들판 위에서 홀로 황금빛 구름처럼 솟아오른 초현실적 색감 + 섬강 자전거길 라이딩 연동 가능.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f4d9774-cac4-473c-9a1e-17b25c9c3799",
+    "visitkorea_label": "대한민국 구석구석 (소금산 그랜드밸리)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=0f4d9774-cac4-473c-9a1e-17b25c9c3799"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=jhZbc9hxwhg",
+    "youtube_label": "유튜브 (원주 소금산 그랜드밸리 협곡 여행)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=jhZbc9hxwhg"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GW-Spot159-191/d66a0c66c1.jpg",
+      "thumb": "photos/KR-GW-Spot159-191/d66a0c66c1_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot159-191/e9bf76d03f.jpg",
+      "thumb": "photos/KR-GW-Spot159-191/e9bf76d03f_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GW-Spot159-191/9eb6d92761.jpg",
+      "thumb": "photos/KR-GW-Spot159-191/9eb6d92761_t.jpg",
+      "credit": "한국관광공사 · 한국관광공사 김지호 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-CN-Spot160-192",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.771106,
+     36.76261
+    ]
+   },
+   "properties": {
+    "name": "당진 신리성지",
+    "short_name": "신리성지",
+    "aliases": [
+     "당진 신리성지(초원 위 순교미술관) · 합덕제 · 왜목마을(서해 일출·일몰)",
+     "신리성지",
+     "합덕제",
+     "당진 왜목마을",
+     "왜목마을"
+    ],
+    "country": "대한민국",
+    "region_1": "충청남도",
+    "region_2": "당진시",
+    "address": "충청남도 당진시 합덕읍 평야6로 135",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "일출·야경",
+     "해안·물가",
+     "역사·전통"
+    ],
+    "main_attraction": "지평선이 보이는 드넓은 예당평야 한가운데 로마 카타콤을 형상화한 미니멀 콘크리트 건축과 고요한 잔디밭이 '내륙의 제주' 같은 이질적 여백을 만드는 '신리성지'의 적막한 바람 소리 ASMR + 조선 3대 저수지 '합덕제' 연못 산책 + 서해안에서 일출과 일몰을 동시에 담는 '왜목마을' 포구·석문방조제 해안 라이딩.",
+    "best_season": [
+     "10월"
+    ],
+    "season_detail": "목록 기재: 봄(푸른 보리·평야)·가을(황금 들녘 10월) · 겨울(왜목마을 일출·일몰 동시 조망)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 합덕제, 왜목마을",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "지평선이 보이는 드넓은 예당평야 한가운데 로마 카타콤을 형상화한 미니멀 콘크리트 건축과 고요한 잔디밭이 '내륙의 제주' 같은 이질적 여백을 만드는 '신리성지'의 적막한 바람 소리 ASMR + 조선 3대 저수지 '합덕제' 연못 산책 + 서해안에서 일출과 일몰을 동시에 담는 '왜목마을' 포구·석문방조제 해안 라이딩.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ff18879b-348e-43a5-8689-e7975d5e8347",
+    "source_summary": "전국 촬영후보지 마스터 #160 (2027-01-02 등록)",
+    "added_on": "2027-01-02",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 160,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Living Heritage",
+     "Pure Nature ASMR"
+    ],
+    "eng_title_hook": "Minimalist Cathedral in Endless Plains & Sunrise-Sunset Coast in Dangjin, Korea | [4K]",
+    "shooting_features": "지평선이 보이는 드넓은 예당평야 한가운데 로마 카타콤을 형상화한 미니멀 콘크리트 건축과 고요한 잔디밭이 '내륙의 제주' 같은 이질적 여백을 만드는 '신리성지'의 적막한 바람 소리 ASMR + 조선 3대 저수지 '합덕제' 연못 산책 + 서해안에서 일출과 일몰을 동시에 담는 '왜목마을' 포구·석문방조제 해안 라이딩.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ff18879b-348e-43a5-8689-e7975d5e8347",
+    "visitkorea_label": "대한민국 구석구석 (당진 신리성지)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=ff18879b-348e-43a5-8689-e7975d5e8347"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=n-GlUqIqO2I",
+    "youtube_label": "유튜브 4K (당진 신리성지 순례길)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=n-GlUqIqO2I"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-CN-Spot160-192/e137791b77.jpg",
+      "thumb": "photos/KR-CN-Spot160-192/e137791b77_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot160-192/a36a2c8433.jpg",
+      "thumb": "photos/KR-CN-Spot160-192/a36a2c8433_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-CN-Spot160-192/872df2aac5.jpg",
+      "thumb": "photos/KR-CN-Spot160-192/872df2aac5_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JB-Spot161-193",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.20175,
+     35.463222
+    ]
+   },
+   "properties": {
+    "name": "순창 용궐산 하늘길",
+    "short_name": "용궐산 하늘길",
+    "aliases": [
+     "순창 용궐산 하늘길(섬진강 벼랑 잔도) · 장군목 요강바위 · 강천산",
+     "용궐산 하늘길",
+     "용궐산",
+     "장군목 요강바위",
+     "순창 강천산",
+     "강천산"
+    ],
+    "country": "대한민국",
+    "region_1": "전북특별자치도",
+    "region_2": "순창군",
+    "address": "전북특별자치도 순창군 동계면 장군목길 564",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽"
+    ],
+    "main_attraction": "거대한 수직 화강암 절벽 중턱에 매달린 산악 잔도 '용궐산 하늘길' 위에서 굽이치는 섬진강 물줄기와 들녘을 수직으로 내려다보는 시각적 스릴 + 섬진강 물살이 깎아낸 기암 '장군목 요강바위'의 거친 계곡물 사운드 ASMR + 섬진강 종주 자전거길과 바로 맞닿아 ON·OFF 겸용 연출에 최적.",
+    "best_season": [
+     "10월 하순~11월 중순"
+    ],
+    "season_detail": "목록 기재: 봄(신록)·가을(10월 하순~11월 중순 강천산 아기단풍 & 섬진강 물안개) 이른 아침",
+    "nearby_relationship": "같은 코스로 묶인 곳: 장군목 요강바위, 강천산",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "거대한 수직 화강암 절벽 중턱에 매달린 산악 잔도 '용궐산 하늘길' 위에서 굽이치는 섬진강 물줄기와 들녘을 수직으로 내려다보는 시각적 스릴 + 섬진강 물살이 깎아낸 기암 '장군목 요강바위'의 거친 계곡물 사운드 ASMR + 섬진강 종주 자전거길과 바로 맞닿아 ON·OFF 겸용 연출에 최적.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=956b3194-d1d3-4bf0-930f-d53925f45329",
+    "source_summary": "전국 촬영후보지 마스터 #161 (2027-01-02 등록)",
+    "added_on": "2027-01-02",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 161,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Walking a Cliff-Hanging Sky Trail Above Seomjingang River in Sunchang, Korea | [4K]",
+    "shooting_features": "거대한 수직 화강암 절벽 중턱에 매달린 산악 잔도 '용궐산 하늘길' 위에서 굽이치는 섬진강 물줄기와 들녘을 수직으로 내려다보는 시각적 스릴 + 섬진강 물살이 깎아낸 기암 '장군목 요강바위'의 거친 계곡물 사운드 ASMR + 섬진강 종주 자전거길과 바로 맞닿아 ON·OFF 겸용 연출에 최적.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=956b3194-d1d3-4bf0-930f-d53925f45329",
+    "visitkorea_label": "대한민국 구석구석 (순창 용궐산 하늘길)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=956b3194-d1d3-4bf0-930f-d53925f45329"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=EIlfndjpkjM",
+    "youtube_label": "유튜브 (순창 용궐산 하늘길 절경)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=EIlfndjpkjM"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JB-Spot161-193/e20114e6aa.jpg",
+      "thumb": "photos/KR-JB-Spot161-193/e20114e6aa_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot161-193/5b095094fa.jpg",
+      "thumb": "photos/KR-JB-Spot161-193/5b095094fa_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JB-Spot161-193/d790198630.jpg",
+      "thumb": "photos/KR-JB-Spot161-193/d790198630_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-GB-Spot162-194",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.075702,
+     36.754498
+    ]
+   },
+   "properties": {
+    "name": "문경새재 도립공원",
+    "short_name": "문경새재 도립공원",
+    "aliases": [
+     "문경새재 도립공원(3관문 옛길) · 진남교반 고모산성 · 토끼비리",
+     "문경새재",
+     "문경새재 옛길",
+     "진남교반",
+     "고모산성",
+     "토끼비리"
+    ],
+    "country": "대한민국",
+    "region_1": "경상북도",
+    "region_2": "문경시",
+    "address": "경상북도 문경시 문경읍 새재1길 47",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "해안·물가",
+     "전망·절벽",
+     "역사·전통"
+    ],
+    "main_attraction": "조선시대 선비들이 걷던 6.5km 맨발 황토 옛길과 웅장한 돌성곽 3관문(주흘관·조곡관·조령관)이 원형 그대로 이어지는 '문경새재'의 발자국·계곡물 ASMR + 절벽 옆 깎아지른 천년 잔도길 '토끼비리'와 영강이 휘감아 도는 '진남교반 고모산성' 파노라마 + 국토종주 새재자전거길 핵심 구간.",
+    "best_season": [
+     "10월 하순~11월 초"
+    ],
+    "season_detail": "목록 기재: 봄(신록)·가을(10월 하순~11월 초 단풍 황토 옛길) · 새벽 물안개와 이른 아침 시간대",
+    "nearby_relationship": "같은 코스로 묶인 곳: 진남교반 고모산성, 토끼비리",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "조선시대 선비들이 걷던 6.5km 맨발 황토 옛길과 웅장한 돌성곽 3관문(주흘관·조곡관·조령관)이 원형 그대로 이어지는 '문경새재'의 발자국·계곡물 ASMR + 절벽 옆 깎아지른 천년 잔도길 '토끼비리'와 영강이 휘감아 도는 '진남교반 고모산성' 파노라마 + 국토종주 새재자전거길 핵심 구간.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=31fa8246-f1a4-4a36-a659-a3d00084551a",
+    "source_summary": "전국 촬영후보지 마스터 #162 (2027-01-02 등록)",
+    "added_on": "2027-01-02",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 162,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "1박 2일",
+    "global_hook_type": [
+     "Living Heritage",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Ancient Joseon Stone Gate Trail & Cliffside Path Along the River in Mungyeong, Korea | [4K]",
+    "shooting_features": "조선시대 선비들이 걷던 6.5km 맨발 황토 옛길과 웅장한 돌성곽 3관문(주흘관·조곡관·조령관)이 원형 그대로 이어지는 '문경새재'의 발자국·계곡물 ASMR + 절벽 옆 깎아지른 천년 잔도길 '토끼비리'와 영강이 휘감아 도는 '진남교반 고모산성' 파노라마 + 국토종주 새재자전거길 핵심 구간.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=31fa8246-f1a4-4a36-a659-a3d00084551a",
+    "visitkorea_label": "대한민국 구석구석 (문경새재 도립공원)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=31fa8246-f1a4-4a36-a659-a3d00084551a"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=MJp4crRGbQ4",
+    "youtube_label": "유튜브 4K (문경새재 가을 옛길 워킹 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=MJp4crRGbQ4"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-GB-Spot162-194/e16d5872c6.jpg",
+      "thumb": "photos/KR-GB-Spot162-194/e16d5872c6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot162-194/9ce19d4ac8.jpg",
+      "thumb": "photos/KR-GB-Spot162-194/9ce19d4ac8_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-GB-Spot162-194/0b128e30eb.jpg",
+      "thumb": "photos/KR-GB-Spot162-194/0b128e30eb_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제1유형(출처표시)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "KR-JJ-Spot163-195",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.822817,
+     33.475968
+    ]
+   },
+   "properties": {
+    "name": "제주 다랑쉬오름",
+    "short_name": "다랑쉬오름",
+    "aliases": [
+     "제주 다랑쉬오름(오름의 여왕 굼부리) · 아끈다랑쉬오름(은빛 억새 능선) · 세화해변",
+     "다랑쉬오름",
+     "월랑봉",
+     "아끈다랑쉬오름",
+     "세화해변"
+    ],
+    "country": "대한민국",
+    "region_1": "제주특별자치도",
+    "region_2": "제주시",
+    "address": "제주특별자치도 제주시 구좌읍 세화리 산6",
+    "coordinate_status": "한국관광공사 TourAPI 좌표 — 입구·주차장 위치 재확인 필요",
+    "category": [
+     "단풍·억새",
+     "일출·야경",
+     "전망·절벽",
+     "숲길·자연"
+    ],
+    "main_attraction": "깊이 115m 거대한 원형 분화구 능선을 따라 360도 제주 동부 화산 지형과 성산일출봉·우도까지 조망하는 '다랑쉬오름' + 길 건너편 분화구 안쪽을 채운 사람 키만 한 은빛 억새 파도가 거센 바람 소리를 내는 '아끈다랑쉬오름'의 압도적 바람 ASMR + 구좌 세화해변 에메랄드빛 환상자전거길 연계.",
+    "best_season": [
+     "12월"
+    ],
+    "season_detail": "목록 기재: 가을~초겨울(10~12월 아끈다랑쉬 은빛 억새 능선 & 차가운 동부 바닷바람 일몰)",
+    "nearby_relationship": "같은 코스로 묶인 곳: 아끈다랑쉬오름, 세화해변",
+    "cycling_use": "자전거 라이딩(ON BIKE)과 도보 탐방(OFF BIKE) 모두 활용 가능한 코스. 세부 노면·보관 위치는 출발 전 확인 필요",
+    "visual_value": "깊이 115m 거대한 원형 분화구 능선을 따라 360도 제주 동부 화산 지형과 성산일출봉·우도까지 조망하는 '다랑쉬오름' + 길 건너편 분화구 안쪽을 채운 사람 키만 한 은빛 억새 파도가 거센 바람 소리를 내는 '아끈다랑쉬오름'의 압도적 바람 ASMR + 구좌 세화해변 에메랄드빛 환상자전거길 연계.",
+    "route_checks_required": [
+     "주차·접근 동선",
+     "자전거 진입·보관",
+     "운영시간·휴무일",
+     "계절·날씨 변수"
+    ],
+    "origin": "전국 촬영후보지 마스터",
+    "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=375517f7-b300-4fb4-8d49-b6b6c98443e5",
+    "source_summary": "전국 촬영후보지 마스터 #163 (2027-01-02 등록)",
+    "added_on": "2027-01-02",
+    "review_state": "unverified",
+    "verification_status": "전국 촬영후보지 마스터에서 자동 반영 — 사용자 검증 전",
+    "master_no": 163,
+    "shooting_format": "ON·OFF 겸용",
+    "trip_type": "당일치기",
+    "global_hook_type": [
+     "Visual Mystery",
+     "Pure Nature ASMR",
+     "Seasonal Color"
+    ],
+    "eng_title_hook": "Twin Volcanic Craters & Silver Grass Ocean Ridge in Eastern Jeju, Korea | [4K]",
+    "shooting_features": "깊이 115m 거대한 원형 분화구 능선을 따라 360도 제주 동부 화산 지형과 성산일출봉·우도까지 조망하는 '다랑쉬오름' + 길 건너편 분화구 안쪽을 채운 사람 키만 한 은빛 억새 파도가 거센 바람 소리를 내는 '아끈다랑쉬오름'의 압도적 바람 ASMR + 구좌 세화해변 에메랄드빛 환상자전거길 연계.",
+    "visitkorea_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=375517f7-b300-4fb4-8d49-b6b6c98443e5",
+    "visitkorea_label": "대한민국 구석구석 (다랑쉬오름)",
+    "official_source_urls": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=375517f7-b300-4fb4-8d49-b6b6c98443e5"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=sapgJcUH614",
+    "youtube_label": "유튜브 4K (제주 다랑쉬오름 둘레길 4K)",
+    "additional_source_urls": [
+     "https://www.youtube.com/watch?v=sapgJcUH614"
+    ],
+    "photos": [
+     {
+      "src": "photos/KR-JJ-Spot163-195/e0014b4ab6.jpg",
+      "thumb": "photos/KR-JJ-Spot163-195/e0014b4ab6_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot163-195/c477f51531.jpg",
+      "thumb": "photos/KR-JJ-Spot163-195/c477f51531_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     },
+     {
+      "src": "photos/KR-JJ-Spot163-195/dfa7a558cf.jpg",
+      "thumb": "photos/KR-JJ-Spot163-195/dfa7a558cf_t.jpg",
+      "credit": "한국관광공사 · 공공누리 제3유형(출처표시·변경금지)",
+      "source": "https://api.visitkorea.or.kr"
+     }
+    ]
+   }
   }
  ]
 }
